@@ -15,6 +15,7 @@ import json
 import os
 import re
 import sys
+import time
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -110,6 +111,86 @@ def build_source_url(source: dict[str, Any], lookback: str) -> str:
             {"q": q, "hl": "zh-HK", "gl": "HK", "ceid": "HK:zh-Hant"}
         )
     raise ValueError(f"Unsupported source type: {stype}")
+
+
+GNEWS_HOST_RE = re.compile(r"^https?://news\.google\.com/rss/articles/", re.I)
+BROWSER_UA = (
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+    "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+)
+
+
+def decode_gnews_url(source_url: str, timeout: int = 10) -> str:
+    """Resolve a Google News RSS redirect URL to the publisher's direct article URL.
+
+    Uses Google's DotsSplashUi batchexecute endpoint (pure stdlib). Falls back to
+    source_url on any error, rate limit, or unexpected response.
+    """
+    if not GNEWS_HOST_RE.match(source_url or ""):
+        return source_url
+    try:
+        parsed = urllib.parse.urlparse(source_url)
+        parts = parsed.path.split("/")
+        if "articles" not in parts:
+            return source_url
+        idx = parts.index("articles")
+        if idx + 1 >= len(parts) or not parts[idx + 1]:
+            return source_url
+        art_id = parts[idx + 1]
+
+        page_url = f"https://news.google.com/rss/articles/{art_id}"
+        page_req = urllib.request.Request(
+            page_url,
+            headers={
+                "User-Agent": BROWSER_UA,
+                "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+            },
+        )
+        with urllib.request.urlopen(page_req, timeout=timeout) as resp:
+            page_html = resp.read().decode("utf-8", errors="ignore")
+
+        sg_m = re.search(r'data-n-a-sg="([^"]+)"', page_html)
+        ts_m = re.search(r'data-n-a-ts="([^"]+)"', page_html)
+        if not sg_m or not ts_m:
+            return source_url
+        sg, ts = sg_m.group(1), ts_m.group(1)
+
+        inner_req = [
+            "garturlreq",
+            [
+                ["X", "X", ["X", "X"], None, None, 1, 1, "US:en", None, 1, None, None, None, None, None, 0, 1],
+                "X", "X", 1, [1, 1, 1], 1, 1, None, 0, 0, None, 0,
+            ],
+            art_id,
+            int(ts),
+            sg,
+        ]
+        payload = [[["Fbv4je", json.dumps(inner_req), None, "generic"]]]
+        body = urllib.parse.urlencode({"f.req": json.dumps(payload)}).encode("utf-8")
+        rpc_req = urllib.request.Request(
+            "https://news.google.com/_/DotsSplashUi/data/batchexecute",
+            data=body,
+            headers={
+                "Content-Type": "application/x-www-form-urlencoded;charset=UTF-8",
+                "User-Agent": BROWSER_UA,
+            },
+            method="POST",
+        )
+        with urllib.request.urlopen(rpc_req, timeout=timeout) as resp:
+            rpc_text = resp.read().decode("utf-8", errors="ignore")
+
+        for line in rpc_text.splitlines():
+            if "garturlres" not in line:
+                continue
+            outer = json.loads(line)
+            inner = json.loads(outer[0][2])
+            if isinstance(inner, list) and len(inner) >= 2 and isinstance(inner[1], str):
+                candidate = inner[1].strip()
+                if candidate.startswith(("https://", "http://")):
+                    return candidate
+    except Exception:
+        return source_url
+    return source_url
 
 
 def fetch_xml(url: str, timeout: int = 15) -> bytes:
@@ -362,6 +443,8 @@ def main() -> int:
         }
         try:
             xml_bytes = fetch_xml(url)
+            if source["type"].startswith("gnews_"):
+                time.sleep(0.6)
             raw_items = parse_feed_items(xml_bytes, source["type"])
             status_entry["fetched"] = len(raw_items)
 
@@ -435,6 +518,25 @@ def main() -> int:
         final_list.append(art)
         if len(final_list) >= max_articles:
             break
+
+    # Decode any remaining Google News RSS redirect URLs to direct publisher URLs (once per article)
+    max_decode = int(os.environ.get("MAX_DECODE_PER_RUN", "60"))
+    decoded_count = 0
+    decode_attempts = 0
+    for art in final_list:
+        if decode_attempts >= max_decode:
+            break
+        u = art.get("url", "")
+        if not GNEWS_HOST_RE.match(u):
+            continue
+        decode_attempts += 1
+        direct = decode_gnews_url(u)
+        if direct != u:
+            art["url"] = direct
+            decoded_count += 1
+        time.sleep(0.5)
+    if decode_attempts:
+        print(f"Decoded {decoded_count}/{decode_attempts} Google News URL(s) to direct publisher links.")
 
     # Build lightweight category & priority metadata for frontend
     category_meta = {

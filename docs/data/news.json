@@ -1,13 +1,13 @@
 {
   "meta": {
-    "updated_at": "2026-12-30T03:32:10.155684+00:00",
-    "updated_hkt": "2026-12-30 11:32 HKT",
+    "updated_at": "2026-12-30T03:35:53.887870+00:00",
+    "updated_hkt": "2026-12-30 11:35 HKT",
     "lookback_window": "7d",
     "total_articles": 44,
     "priority_articles": 0,
     "new_in_run": 0,
     "sources_total": 19,
-    "sources_ok": 19
+    "sources_ok": 18
   },
   "priority_regions": [
     {
@@ -83,7 +83,7 @@
       "fetched": 17,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-30T03:32:10.155684+00:00"
+      "checked_at": "2026-12-30T03:35:53.887870+00:00"
     },
     {
       "id": "bbc_zh",
@@ -96,7 +96,7 @@
       "fetched": 38,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-30T03:32:10.155684+00:00"
+      "checked_at": "2026-12-30T03:35:53.887870+00:00"
     },
     {
       "id": "guardian_china",
@@ -109,7 +109,7 @@
       "fetched": 20,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-30T03:32:10.155684+00:00"
+      "checked_at": "2026-12-30T03:35:53.887870+00:00"
     },
     {
       "id": "cnn",
@@ -122,7 +122,7 @@
       "fetched": 100,
       "matched": 3,
       "error": "",
-      "checked_at": "2026-12-30T03:32:10.155684+00:00"
+      "checked_at": "2026-12-30T03:35:53.887870+00:00"
     },
     {
       "id": "ap",
@@ -135,7 +135,7 @@
       "fetched": 100,
       "matched": 6,
       "error": "",
-      "checked_at": "2026-12-30T03:32:10.155684+00:00"
+      "checked_at": "2026-12-30T03:35:53.887870+00:00"
     },
     {
       "id": "reuters",
@@ -148,7 +148,7 @@
       "fetched": 100,
       "matched": 2,
       "error": "",
-      "checked_at": "2026-12-30T03:32:10.155684+00:00"
+      "checked_at": "2026-12-30T03:35:53.887870+00:00"
     },
     {
       "id": "aljazeera",
@@ -161,7 +161,7 @@
       "fetched": 100,
       "matched": 7,
       "error": "",
-      "checked_at": "2026-12-30T03:32:10.155684+00:00"
+      "checked_at": "2026-12-30T03:35:53.887870+00:00"
     },
     {
       "id": "bbc_search",
@@ -174,7 +174,7 @@
       "fetched": 100,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-30T03:32:10.155684+00:00"
+      "checked_at": "2026-12-30T03:35:53.887870+00:00"
     },
     {
       "id": "scmp_china",
@@ -187,7 +187,7 @@
       "fetched": 50,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-30T03:32:10.155684+00:00"
+      "checked_at": "2026-12-30T03:35:53.887870+00:00"
     },
     {
       "id": "rthk_zh",
@@ -200,7 +200,7 @@
       "fetched": 20,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-30T03:32:10.155684+00:00"
+      "checked_at": "2026-12-30T03:35:53.887870+00:00"
     },
     {
       "id": "rthk_en",
@@ -213,7 +213,7 @@
       "fetched": 20,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-30T03:32:10.155684+00:00"
+      "checked_at": "2026-12-30T03:35:53.887870+00:00"
     },
     {
       "id": "mingpao",
@@ -226,7 +226,7 @@
       "fetched": 100,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-30T03:32:10.155684+00:00"
+      "checked_at": "2026-12-30T03:35:53.887870+00:00"
     },
     {
       "id": "hk01",
@@ -239,7 +239,7 @@
       "fetched": 100,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-30T03:32:10.155684+00:00"
+      "checked_at": "2026-12-30T03:35:53.887870+00:00"
     },
     {
       "id": "now_news",
@@ -252,7 +252,7 @@
       "fetched": 32,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-30T03:32:10.155684+00:00"
+      "checked_at": "2026-12-30T03:35:53.887870+00:00"
     },
     {
       "id": "stheadline",
@@ -261,11 +261,11 @@
       "group": "hk",
       "language": "ZH",
       "note": "Google News RSS",
-      "status": "ok",
-      "fetched": 100,
+      "status": "error",
+      "fetched": 0,
       "matched": 0,
-      "error": "",
-      "checked_at": "2026-12-30T03:32:10.155684+00:00"
+      "error": "HTTP Error 429: Too Many Requests",
+      "checked_at": "2026-12-30T03:35:53.887870+00:00"
     },
     {
       "id": "oncc",
@@ -278,7 +278,7 @@
       "fetched": 100,
       "matched": 3,
       "error": "",
-      "checked_at": "2026-12-30T03:32:10.155684+00:00"
+      "checked_at": "2026-12-30T03:35:53.887870+00:00"
     },
     {
       "id": "am730",
@@ -288,10 +288,10 @@
       "language": "ZH",
       "note": "Google News RSS",
       "status": "ok",
-      "fetched": 85,
+      "fetched": 84,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-30T03:32:10.155684+00:00"
+      "checked_at": "2026-12-30T03:35:53.887870+00:00"
     },
     {
       "id": "gdacs",
@@ -304,7 +304,7 @@
       "fetched": 118,
       "matched": 2,
       "error": "",
-      "checked_at": "2026-12-30T03:32:10.155684+00:00"
+      "checked_at": "2026-12-30T03:35:53.887870+00:00"
     },
     {
       "id": "usgs_eq",
@@ -314,10 +314,10 @@
       "language": "EN",
       "note": "Official USGS M4.5+ Feed",
       "status": "ok",
-      "fetched": 487,
+      "fetched": 486,
       "matched": 5,
       "error": "",
-      "checked_at": "2026-12-30T03:32:10.155684+00:00"
+      "checked_at": "2026-12-30T03:35:53.887870+00:00"
     }
   ],
   "articles": [
@@ -325,7 +325,7 @@
       "id": "faf39a9b990a8dd7",
       "title": "四川瀘縣4.5級地震",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOY3pzRkc2aWVHLVNHSDNPcnYwNGFJVHhmTHZ5S2FramIzRmJ6Q0g1VHdsVlVqTFZTTzZOOHNGTVllZG9ybUhNY29pSFFpNVhtMWpQenJBYnpEOFpDSFVhUlN3M1FsVEtKdjRfRmZCcTBrTXkyNnoxbmNPdmxUTlFsdTgzWnVRUGtocmhvUm1KMGtXaTFPZXU5eUZYWnBBaVBqNjZNZzh3Ym5hdndXUDFJeWQ4cFVPYUd3SklGZk15d19VZlcweG42ek5hd1NsTUpvNzlxZk9YanNiNWhpRVFxWFpLRHpxQ1hYQWxMOHNkSWRDcUs1THFoWGY0UQ?oc=5",
+      "url": "https://orientaldaily.on.cc/content/%E5%85%A9%E5%B2%B8%E5%9C%8B%E9%9A%9B/odn-20261227-1227_00178_010/%E5%9B%9B%E5%B7%9D%E7%80%98%E7%B8%A34-5%E7%B4%9A%E5%9C%B0%E9%9C%87",
       "source_id": "oncc",
       "source_name": "東網 on.cc",
       "source_short": "東網",
@@ -376,7 +376,7 @@
       "id": "b3875e48e925663d",
       "title": "瀘縣4.5級地震 震源深度10公里",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQeC0tS1E1djdKTVM5ZEE3T3RjM2h1aGEwRzdQZDgxNkpqWkVoRzZsMFlqZ05MWmxKZ3VBeXQwRjFYZlFpb2JKRm5ab0hLbTVLR1BqZmQxblZiV2F3d0Vud1BJYXduUnVTNzRoQ1A3Z3FkWnF4UUZwOUF0TzhFOFZqbkIxV2szWktwdVliVTdpNVN3R3dUdE5iZHptMTRjdw?oc=5",
+      "url": "https://hk.on.cc/hk/bkn/cnt/news/20261226/mobile/bkn-20261226172539529-1226_00822_001.html?view=d",
       "source_id": "oncc",
       "source_name": "東網 on.cc",
       "source_short": "東網",
@@ -477,7 +477,7 @@
       "id": "7c34e0d48cdb3531",
       "title": "習近平指示協助甘肅地震災民重建家園",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBsdWZsTWxSYjlnQ3cySlFORUV0cHRiOFlnU1ZoblY2a20welFfaGdPN01CR01PQnotaVVLSFIzd2YzdlRzdlZ5OUd6T01rX2JZbjd2Rk5iaElwcHNOT1JHTmd4eGEzUWdrd1gtZg?oc=5",
+      "url": "https://news.now.com/home/international/player?newsId=674188",
       "source_id": "now_news",
       "source_name": "Now 新聞",
       "source_short": "Now",
@@ -527,7 +527,7 @@
       "id": "702a60485d46899a",
       "title": "西藏日喀則6.8級地震 新華社：不少房屋倒塌、有人死亡",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5wNFJBdFZuRW82UnRVdWYtMlRZNy15WGRoV2ZsajNEZW5TTk0yZk40MTAzNExsX2JJaGFqMUd5ZjVONVZHQUVxa2xOaThOWmZ5VWRibFRSMXNVMmd3?oc=5",
+      "url": "https://news.now.com/urgentnews.jsp?taskId=40003",
       "source_id": "now_news",
       "source_name": "Now 新聞",
       "source_short": "Now",
@@ -553,7 +553,7 @@
       "id": "7a14413039fefcda",
       "title": "G20峰會｜高市早苗與習近平「破冰交談」90秒 慰問甘肅地震災情(有片)",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAzdzhiVGxFR21pMWltVTFFTnpxWGZIckZVSHlfekRLR2w0RUUwOTdmRmQwU2ZpcjRxdGNub0xObl9KdTR2RXl6V01INC1Gd0NVRVE?oc=5",
+      "url": "https://www.am730.com.hk/article/1069449",
       "source_id": "am730",
       "source_name": "AM730",
       "source_short": "AM730",
@@ -579,7 +579,7 @@
       "id": "67932017a18c2152",
       "title": "Thousands face freezing temperatures after deadly earthquake devastates villages in northwest China",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWEhsQ1dSbkdYOE1GV0ZnVTZVcDUyd2RjcUsza3ZmMWJ5dG9Kd3N5c0FmdFdRNFBLV2NKbldXT3FBQ2lKWEgwaXVyazhtVDB1RDJJUTcxTTlPUE1yTzMwc25QR1Rra3drOGpLd2U2Nm56UUM0YW5EUkp4eEhzRkIyMm42MkNKVFZtcDNrT0RwT2tBZUZJ?oc=5",
+      "url": "https://apnews.com/article/china-earthquake-gansu-huining-21c63b7b68ca0f2603ff6ba3c92d1c45",
       "source_id": "ap",
       "source_name": "AP News",
       "source_short": "AP",
@@ -605,7 +605,7 @@
       "id": "07292871922dd813",
       "title": "Strong earthquake in northwest China kills at least 62",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdzNES1ZaclI2XzU2X2xZSTNkc0JsUzFoUXRlc0JMVUlyTjE0MFhBdThvTWtrS1Y4eU1XVHBYNEpnY3A0WkZ0dGdCN3pYQUZKeGNhRV9WVm9fSVlWMm9PdEp2X19BMkVhakxieG5QS0NxaGZJbWRyWFhrQ2FOMUNSRXI5RUdjYTRzaGpRcmk2WFdsbWIxRzBOR285eExpZy1qdGZoaVAzRGhLMm9vTXdSeVJ3?oc=5",
+      "url": "https://apnews.com/video/strong-earthquake-in-northwest-china-kills-at-least-62-a474141bed58490291463bad3c2ec35f",
       "source_id": "ap",
       "source_name": "AP News",
       "source_short": "AP",
@@ -631,7 +631,7 @@
       "id": "47110837f6e6a093",
       "title": "Thousands displaced by earthquake in northwest China face extreme cold",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONklsb3JiNHptRHpnUFZ3WTM5MnZOTExqWVlRdnNLQ2tOTjlsai1EX1oyQzlEai1PemJwZ3UzazRNLTlLdGdnaTZMWVFEVjRYTWlfR3hkbWJ3SzR2TEJ6TmtaRWZBazZDNFJfeFhPYk5zWF9EZHJvUjlSa0NCOUhhZUY1TFY1VExXbEs5M2NZWGVBYjVrNTJXaUNVQS1EQkNlaUxPaTBvbU51ZjJ4cUswRzJB0gG3AUFVX3lxTFBhUEdhbnhDMEx4UjdxUTEzVlpZZFFrZjctLWctcVJJVzhnZzhPcHdVb19FbDE2N0g3dXluUDZLdkttcm43bWwzb2JlTEpDel92UmZMQVZ0bTd5cmU4LUxySGdZR1RvLWVoV2pLZlpGVDdjSEUwbU5hcTd5TjhmdjRRN2gwZU1EMDJWNUpyTFlTblNqN0JZQzdxemVCV1pBSmtOVkVla3cxallzQTMwY0NpdXdoelFJZw?oc=5",
+      "url": "https://www.aljazeera.com/news/2026/12/15/thousands-displaced-by-earthquake-in-northwest-china-face-extreme-cold",
       "source_id": "aljazeera",
       "source_name": "Al Jazeera",
       "source_short": "AJ",
@@ -657,7 +657,7 @@
       "id": "a5f8a44e784b85f6",
       "title": "甘肅會寧5.8級地震後 保暖物資陸續運抵災區",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE16NHdWZzF4Njd0ZW5xSFRNdmEyTWRPcW9EUTFxdUpIMURXYXc5a0cyS3AtNF9QcnVwNVJrbmxsRnk0RzZRVTg2dDBmRi16WFRwNzJDR0toRU5jaExEU0IxeG40TDYycW03Y0p4ag?oc=5",
+      "url": "https://news.now.com/home/international/player?newsId=673359",
       "source_id": "now_news",
       "source_name": "Now 新聞",
       "source_short": "Now",
@@ -684,7 +684,7 @@
       "id": "09af10c9a747a63c",
       "title": "甘肅地震｜母子赤腳逃到雪地避難 孝順仔脫外套替母暖腳（有片）",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9xTzhMZ0FVandUQkRDek1oNXk2NmhxVnRBTkc0T2hWWHZVUm1jYVl6WFZQWF92U0FFd0dnUkNTMG9pcWtfT2lQTzV1Q09rbElpaFE?oc=5",
+      "url": "https://www.am730.com.hk/article/1069249",
       "source_id": "am730",
       "source_name": "AM730",
       "source_short": "AM730",
@@ -709,7 +709,7 @@
       "id": "71bfc4cec31c798f",
       "title": "甘肅5.8級地震 最少62死147傷 習近平指示全力搜救",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9vSnFSSjdLeUhjb3VjdVAwQTFkSTBocDZTN0pRZWxPc1JKeEVtd0xwbVVjelhQVVM2d29xTFU2ZjNzM0dDakhkekNJb3BVNmNqMUE?oc=5",
+      "url": "https://www.am730.com.hk/article/1069196",
       "source_id": "am730",
       "source_name": "AM730",
       "source_short": "AM730",
@@ -734,7 +734,7 @@
       "id": "fe2a6001885fe21f",
       "title": "即日焦點｜特區政府舉行五中全會精神宣講會／甘肅會寧5.8級地震",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9ZNnFGdTdBWmhqWWJqcXBUTHJucUdvNWJPTy1hTGp5NnUyUk84Z19ESzB5MExlTTJXTnZzSndIemhjMjA3aVdReHZ2Q1I1REpQUkd6Y3JyTFBncWd1ajBNelFn?oc=5",
+      "url": "https://news.now.com/home/local/player?newsId=673256",
       "source_id": "now_news",
       "source_name": "Now 新聞",
       "source_short": "Now",
@@ -760,7 +760,7 @@
       "id": "28fa4ae7f01f54fc",
       "title": "China earthquake kills at least 61: Why Gansu region is so vulnerable - Al Jazeera",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQ0pKbkUyaTE3TlBzOERzdndGdk14bURFM0M5SzV1SWxUSmpudHVxWml5cXU2NEJwVGRCeUM5T0V5V2U3SXgwdHYzWVpHN3BKaGJpbXpkXzRsY2d4Qkg3OEtKV2JwU0VmWDNwVFg4QXpkX0R3cG0tbkx2X04ydnB3c0RjNUNLZG5NRVVZdkZMcXZHdzRmV2Z1NndZMzJwNm8wa3NGUmg0V1dlZmdNeFdnTjdObFM1ZU1PSkJwQk9oV2plbnUtVWt3Ng?oc=5",
+      "url": "https://www.aljazeera.com/news/2026/12/14/china-earthquake-kills-at-least-61-why-gansu-region-is-so-vulnerable?traffic_source=rss",
       "source_id": "aljazeera",
       "source_name": "Al Jazeera",
       "source_short": "AJ",
@@ -785,7 +785,7 @@
       "id": "b0f1c79380082c78",
       "title": "China earthquake: More than 60 killed in freezing northwest region",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVENOTm1mSUJTa1E1OUY1YTNvZVJmbkU3V0VtUDBWQm8yMmpiZnlKOWlBZWpiYkd6bDNhRFE0d0kycGVqd0tya3RlWnBTVTFWM2s1cnR0M2Z1WVRNSmtJdG9GdEJscmFfbmhXTkllcEJxYzBEMFRlUllrVnpaU2ZEdldmSllveG8?oc=5",
+      "url": "https://edition.cnn.com/2026/12/14/china/china-earthquake-scores-killed-intl-hnk",
       "source_id": "cnn",
       "source_name": "CNN",
       "source_short": "CNN",
@@ -810,7 +810,7 @@
       "id": "6d631d17c6de7709",
       "title": "Deadly earthquake in China leaves buildings in ruins",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSmtrNE54ejVTNU0xLVF5XzYtcVBKUFlFbjJVQ2V5aTBsdlBUZVlicVhBVXZZcXUyeDV0ZGIwUnRvSTFiVVpvUG5KVHBMd2lObVR5dXlEZU1oR0p4amVuQUlmb1g5cXJHYk9jdW56RWY3MUctY2JxRG9IcHdFV3ZjQWVzNFFJWWVB?oc=5",
+      "url": "https://www.cnn.com/2026/12/14/world/video/china-earthquake-deadly-vrtc-hk-digvid",
       "source_id": "cnn",
       "source_name": "CNN",
       "source_short": "CNN",
@@ -835,7 +835,7 @@
       "id": "a297c939185298b7",
       "title": "Powerful Earthquake Kills More Than 60 in China - CNN 5 Things - Podcast on CNN Podcasts",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcVhEaklreW5fR29ISTVxc2QwMWJrX0dySDAwdFpUV09WVUdWODVpVGh1bm95RUVsMjBqUno5dElVbTM0QUFQdmNCQnNWcFNGY3pPcGJsRGk3d0d2MUNNNFFTSDhSRjlQbW1ONkk4eFAyNzVKTjVYc2hieWUxVlpqREhtdWpOakdhOEN0a0doTlYtaXc?oc=5",
+      "url": "https://www.cnn.com/audio/podcasts/5-things/episodes/aa30468a-b04d-11f0-b754-377df5a92282",
       "source_id": "cnn",
       "source_name": "CNN",
       "source_short": "CNN",
@@ -860,7 +860,7 @@
       "id": "c589aa2879e93ea9",
       "title": "Strong earthquake in northwest China kills at least 62 as rescuers largely complete their search",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUW9TYWhnLU5JSF9KVXZFY3c4VTJNUm1qY3M4b19tRnNrcThDQlI2ZHZ5NmFEM3Vid3hEaTNJdkFMcXB5a1NpdmRLbjR0Y3NheGIzLVV4TnBwdDIxM25lNldFdWw0Y3NjVG1mLTZtZ2djSXJDd085OTN4MHFzS3FOeXZOd1o3WGRxQlE?oc=5",
+      "url": "https://apnews.com/article/china-earthquake-gansu-17c515ea2df9f7b137cbeb358d00471f",
       "source_id": "ap",
       "source_name": "AP News",
       "source_short": "AP",
@@ -886,7 +886,7 @@
       "id": "9aa053ed06c57795",
       "title": "Earthquake in northwest China kills at least 62, damages thousands of houses",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNX2c5MFV1QzhIektpejJhSUhwNEdXUjdfcDJqaDNLcHZvbkNKczR1Q3hzbWRyUGI3SFM3THpsczZiamt4QXdVUGJPbXBEeUVkclBZaHFLdUJjMFR0d3BSRlItdkdHNFVjUEtUZVdCajFCbm5IMnAzV3htRVEzLVVIVGRqTVFueF9xSksyc3BJeXJIWHFYcVNDYkRNeGg5MWdiSU9jMnNrSlNjWlZSdVdWZ2F3?oc=5",
+      "url": "https://www.reuters.com/business/environment/earthquake-northwest-china-kills-14-state-media-reports-2026-12-14/",
       "source_id": "reuters",
       "source_name": "Reuters",
       "source_short": "Reuters",
@@ -912,7 +912,7 @@
       "id": "47e7c7aa6754c23a",
       "title": "China earthquake kills at least 62: Why Gansu region is so vulnerable",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQkdwLVh1RVhkREZuS01EWEFMM3dfT01XUUxCWTFVVmhucG1ETnNVcVB1S3JBU1dlQTJ3NkpDb0tKc09UYTZTa0o1V1ZCSk82MTF0SUF2Y1R3MXYxM3lnVnZnTnlQUUg1S0daa0JUNV9vb012NWo3cXVSX3FQb1N4eVBnVzF2WHc5MU13MkdXT051T0JrZHhBNk5qOGVySEtFLUg5d3VvNHk1UEMtWUM40gG0AUFVX3lxTFBKUnZFeGJHb2xfWk9JaDY0WVl2VFhITTg2UTVNWTRWTGgyZ29lekZGam5UYVY3SnpBeTMycHRYaEUtWnpUcm5CTnRoWUw4SmhSUGhfRlU1blJzTHV0OExseXJ3dDU1bVZoQUF1MUx4aWZ1d3hiMVVKREJybUV3d3BDbnpNZC1mQkxnTDZudGUwX1UzWXVWZ2tQUy1ySjVVUEF1NGIzTWF2Zm8wdlJ0bjUxWGdYaw?oc=5",
+      "url": "https://www.aljazeera.com/news/2026/12/14/china-earthquake-kills-at-least-61-why-gansu-region-is-so-vulnerable",
       "source_id": "aljazeera",
       "source_name": "Al Jazeera",
       "source_short": "AJ",
@@ -937,7 +937,7 @@
       "id": "0f66cb71c8b84acd",
       "title": "Death tolls rises after earthquake hits northwest China",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZ2FSTDcwX3J0OGNpWlNrdDd0MGNuLUttTnAzc0w0cDNIb1BhY1VtM2JEVjdpZ0diRG5vWFZZZnZiTmlLT1BrTHAyNk5sU2Q4MURSUl9GTm1ZdDhTVC1odkhzOTYzNDlDemZRN1RjT3hySDRWRllwaHVDdFhobkVFbVFmaTNrSXFvWEhFTmY1X2tEN1Z2a1U4SWowQ3BPRUlkOW9ESTRzWTBzUGvSAbABQVVfeXFMT0IzZGlvRzFaQWhoRF85bTE4MWlnVnJ1bWFjT3FIRkM4SXJNUUFWNUFOblJIZ2Qtd1h3M1RIcGMzOWZyS01Ud1ZnMklPYUpwalo2S3RTTVg2MFFZOWlqY3RhVHJMNWJBQnBZRGhVV29BbzJfUFpIanRYN1kwVmFpb1RCMy1NZ2VKdmFRY1JoVU9uTjU3bkpqREJxU0dIc09RS3hwc1JwNVQ4YlVsWm9OU28?oc=5",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/death-tolls-rises-after-earthquake-hits-northwest-china",
       "source_id": "aljazeera",
       "source_name": "Al Jazeera",
       "source_short": "AJ",
@@ -963,7 +963,7 @@
       "id": "9d392daa2e850f9c",
       "title": "Earthquake in northwest China kills at least 62 people",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVU82QmNqX1FVeDg1VDIwdlZHUEhCbmRtTmtMVzlFV1dqM2NBRHlKcWhJdXhKWGc1bFZHdmRzT05leTNvd2FlNXpsYmFIcmtRbWJrZVVjcEZyMU5ITjJjQ0dsbDBnb19PdzFWa0g5azU5eVI1QmQ5ZHRtZmdiQlpQeVAzTXZscThXelBvZUhYWFREb1nSAZgBQVVfeXFMUFlTMmNnWUxocnFON0Q1RTNxaU9YRXBHV0ZRbDExSlJIcXdDUTlUeUN5YTVoQ0sxRGpCY09PNUMybUN4QlI4OEdmSjFHd2p0Z3pHdklBLTF5MDI4QWUxdUZ2RGxRQzg0bGtoYk9SZEVBM0xjN21UakZ1MV9tMEdIYzhVTVBiU0lQYjdNUkdldTN0ZjZpQ0dpX2g?oc=5",
+      "url": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39",
       "source_id": "aljazeera",
       "source_name": "Al Jazeera",
       "source_short": "AJ",
@@ -989,7 +989,7 @@
       "id": "d003cfd55a5dd6ce",
       "title": "甘肅會寧5.8級地震增至61死 習近平指示最大限度減少人員傷亡",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8wWjk0Y1B4V0tyN3E1QkozNGdhWEE4amJTSkd1YjZUUmc4M1FfdUNZRC1PMmtlSmMybGdxRzNsNlVlRnJSTDIzamdrTllnWHUxckVYckZ5S2dKRW1TSUtYLVB6R3E4VUlSQWZ5Zw?oc=5",
+      "url": "https://news.now.com/home/international/player?newsId=673191",
       "source_id": "now_news",
       "source_name": "Now 新聞",
       "source_short": "Now",
@@ -1015,7 +1015,7 @@
       "id": "65fbbd4de09fbf03",
       "title": "甘肅地震｜增至最少39人死亡 習近平作重要指示要求全力做好搜救及救治傷者",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBEcUtPMFZNMEVPdHhsYmlSLS1CUFB2YldxVUtxTmUtbUk1ZWI1eG0teTBjRk5CMkhKRU9yQVp3ZWIzYi1rcVVad1JSUDh6b0JqUVpQVVM2b3p6NXJBaUdsRXNndHBzT2gwa3EyTA?oc=5",
+      "url": "https://news.now.com/home/international/player?newsId=673155",
       "source_id": "now_news",
       "source_name": "Now 新聞",
       "source_short": "Now",
@@ -1040,7 +1040,7 @@
       "id": "27ea65e73a0f4f5d",
       "title": "李家超哀悼甘肅地震遇難者",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBIRmhZeTduZEZ5TzJ6NjhRazdvamM4NEdFdHF3RE9nVUNiYUxHRGhHaEhnQlBfamlqbzFXc1BUcHdUVW1nUmVOZ1RqaWgtTVAtRGtHbXNFZDZkTmt6QWEzcjFn?oc=5",
+      "url": "https://news.now.com/home/local/player?newsId=673257",
       "source_id": "now_news",
       "source_name": "Now 新聞",
       "source_short": "Now",
@@ -1065,7 +1065,7 @@
       "id": "bea15c3b88156cf9",
       "title": "甘肅白銀市會寧縣發生5.8級地震",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5XUWR2dW5wR0lBdWJtNDM0aWFCcnBGOTViS1FxQkRMTFRtbXRKWmNqbU1TQi1SZjNNV3lIZGtUNDEybGtuQ2NzOHpIWVRkajcwVzd5dlBLc256Q0JyeGhrUldtQjBBdXhZWjh5TA?oc=5",
+      "url": "https://news.now.com/home/international/player?newsId=673133",
       "source_id": "now_news",
       "source_name": "Now 新聞",
       "source_short": "Now",
@@ -1091,7 +1091,7 @@
       "id": "bb3ea64a1ebfa206",
       "title": "甘肅白銀市會寧縣發生5.8級地震 已造成最少16人死亡",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5mTVdwa1cwQUxyN3RQU2VsN216czBLYS1tdGtQUmtZN2ZSUGc1SmVZXzl1VFlaa1JzNlZFQWI0c00wV1UxWlhtdTVPdGpxakh4T1BxQkdIbmJuOUtEc0xGRmNSMGVMcDZURl96Mw?oc=5",
+      "url": "https://news.now.com/home/international/player?newsId=673147",
       "source_id": "now_news",
       "source_name": "Now 新聞",
       "source_short": "Now",
@@ -1117,7 +1117,7 @@
       "id": "9ad2549d33427c85",
       "title": "甘肅會寧5.8級地震增至62死 副總理劉國中到甘肅、寧夏指導抗震救災工作",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9XRUFGanYzY181c0xRRW9SQUxQRXN5enB2aW91M3dyd2I5ZHUzZk9Ed3BKbF95RmphRTRxaURSM2s2NGJ1TktQLTJ6ZDFSY3B4X1U3ZE5ZWDBNZzdaZHZZTnlsZGNXU0VvcUJ4eQ?oc=5",
+      "url": "https://news.now.com/home/international/player?newsId=673261",
       "source_id": "now_news",
       "source_name": "Now 新聞",
       "source_short": "Now",
@@ -1146,7 +1146,7 @@
       "id": "83cdd34d75661d41",
       "title": "甘肅5.8級地震增至61人遇難 房屋倒塌多人被困(更新)",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE91T1ZPZ09oR2ZZOFNPbjc3c0tab2RUaktLWUZyZU8wWG81TGdCNG5kMURSUUdGVzQxRjM0aG1kQTRsaXRrbXVNLUZUTTg4ODBtaFE?oc=5",
+      "url": "https://www.am730.com.hk/article/1068989",
       "source_id": "am730",
       "source_name": "AM730",
       "source_short": "AM730",
@@ -1171,7 +1171,7 @@
       "id": "6d41e1c2a284b798",
       "title": "國家主席習近平就甘肅會寧縣地震作出重要指示，強調要全力做好人員搜救、傷員救治等工作，並最大限度減少人員傷亡",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBoVXpkbDUwVlJBYUVDV3lCTjFEZ3pXLWJsOHNQYS1EbWxDTlNJaTktd2lYTEkxajhXdjRJTXJwMVpPRHUxYk9DMmtuTGNTRXd1NE55aXRRZ3RqclNU?oc=5",
+      "url": "https://news.now.com/urgentnews.jsp?taskId=58092",
       "source_id": "now_news",
       "source_name": "Now 新聞",
       "source_short": "Now",
@@ -1197,7 +1197,7 @@
       "id": "b9b0db237ee53f83",
       "title": "甘肅會寧5.8級地震，增至39人死亡，仍有人被困，現場下雪增救援難度",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5xaURjUlVxanBxQmZNTXl4OHhiSHBZRkRYUlZmWEdaT2NuMjBtc2xTcmNxemlaUE9OUEdRR0dqQU56V0VEejAyaHVrUFlGUHRRTVlMUjFEYzhfcjlN?oc=5",
+      "url": "https://news.now.com/urgentnews.jsp?taskId=58093",
       "source_id": "now_news",
       "source_name": "Now 新聞",
       "source_short": "Now",
@@ -1223,7 +1223,7 @@
       "id": "7437685e822e12c6",
       "title": "Magnitude 5.6 earthquake hits Gansu in China, GFZ says",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbHhWc19nbkU3VXNUeEN5bjlaNkFkcmxWa29HaEFnSldoXzZ3R1VmU1llcF9sZDhRMUtvYWxvckZJc2RCenlwT0NyVVdPNFRFcE9RdEtCeHNvY2tsTE8tamhhYWc0THU5WG44Y3VKMHNCTG1DRXllR2tFLW1URGlIQ3J0ZDctakNBREJuZUpIaVpEbkZKZDExQkxKbmkxZnNiemZPQTlJZHRCZw?oc=5",
+      "url": "https://www.reuters.com/business/environment/magnitude-56-earthquake-hits-gansu-china-gfz-says-2026-12-13/",
       "source_id": "reuters",
       "source_name": "Reuters",
       "source_short": "Reuters",
@@ -1249,7 +1249,7 @@
       "id": "34a58a916869c1b0",
       "title": "西藏尼泊爾泥石流｜西藏吉隆口岸解封 恢復辦理往日喀則通行證",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBRTEMzbkxkTkliXzllZHRkUmQ0cmNlOUNMM3YwcDd4bHdPNHgtM3NUbzNvdmpZTjhJYmh1WXpHVlBrWWtibzJSMDVZdDNRU2tzY2c?oc=5",
+      "url": "https://www.am730.com.hk/article/1068340",
       "source_id": "am730",
       "source_name": "AM730",
       "source_short": "AM730",
@@ -1325,7 +1325,7 @@
       "id": "f3d599809b468f04",
       "title": "Rescuers search for survivors after deadly earthquake in China’s Tibet region",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWnM1d0c0MlpBemN5ZHRYb2VlQlNPb3hlWlVNdmVtMEVFc1NYVm5sUUp2eGtUTXk3LUU0RlMxYnVONXd5TmpOeThfS1VqaE9RR3dQNDNBSmloU2JOUm5rYXZSZEwyWDNfenZrcnE3QUhpak84LWdSRG1MNHBlRU9VM0tZVWRpazlpNmVjTE5kUzJ4QQ?oc=5",
+      "url": "https://apnews.com/article/tibet-earthquake-china-nagqu-0358c57cfcbc0de48d2486df15ded4ef",
       "source_id": "ap",
       "source_name": "AP News",
       "source_short": "AP",
@@ -1350,7 +1350,7 @@
       "id": "438c9e74bc521ac0",
       "title": "Tibet rocked by 7.0-magnitude earthquake",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMlA0M2NiX0FrVENyNlNoaWdITmhpbnVNODZndmxlSTFab3JBVjN4M1NSMVFtd0F1UXM4N0xJUHZzSHBjb3h6TFV6OVJHWWlyclBRX0o4ZnpKQkJtZ1JJSzh2UGZYLTd2YWlMN1habW9saUotcTZSZ1MtT2FrcE9TQ2VVWEZTbjBwVnpvXzQ3SUVGb014azFr0gGcAUFVX3lxTE02cGtpR0dZR2FtRlpNUlBOV3Y0LUlGejFST0JNWmVaTVl0TmtXM3NwWE12TGtTTVZEekZObjhWUS1uVDBUSGxrNUNZbUpVN1dTUUgtc0ZuQ1JOVVhYdm9OTnJjR2ZfVkRsQ1VZb1BkNmhOUmFlRlNnQkxLZjJTWXRGRUdsRkdSekNWUDNqd2hmQjFmcTZrdHlQeDVHSw?oc=5",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/10/23/tibet-rocked-by-7-0-magnitude-earthquake",
       "source_id": "aljazeera",
       "source_name": "Al Jazeera",
       "source_short": "AJ",
@@ -1376,7 +1376,7 @@
       "id": "6d4f394274d6bd88",
       "title": "Magnitude 7 earthquake hits China's Tibet region, killing at least 16 people",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPYUdwbGU1VkVQMk9ya204NHBJQmwyT2ttMEJPRkhpaUxOT1U1TVppbWFLSlR0Wlg4aHVoOUNyX0xYRDhlRmFNWVlqTTkwUlVXVkIxV3BTeFdBVjc5TTFDakJuMGZIaUdUdzlGNklCVEdOMV9zbS1xRmpRazBYbkhkV1JKU1JWNEQzSmRKVXdfbk8tVDRxdkthcnNKZGloZE5JLV9OaDY5eEhDSEh0ak5BYzgtSWE5b0wyWWs0WU9wbUxQZWg4bmF3OUdWcmQ?oc=5",
+      "url": "https://apnews.com/video/magnitude-7-earthquake-hits-chinas-tibet-region-killing-at-least-16-people-609fa52e2f5d447283a9bdc3fcd8880a",
       "source_id": "ap",
       "source_name": "AP News",
       "source_short": "AP",
@@ -1402,7 +1402,7 @@
       "id": "8759bb63de696b0a",
       "title": "Powerful earthquake in China’s Tibet region collapses hundreds of homes and kills at least 16 people",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORldaOFZPaTBpbVQ2N05EYjc0VlEzMVFUSHNTY0NZMTlUQnQwRTd2MTk0YU96N1N6WUlFZ2R5c3RnZ0FCNWkwemZlV1FmM3dfSVlFekRYc3AwQ2U4WmhESG5pT0xPT2NDUVNxLUZtMlFQNmFkYjN0TmRfUnF2azNnR3Z0aVVsZE16OGc?oc=5",
+      "url": "https://apnews.com/article/china-earthquake-tibet-be27a2db79ada1c6309914d173b983a8",
       "source_id": "ap",
       "source_name": "AP News",
       "source_short": "AP",
@@ -1427,7 +1427,7 @@
       "id": "c91b4d14f30b0d7b",
       "title": "Powerful earthquake in Tibet kills at least 16 people",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNclYwbUtMRW9UejZxZ2VidWVXd2hXbnkxNGNtNHZrQVNMVW41Q0JZQ2s2Y1BGcnhJNUhWSVR6WWlyUFhXTHZ0TlhyQmNUM1A3ZWwxRGpXNlZEQ2NHX0JjTXRZdmFMV1MzSkRVQTM2QU5wbC1fN0tXQUxON1ZlT1Jzd2ZCUzFYWjc0MldBZVR2U2VEcFRhS0NCM2F4aEUzcmQxamY1MThSbWQ3WENsODI5TdIBtgFBVV95cUxQT3Bta053czh0TjJLUnFNNWN4ekQ1WE93c3Vwc19yYU41aV9GYWZfVG1zdlpHX29LTXNtUTRBNmJwLUxmSVhKVlhyTDV5WmQ5VmUwQlhSbWh6aVNvMUpPNkNjMmpSZEM5TXcyY2NzNkgwbEp1MDJodWlaXzM1Q05ELVlIYWdPeXBqM2RyUExFNGx3eURjelhsUUQ3c2xZbTJ1M0FDam1ZYTFkbHl4MktJdHlVZjZoZw?oc=5",
+      "url": "https://www.aljazeera.com/news/2026/10/22/magnitude-7-earthquake-kills-16-people-in-chinas-tibet-xinhua-reports",
       "source_id": "aljazeera",
       "source_name": "Al Jazeera",
       "source_short": "AJ",
