@@ -1,13 +1,13 @@
 {
   "meta": {
-    "updated_at": "2026-12-30T13:09:01.372551+00:00",
-    "updated_hkt": "2026-12-30 21:09 HKT",
+    "updated_at": "2026-12-30T14:09:48.398273+00:00",
+    "updated_hkt": "2026-12-30 22:09 HKT",
     "lookback_window": "7d",
     "total_articles": 663,
     "priority_articles": 44,
-    "new_in_run": 1,
+    "new_in_run": 0,
     "sources_total": 19,
-    "sources_ok": 18
+    "sources_ok": 19
   },
   "priority_regions": [
     {
@@ -83,7 +83,7 @@
       "fetched": 17,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-30T13:09:01.372551+00:00"
+      "checked_at": "2026-12-30T14:09:48.398273+00:00"
     },
     {
       "id": "bbc_zh",
@@ -96,7 +96,7 @@
       "fetched": 38,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-30T13:09:01.372551+00:00"
+      "checked_at": "2026-12-30T14:09:48.398273+00:00"
     },
     {
       "id": "guardian_china",
@@ -109,7 +109,7 @@
       "fetched": 20,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-30T13:09:01.372551+00:00"
+      "checked_at": "2026-12-30T14:09:48.398273+00:00"
     },
     {
       "id": "cnn",
@@ -122,7 +122,7 @@
       "fetched": 100,
       "matched": 13,
       "error": "",
-      "checked_at": "2026-12-30T13:09:01.372551+00:00"
+      "checked_at": "2026-12-30T14:09:48.398273+00:00"
     },
     {
       "id": "ap",
@@ -131,11 +131,11 @@
       "group": "international",
       "language": "EN",
       "note": "Google News RSS",
-      "status": "error",
-      "fetched": 0,
-      "matched": 0,
-      "error": "HTTP Error 429: Too Many Requests",
-      "checked_at": "2026-12-30T13:09:01.372551+00:00"
+      "status": "ok",
+      "fetched": 100,
+      "matched": 23,
+      "error": "",
+      "checked_at": "2026-12-30T14:09:48.398273+00:00"
     },
     {
       "id": "reuters",
@@ -148,7 +148,7 @@
       "fetched": 100,
       "matched": 5,
       "error": "",
-      "checked_at": "2026-12-30T13:09:01.372551+00:00"
+      "checked_at": "2026-12-30T14:09:48.398273+00:00"
     },
     {
       "id": "aljazeera",
@@ -159,9 +159,9 @@
       "note": "Google News RSS",
       "status": "ok",
       "fetched": 100,
-      "matched": 27,
+      "matched": 28,
       "error": "",
-      "checked_at": "2026-12-30T13:09:01.372551+00:00"
+      "checked_at": "2026-12-30T14:09:48.398273+00:00"
     },
     {
       "id": "bbc_search",
@@ -174,7 +174,7 @@
       "fetched": 100,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-30T13:09:01.372551+00:00"
+      "checked_at": "2026-12-30T14:09:48.398273+00:00"
     },
     {
       "id": "scmp_china",
@@ -187,7 +187,7 @@
       "fetched": 50,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-30T13:09:01.372551+00:00"
+      "checked_at": "2026-12-30T14:09:48.398273+00:00"
     },
     {
       "id": "rthk_zh",
@@ -200,7 +200,7 @@
       "fetched": 20,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-30T13:09:01.372551+00:00"
+      "checked_at": "2026-12-30T14:09:48.398273+00:00"
     },
     {
       "id": "rthk_en",
@@ -213,7 +213,7 @@
       "fetched": 20,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-30T13:09:01.372551+00:00"
+      "checked_at": "2026-12-30T14:09:48.398273+00:00"
     },
     {
       "id": "mingpao",
@@ -226,7 +226,7 @@
       "fetched": 100,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-30T13:09:01.372551+00:00"
+      "checked_at": "2026-12-30T14:09:48.398273+00:00"
     },
     {
       "id": "hk01",
@@ -239,7 +239,7 @@
       "fetched": 100,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-30T13:09:01.372551+00:00"
+      "checked_at": "2026-12-30T14:09:48.398273+00:00"
     },
     {
       "id": "now_news",
@@ -249,10 +249,10 @@
       "language": "ZH",
       "note": "Google News RSS",
       "status": "ok",
-      "fetched": 34,
+      "fetched": 33,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-30T13:09:01.372551+00:00"
+      "checked_at": "2026-12-30T14:09:48.398273+00:00"
     },
     {
       "id": "stheadline",
@@ -265,7 +265,7 @@
       "fetched": 100,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-30T13:09:01.372551+00:00"
+      "checked_at": "2026-12-30T14:09:48.398273+00:00"
     },
     {
       "id": "oncc",
@@ -278,7 +278,7 @@
       "fetched": 100,
       "matched": 3,
       "error": "",
-      "checked_at": "2026-12-30T13:09:01.372551+00:00"
+      "checked_at": "2026-12-30T14:09:48.398273+00:00"
     },
     {
       "id": "am730",
@@ -291,7 +291,7 @@
       "fetched": 80,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-30T13:09:01.372551+00:00"
+      "checked_at": "2026-12-30T14:09:48.398273+00:00"
     },
     {
       "id": "gdacs",
@@ -301,10 +301,10 @@
       "language": "EN",
       "note": "UN / EU Official Alert Feed",
       "status": "ok",
-      "fetched": 122,
+      "fetched": 123,
       "matched": 3,
       "error": "",
-      "checked_at": "2026-12-30T13:09:01.372551+00:00"
+      "checked_at": "2026-12-30T14:09:48.398273+00:00"
     },
     {
       "id": "usgs_eq",
@@ -314,10 +314,10 @@
       "language": "EN",
       "note": "Official USGS M4.5+ Feed",
       "status": "ok",
-      "fetched": 464,
+      "fetched": 463,
       "matched": 6,
       "error": "",
-      "checked_at": "2026-12-30T13:09:01.372551+00:00"
+      "checked_at": "2026-12-30T14:09:48.398273+00:00"
     }
   ],
   "articles": [
@@ -13102,7 +13102,7 @@
       "id": "60828328d154aa20",
       "title": "How did Typhoon Dolphin unleash extreme rainfall deep inland across China?",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOEZ1U3dXczdOVXRQYnJpNmVMVVJfRmdQRVNwY3dGR2U4RDNHM216dHRRLVJfQU5YM29rR1ZGS3FvZU9EX05uX3JuODgtOWpTU2ozSHhPRWtkRlV0ZHozbVNqUmFsS0NmOGJpeEFaSWdDVWJhT1o0NHdhallUV3g3bWh6U3A4azZfS1pmZlQwRklibnZNSElYSkJtVkY2a2tUUjFiUEprSGxBcVpGWnRpdlRDeVQ?oc=5",
+      "url": "https://www.scmp.com/video/china/3364010/how-did-typhoon-dolphin-unleash-extreme-rainfall-deep-inland-across-china",
       "source_id": "scmp_china",
       "source_name": "SCMP (China)",
       "source_short": "SCMP",
@@ -13128,7 +13128,7 @@
       "id": "a28800104384532f",
       "title": "浙江長興極端暴雨引發泥石流民房倒塌 致1死3失聯",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxOSXNQZkswX3VxcUxUMjZQU0lfc2NjdXBvcmJ4SVFKWngteTJoRDB1a0RTUXBhdmNMT2RLamNFV0Q4dE9wOWxzcG96S0g1X1VrUk9jQmxNMFdxTlhRQk1ibWVpSElOYm5IRV9EaDd1eHBsajhlMjJNS1lDWDZKY1FxclkxXzZXLW5vb25uZjRNel9NZjVpZG80eFFfWV9vQThtUm9xRUptd0tmMGRZSGRldl8xZzI1SmkxcVFwdGk0Z054Z180NHNuYi1rb29RY2diYm0wZVRnLWZCdE5ENDU1Zk9kVlE5OWdQMzA2ZFM2bzdDV195dU9lZlNmU09aWFJPQld1NkZpbXBHdjFhaHlWQ0UzaTJEQWROZGF4T1R0VWRoZWdVazlzQ0JScTdrWDRjWG9PQWFHb190ejk3RVVyeUpLYXB1blNGMTk4cWtzTGQ4T204NnpESnhuTGFoZnozZmZIdDZ3cU5seXJna3MybnhLUUIzUQ?oc=5",
+      "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60380015/%E6%B5%99%E6%B1%9F%E9%95%B7%E8%88%88%E6%A5%B5%E7%AB%AF%E6%9A%B4%E9%9B%A8%E5%BC%95%E7%99%BC%E6%B3%A5%E7%9F%B3%E6%B5%81%E6%B0%91%E6%88%BF%E5%80%92%E5%A1%8C-%E8%87%B41%E6%AD%BB3%E5%A4%B1%E8%81%AF",
       "source_id": "hk01",
       "source_name": "香港01 HK01",
       "source_short": "HK01",
@@ -13154,7 +13154,7 @@
       "id": "591073e2fdfd0db3",
       "title": "白海豚暴雨襲河南 屋苑地庫外牆遭暴雨沖垮 洪水瞬間湧入｜有片",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMivgNBVV95cUxPbFBqcnppWUo5SEk1aDlPRjFjNTh1SGZYbjNEVnFOUGFjZGxDY1ZoeDJxaTF4RnhiYW9XZFhTYzl0cFhBNzNsNERrSVRTeUtKU3RXakFYcHdsSTlwcnM5dm1SRUNhX0xPLVd6T2hHUXU4NFFVQlBvY3R0QTl3VUFZdFRZbTRJTS1zeXQ2eS1oUk9GQTg1bnQ3bjVvUmFjbmR0bURneTdUYlBkUHZ2REgwWmVWNjRocDFZZ3NCSmZISENCVHd6NFBFT2tEZ21zMUtVVFZLMjdLTzVlNmhjRGZrN1puVmVVRnprU1dwZ3lYX1N5RGpycHB3b3pQQWJYZzNzNkNxZXl4bUV2cHJiRWJKcXlMR1hEQWJWdGhUT1R4UEZLS2VEandVZWVNUVFyUHFVRnd6MHR4aklEYUJjd3RZVElNdENQYThrTjFZbEVGZC05cXZYTFBqQkxmZTRnYWY0NjlwR3RQc2txRy10Qlc1OVFycEhxLWttZEwyNXJNVDcxR2lWZndBb0Zib2xFYnpoSWRSMEpTbGs5akVnZEJyTkM4MUJoWUNpY0hvbm80T25XaUlfUHhLR1BLcTZLUQ?oc=5",
+      "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60379684/%E7%99%BD%E6%B5%B7%E8%B1%9A%E6%9A%B4%E9%9B%A8%E8%A5%B2%E6%B2%B3%E5%8D%97-%E5%B1%8B%E8%8B%91%E5%9C%B0%E5%BA%AB%E5%A4%96%E7%89%86%E9%81%AD%E6%9A%B4%E9%9B%A8%E6%B2%96%E5%9E%AE-%E6%B4%AA%E6%B0%B4%E7%9E%AC%E9%96%93%E6%B9%A7%E5%85%A5-%E6%9C%89%E7%89%87",
       "source_id": "hk01",
       "source_name": "香港01 HK01",
       "source_short": "HK01",
@@ -13231,7 +13231,7 @@
       "id": "dc3879b564bf1a75",
       "title": "Floods, storms and landslides: Typhoon Dolphin ravages China – in pictures",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZHA2ODB4aVJKVV91WXo5U0F6SmNpUXB5ZWtxSGY1Qno5UEVQWVZ1WDlZNGxOdzcwN1ptaGVpNTBxbWhPYVBLRW1FcHBoQnRDbW1odGZkYjZ5RUdERV9qUThiaElocXZhZ3ktbzZDTDIwcUNKRmNTV19tLWxXSXktY0puLXU4SVRuQk9RdHhuRWx3MHk2d01MWnJFVmNPZGRBd21hV1pXbG5JazR3UmpLZnlGZWd2MExOYmw1bg?oc=5",
+      "url": "https://www.theguardian.com/world/gallery/2026/aug/12/typhoon-dolphin-china-floods-storms-landslides-gallery-in-pictures",
       "source_id": "guardian_china",
       "source_name": "The Guardian (China)",
       "source_short": "Guardian",
@@ -13257,7 +13257,7 @@
       "id": "468114b87c055cda",
       "title": "Typhoon Dolphin floods central China, parts of Beijing",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPV3hwbDJKd1BtQ0RvWGdiLUJvVG5fWkVqbG1uN25qbWR2bTFFdlp1MjRtZUlSejZqNVk4c0RxR0tLRnpSSzVNU0ZOa2pEbXlLQlJLdnU5OHdsdHJWc01oOHlVZ1lJcUhHaTNycmlqZkJYS2tEM2VMRkRjaEtUQjNxbEh6Ri1OaXg3TDhkOGFHdWt6Nm1YaE9VaktEalp4aElmN3pUQVljS0wxQ0E?oc=5",
+      "url": "https://www.reuters.com/business/environment/typhoon-dolphin-floods-central-china-parts-beijing-2026-08-11/",
       "source_id": "reuters",
       "source_name": "Reuters",
       "source_short": "Reuters",
@@ -13282,7 +13282,7 @@
       "id": "59cf1056770afa4d",
       "title": "Typhoon Dolphin floods central China, puts Beijing on alert for heavy rain",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPX3REYmlxMFRqOEdlVDhZVjhUTE1kaTAzbkxRRlVTNHFfclRYLUxpRGJMYVV4R0IyWVFEVnVHdVZzS1p0Smc4U3FuNnQ3T2phRmVieC1ET3p6YTFRSnM1RXZuNWpOUHp6M2lvSms1UGU1LXBaXzFONC1XVUxTRFBRa1Fkd1VvbUIzMFZjSjhwVHk2em0tLUwwSmk4NEZkZWN0Q0ltTFlYeWJvSldWR1BqRnQ2c2lCT3lBQ2lhVnFwSGphemp1RllERQ?oc=5",
+      "url": "https://www.reuters.com/business/environment/typhoon-dolphins-vast-storm-system-pushes-inland-threatens-central-china-2026-08-11/",
       "source_id": "reuters",
       "source_name": "Reuters",
       "source_short": "Reuters",
@@ -13308,7 +13308,7 @@
       "id": "20a2161a39d0df65",
       "title": "Typhoon Dolphin hits Beijing as city braces for one-third of annual rainfall over 24 hours",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNm40MGItcW1hLV9ROVpGMGM5ZjNPOWFWYjVaZ1o0a0ZuM3ZxSFJYSERaRVpGdU5uaVp4UFN5SG9nUVhEVVItVkRkQW9RX3didHJNRC1GeXltbUVpdTVtMjc2MFV5NjM1Vm41VHpjMnpyaTl6c21fbFhzdjhQX3hIZ29UOHNtTEJHU0NEN29Va1gzcWZtMWZpRnY4c2QxTkt6?oc=5",
+      "url": "https://www.theguardian.com/world/2026/aug/11/typhoon-dolphin-beijing-rainfall-flood-warnings-china",
       "source_id": "guardian_china",
       "source_name": "The Guardian (China)",
       "source_short": "Guardian",
@@ -13333,7 +13333,7 @@
       "id": "3d1053494b5bbe05",
       "title": "How is China using AI for weather forecasting during typhoon season?",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5IS0phNzh2LWJqc1V3WXZCMjRXczMwOHRKSkw3X0ktWmVndXk4YUZRaTA0TmNwQ3U3MFJPMDBFZk5XN2Z3X0ROMEFpQkJrM3pwNlF1VGJKbG5Sbm45SFdyV2Zpc1FGc00?oc=5",
+      "url": "https://www.reuters.com/video/watch/idRW457311082026RP1/",
       "source_id": "reuters",
       "source_name": "Reuters",
       "source_short": "Reuters",
@@ -13359,7 +13359,7 @@
       "id": "1fc0ded73ee6ef06",
       "title": "颱風｢白海豚｣大拐彎直衝湖北 武漢迎強風暴雨 宜昌進入戰時狀態",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMivwNBVV95cUxOQ0Rxa1d5V1kwcEtHRFNVek9MSXNkVVFWWjV5Wm0wb21va1o3UXRyS25aejBxMEg4d2kyZlVQV0VvUWZxSERxNjNwTmF4TGY5QWlLSnVHLWdBb1Bma0lGZXpnM1RGenZqTUlQdnJ6T2s1a3h2bU1uTWd3WXkyWG1DRXVDVXEycDNKVHl0aHo5cEY1Q1Q3TDJ3QXhueWhsZVdCUlktRHBjTGJaTkU4akRscUNnZmpBd3lRbUtFU1hPZnNkMXZ4MGgwZFo0VUVRNXcxZ3dUakFKd1NFMG1JLUZlTmlPSG11UmN6alpEU2dXa0RrQkxUOWpmYUFoeWFabG1JZ2RkWWNhMDU3RTM3VHJJNkxQamotcThKQXZJX2ZUYndKNzdXM3dVc1gxSGl3dDl6OHZvSld4RzU3czNqOGNQbURUbXNkeDliaEFVNERsUHlwLVF2SUhuTU83b1FPaWFfZE95UGR1aGV0VVlJdF84VUhfWnJ1OEkzcy04LWtHbm95aERRdzBGd3hOQ2hUT0E1WFhBREpYWmtDUm12UkxjR0Jrd1NQekpWTEVJUndicFFqN25TLVNHNXBYUE9OZjQ?oc=5",
+      "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60378752/%E9%A2%B1%E9%A2%A8-%E7%99%BD%E6%B5%B7%E8%B1%9A-%E5%A4%A7%E6%8B%90%E5%BD%8E%E7%9B%B4%E8%A1%9D%E6%B9%96%E5%8C%97-%E6%AD%A6%E6%BC%A2%E8%BF%8E%E5%BC%B7%E9%A2%A8%E6%9A%B4%E9%9B%A8-%E5%AE%9C%E6%98%8C%E9%80%B2%E5%85%A5%E6%88%B0%E6%99%82%E7%8B%80%E6%85%8B",
       "source_id": "hk01",
       "source_name": "香港01 HK01",
       "source_short": "HK01",
@@ -13386,7 +13386,7 @@
       "id": "a43772305b1e485d",
       "title": "颱風白海豚｜浙江料連續3日暴雨 河北河南或受影響",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5mZExxb0c3QkJIMjFCaXZjNTNpSWc4OTQ1YmNNZmVjcDF6ZmRubDFyb1I3UktOZUJsTDkyRlp3WHlnczJhNVp1VklZM21JM19vdEE?oc=5",
+      "url": "https://www.am730.com.hk/article/1046671",
       "source_id": "am730",
       "source_name": "AM730",
       "source_short": "AM730",
@@ -13416,7 +13416,7 @@
       "id": "727279504694776c",
       "title": "One million evacuated as Typhoon Dolphin pummels east China: What we know",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONmpfdnVSR0xKQVJtZlN3VzlpSFdZakd2RzlvUE9pREFYWDIyeWVkeU5uMXR1djF5Z29WbkFuVm1kazczNGkyOG5oZWNJcE50YWFFYXpoNEY5QWxuTU45WDlqcVRwVFV6TDIya1pWM1dTak83R1BtQnNiTVozMV96Q25zaFI4M212c3NxM0cybjVxWDFVS0NfN3dmbE1WekRGLUNJNnZrTndKQ29fc054VlBBd9IBuAFBVV95cUxNSUJhZzRCMjNOV0dQai02OUI0b0pFa29VZnVWbU50aDhrajBVUlJQQUFhX0lzWml1MmJtd3JiOHhTVEFVcm1LM1BXTkhydWJ4NjRsdy04ZE9EbEhleE93QVR5VDQzc3JBanFud19RWHJYdWtwajZGVjQ5dno1QXR1X0laVXNQLTN5dzlESFZpNW5xZG1MUWEwbzZrR01rb3VXTTZNVmt6WkVFUzJrTUdrblowZ2h6UTBO?oc=5",
+      "url": "https://www.aljazeera.com/news/2026/8/10/one-million-evacuated-as-typhoon-dolphin-pummels-east-china-what-we-know",
       "source_id": "aljazeera",
       "source_name": "Al Jazeera",
       "source_short": "AJ",
@@ -13468,7 +13468,7 @@
       "id": "84e7f49b7b950bba",
       "title": "Typhoon Dolphin: more than a million people evacuated in China as record rainfall dumped on Shanghai",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMEFMdWhGY3EyeFpWUngzbEZERlFnWTBoUWxLajNUdlRZTjljX1RZUFVacW90WG5ERC1KSTJiS3B2aTE3LTZSNTJrangzS240VGtzcWw5NHRrak1aamZLbGVQSzdON2t4QVYwX0lobXZZWkVqOUw2X3FfN3RoTXhDVGsxQ25YWE1TUWVxWGtBN0wwU0NzYURaNk40Yzdtdw?oc=5",
+      "url": "https://www.theguardian.com/world/2026/aug/10/typhoon-dolphin-china-shanghai-flooding-evacuations",
       "source_id": "guardian_china",
       "source_name": "The Guardian (China)",
       "source_short": "Guardian",
@@ -13493,7 +13493,7 @@
       "id": "3b8a75cafb561931",
       "title": "A truck is overturned by strong winds as Typhoon Dolphin makes landfall, in Wenzhou",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNVmpEQ3B3d2RmeHl4aFJXZmxlNWhZbWxfMl9DUnBGTnZuUTNyNXJJWHJFMnFrQ3BnYkNrM21IQy1wTjExXzh0ZmtnbjZsVUxLclVsZ0dXRl90eHgzMVRuX0VFVnFqbkNueXF3OXVCUTM2Ul9YeUJWekxfM2dybkJKUnltUnZDMXh0YzY3WG9Xa25QQXVtcW1VaXVWQVNVVkVmNmd2Ulg1SWE4UjZyRjBEVjlQYVVDVC10TlNaUHREZFMtS3ZJejVjNENsZHlKMzdqeGlPYUhneVk0UExoNnF3Mg?oc=5",
+      "url": "https://www.reuters.com/pictures/typhoon-dolphin-slams-chinas-east-coast-with-torrential-rain-powerful-winds-2026-08-10/VSF6PHXZY5IOZCMDVCKB3F5THE/",
       "source_id": "reuters",
       "source_name": "Reuters",
       "source_short": "Reuters",
@@ -13518,7 +13518,7 @@
       "id": "68a45e338f7846f5",
       "title": "Heavy rain, strong winds as Typhoon Dolphin makes landfall in China",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE82RnBzb2YzYTdaLUFFNUd2Q2V5dlhqWjdaLXg3YWlJZ1VXUHlzTzJRdmNzSDN5aV85YTZhblZyQkk3SHhPMFN2V0g4bWdtaHBoUkNWRlRLQ1MxSU81TWdmUWV5UXM4ZE0?oc=5",
+      "url": "https://www.reuters.com/video/watch/idRW430910082026RP1/",
       "source_id": "reuters",
       "source_name": "Reuters",
       "source_short": "Reuters",
@@ -13545,7 +13545,7 @@
       "id": "50d5ab4d7b93c51c",
       "title": "Powerful Typhoon Dolphin makes landfall in eastern China",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYkZUekNPZHJxZEk3MU5YQ1VBX2xERm8zZ0NlcXhsQ3locUUxcElCcmIwVGVibUk5LVZoMDdaODNSN1hGTl91MUNBWExNUE9CRVRyM2xnX1FWOElVSXRUd3BlVV9fUzZrQnFTUUhJeVR3WDduaFVtNm9hZGxuVHVJVUZiS1NRMnRjalRhenBydWhTQ19Cc3RWYm5B?oc=5",
+      "url": "https://www.scmp.com/video/china/3363511/powerful-typhoon-dolphin-makes-landfall-eastern-china",
       "source_id": "scmp_china",
       "source_name": "SCMP (China)",
       "source_short": "SCMP",
@@ -13572,7 +13572,7 @@
       "id": "774480cece3c12a1",
       "title": "Typhoon Dolphin update: Forecast of heavy rain for Shandong, Henan, Hubei, Anhui, Jiangsu, Zhejiang and Shanghai cities",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9qai1wQmR6UlluZFlrV2xKbWEybmhaVUZFcy01UkJQQVdOMG1Bc0pvSUlrVG5KUHpzMTFoOXdKVmpTdkJnQS1HcEpseDluMEJkazIzNkkzQWd2THZV0gFiQVVfeXFMT3l1R3lsc0pUcERONFd5UkFnUHk4Y3c3SHN0bTdxYWhqci1FVkc0MFJhWkxNZlFUNldZeXBLOHFWaUgzNkU0UDE2SVVBenhUcWw0eDFFM083VnZlRHI3Nlc5V1E?oc=5",
+      "url": "https://www.bbc.com/pidgin/articles/cdx8dlr1vv7o",
       "source_id": "bbc_search",
       "source_name": "BBC News (Archive)",
       "source_short": "BBC",
@@ -13603,7 +13603,7 @@
       "id": "15bfe6bde90ad181",
       "title": "最大風力14級 多地提前撤離21萬人 颱風白海豚兩次登陸浙江",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ZRk91b1JFX0R0MDd2ZDRvOXRCbUt4clhzOENvOXlTVWxSUTFYVk9CVzhzeEM0R05HNGVyVGlHTC1ZZFg1S0Y3S3V6SXJDQ255MWc?oc=5",
+      "url": "https://www.am730.com.hk/article/1046511",
       "source_id": "am730",
       "source_name": "AM730",
       "source_short": "AM730",
@@ -13628,7 +13628,7 @@
       "id": "1cb5e87eb56865d6",
       "title": "9 year-old boy swept into sea as Typhoon Dolphin slams Eastern China",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRXYwNFVfUXc1QmhOaFB1OVZHNTVvQ1hZWDdUVjh6WmRTWkNlbzE2d1B1dXpsY3lzQ3oxb1dfOWFuZlhTd2FFdlV4SVBSbXZNbUlkQVVGN0tlWks0MjlmTXo0ZEtLQWFXWS1aRnBDX0FKaU1aSlR1SEZOYmRFcnRXa2pkcUQxdUp0UHJJemlJcHdXMHh6YXRfTU9xTkQ2UktseUpYNlhfVENqZlFmMEVodDR0cjJCX1BhUUc4VHlxVVJrM0ZVNHlVSDZJVVpTWlZr?oc=5",
+      "url": "https://www.cnn.com/2026/08/10/world/video/9-year-old-boy-swept-into-sea-as-typhoon-dolphin-slams-eastern-china-mike-valerio-hnk-digvid",
       "source_id": "cnn",
       "source_name": "CNN",
       "source_short": "CNN",
@@ -13655,7 +13655,7 @@
       "id": "68a11f9b41578cc4",
       "title": "Hundreds more flights are canceled as Tropical Storm Dolphin causes flooding in eastern China",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWlhwTk85MEdiQ3UzOWRkSFpQYTh3a29HT2I2U1dmMVRoY0dVczZWenAxblplYXBrTVdMOThNcVMtUFlwWVVobUV6SlVCT01fUVVUQ3ZlS1FWUXNYQks0LTk3VS1UZDF6aklFTFZTUl9vRHVzMFQzOTd4YlJibmZadnp1MHpyNTdLVWs4UTVUVzNWWlpOYTNLZ043MTRVRm1qMlR1aF9FMEhMbUU?oc=5",
+      "url": "https://apnews.com/article/tropical-storm-dolphin-china-taiwan-philippines-8d9e687f8599d12f050daeca261d7fa2",
       "source_id": "ap",
       "source_name": "AP News",
       "source_short": "AP",
@@ -13683,7 +13683,7 @@
       "id": "858865961338aa98",
       "title": "Powerful Typhoon Dolphin hits China, prompting flood and landslide warnings",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPalNDekt2WjZ0QXdEMlhNRF9LWXhPc3NMamRNajVwZlhveUdlZFZTc25GVHFUaE10NDJEMjVjQjRqTkY1a3hhaGJhX2tpSXczTmRISUU5MkhjQ2ttX1lnOHg2dGo1ckJWVGdjNmdoWWNsbklzVWJ0cjMtUzVrWXFZNjVZRDJCbzY4aW1QazJ3N2FJOUVyc20xQWRUekJPSEs4eFhxZGNNQjFCUWZOQ3I4MUMwUEJ6ZUxpUGfSAb8BQVVfeXFMTndZMy1jNFpyWFFLUjVCM0MzNFNvRVd5dGZmbVFJdkk1VmJBNmdqVUNmWThocllSbUZuSzNFNmEtRk1OM3JhN3JiWEQyRnRKWV9VZE9iQnlUc3ZBR2hwY1VGZndxQ1pzNmlSZURmOEN4bXNncC1MckZqaGpFTEpwTVgxZHprQjVvWVdkWXNMV0VuaWlVcnZSbGJselVBeGN6SUllRjZwcVJ3QzlORXpMSXJSVDRESnFVcU9ISVJoU1E?oc=5",
+      "url": "https://www.aljazeera.com/gallery/2026/8/10/powerful-typhoon-dolphin-hits-china-prompting-flood-and-landslide-warnings",
       "source_id": "aljazeera",
       "source_name": "Al Jazeera",
       "source_short": "AJ",
@@ -13711,7 +13711,7 @@
       "id": "a80af033f68c2798",
       "title": "China evacuates a million from homes as Typhoon Dolphin arrives",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTFBlcDBjdHpIWWJ4V21pbVF4RFFCTHhQeER4Z1o2YnJhbVdSNXF0VlBSMUFXMUd3Vld0ZG5uODJXV3pDTndkSjl1X2VNTTBZQjNCOXY4dG54QkcxMmRibExiYXVybmJVMzYxQ2hlc1p6ZDRaWURRcS1fdHBVa3pDdVphdGZKSUVobWJYZnRMMXBWd0ZXTzltbWhmZDVVVVVJZ3RTVG85eXN3a2VRekJ6UEVpZmXSAboBQVVfeXFMTnlMeTFCX2FrMTVyd0NSOE1YSVk1eC1MZkRKM3NMWF9NaTZVckxtNTBROEpYaXA2LXp4OEkyaXg3RW9UWUxoc1FVbWc2RF8zcDJxeDlQc3h6TkN6R0VaNTJFOGFJeFNkTmpXQWlpQlhNeF9ZbmJTWGdXMmNDVkNEZENYRkxVY2N3NmNYWUFFLUVraXlFWTZxLXh0c0NsXzd3MXpWaUtyS0xtbkNQb1Zvbk9NVGhkZFMzYmpB?oc=5",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/8/10/china-evacuates-a-million-from-homes-as-typhoon-dolphin-arrives",
       "source_id": "aljazeera",
       "source_name": "Al Jazeera",
       "source_short": "AJ",
@@ -13737,7 +13737,7 @@
       "id": "f65a4e169a0a3b35",
       "title": "Tropical Storm Dolphin batters eastern China with heavy rain, strong winds",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQUFUMlFNMlhxck0zaExWRS00RUhQVUk5U0dxYmJkZEZsUTNWQ2JiRzVkU3FVX1F5cGUxcnN2dWppM0ZSeGRXOVAzcm4yMURWY2RPRHd5NFU5RHF2WmhPelp5ZjZ6eFlqQ2JJUVQ3MkREdEtxbFlVYjJnNlFyYTNNbi1Eck1fZGxGQlpzN3BoMHVpRVBCTlFIZlBjXzlGVmsyYXdUajR4dnVXRmw0S0l2cnlIZVXSAboBQVVfeXFMUDNvY3ZtZ1RqUXJRbVdGeWpFLXFDcHJXTmNiMFMxdFZMXzlBV2VoZUUyV0ZqUC1XS25JTWVoRzJaRnNURjc2WFBLRk43dXllTHVKS1RlektSU2F2LWtjalliRkJVcDJETUpxczNjTTkwVHZfekVpd3pZUlIySDJpc3FULXJSRmc3WmM0OHFFMTYzUnJfOWVIdGxodjNmZjdPZk9EV09wMG9FbEh0SjJpMU1pSk10b1Y4VjlR?oc=5",
+      "url": "https://www.aljazeera.com/news/2026/8/10/tropical-storm-dolphin-batters-eastern-china-with-heavy-rain-strong-winds",
       "source_id": "aljazeera",
       "source_name": "Al Jazeera",
       "source_short": "AJ",
@@ -13765,7 +13765,7 @@
       "id": "7c0c4334342ebacc",
       "title": "Typhoon Dolphin hits eastern China, more than one million evacuated",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOclljRjZ0cHBBUlM4aFNqUHlvbVExQU45N3dtTHFNc3RTX0Z4OUlmRXNkUjNCM291TDdnTXlJNWhlZ3h0MUJlblpaMTNEbHIyckZ1NWROZkR4cEdIMm5rZ1MwMjBHdWhaWDRRbTF2dmQ4UVV6eThMdVZ4aXVENHBzTml2Wm8tR3BDRXdQUkdaTUtRM1VqblJFSkRCZ29lczJZNnplR2ZyU0Zfb2Uz0gGyAUFVX3lxTE9ULXZDY1lBdzE3dFlBYmRfTGRfZUVoY0ZVaDZpQWRWTFF1WE1iTU5iQURPYkhaM0ZVYzZlZmIxeW5iOEgxampoaW9hem5RbzhsazNxQnd0VGd5bWdDX2N1STVPdlJYY0YtZ3JROFdtQ2hpeU04c0l6anFrYS1ITWpLQXZWSnFONENPWm9OMU1XWkg2T1NnM0wwcFZVOTF0Q09PMU81T2RkSk9mcThFV1hiRlE?oc=5",
+      "url": "https://www.aljazeera.com/news/2026/8/9/flight-cancellations-evacuations-as-china-braces-for-typhoon-dolphin",
       "source_id": "aljazeera",
       "source_name": "Al Jazeera",
       "source_short": "AJ",
@@ -13792,7 +13792,7 @@
       "id": "fb3089e973911221",
       "title": "Typhoon Dolphin hits China's east coast, over 1 million evacuated",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRXZOaG5zYjRBVnRvRWkzcnlTVldKWFA4MHZHSEp3VF9NSnhWVW5fX1FNTlhmdUhYOEZfWWV1S2cyUXQtSWxCbGktRnhheHo3M3A0VHpYUGx5NHhFdXkwSUhLR25jajJoNlhkZF83UFkxSlN4eVFyd05tdjNpMUNIUVNBN0x3cjFJUWpfQ3AtbkRqbE9FTWk3MHZhWDMtRG5TekI4Nm8xcjJmZDdDVmdOYXBreU5WR1RwXzBnTnZYYTNLQQ?oc=5",
+      "url": "https://www.reuters.com/business/environment/typhoon-dolphin-set-hit-chinas-east-coast-triggering-flood-warnings-2026-08-09/",
       "source_id": "reuters",
       "source_name": "Reuters",
       "source_short": "Reuters",
@@ -13818,7 +13818,7 @@
       "id": "17ddf2d8b08727a1",
       "title": "Typhoon Dolphin makes landfall in China as its strongest storm this year",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORlBjNUhLQWdPRGhzbDJVa2NCWERHY2Rka0pKd1ByckhZM2pFYlhYMGE3eUJfdml5YXVKTFJURUhOcFdoNmk4djhGaG1lTF8yRURfakFRcllCZ2hSVmhFY1hWTlB6UkxzUlZhUjJfM01UYWtzUGtGNmhON19KOGhWMzJuVWplTkxrYVF0NEFSdV9OSG9Sc1BKajB6eTl6X1M1Z1g3cmxvRXRwd1NOV3VaLUhJNFdkbXIwS2c?oc=5",
+      "url": "https://www.theguardian.com/world/2026/aug/09/typhoon-dolphin-makes-landfall-in-china-as-its-strongest-storm-this-year",
       "source_id": "guardian_china",
       "source_name": "The Guardian (China)",
       "source_short": "Guardian",
@@ -13844,7 +13844,7 @@
       "id": "0f589f8c291807c1",
       "title": "Red alert: Shanghai cancels 80% of flights as Typhoon Dolphin makes landfall",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbzZWd19pLTl1aWpMaXpCUkJwVEtDNmUxVktwWGg4SGxtYWxUdmVWS0xkRjVvWEFwcWE2QzBSV1NDNnJBUjBvSzAyOTRIR3J4cm9xUXdzUnNDTFdYaHktV3kxbFJXWXJwTlZiNFo5VjhKd0FJaFVEejZvaTdJTU5obmNWOGNvaGZ4MXpKaG1HQ3FFWm54ZEJtZ0dXSWUybWQ4T1k2QlFfaDdiaU9V0gGsAUFVX3lxTFBoem1TdGNRNTJWQkRNdGdYd3o0XzhqUnFqcE10VXdJVTZNMUdETVdRcFA1MFd1a19hMUZrMnN2c0JfQlFaZl93RmI5YUNjcWRLNXB5X3VmSmFVX0JfOHF0XzNlRkRCZUNvN254U1Qyb2FIQ3gwamZtZ2QyZm43UXNBSV9LVTdVVkw2X1RTQ1NBRmtoMUhZWlZYSHdzU0xvNU80VFlVQVF5aVU3dWI?oc=5",
+      "url": "https://www.scmp.com/news/china/article/3363428/red-alert-shanghai-cancels-60-flights-typhoon-dolphin-closes",
       "source_id": "scmp_china",
       "source_name": "SCMP (China)",
       "source_short": "SCMP",
@@ -13869,7 +13869,7 @@
       "id": "7558f8fa6b15ffdf",
       "title": "Chinese boy, 9, missing after being swept away by wave during typhoon’s approach",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQLURDa3YzdEtEUGRrZTZjZmNFMTJuOG5XT1VlWUpJMG5CSWMtUXgtZlJkUEpZWVhyYjhjQW1XMDQ3d1l4MlhlaUFkR3ZGenY4WEgzNjR2QlpFN2dBVmdJdFZVcHk2bUNtaVM5WU1Wc1pjajVCM1gxWGZWeHRWNXlsRFRjMmlpdTdqUWE2Z2ZodFNEMVE0dERNTVpUUHM5Ri1LT2FaN1ZxaWJLLUo4QmlaN21tQWdKX2tvTTI4bW5hQUJDQTI1a2FEV25B0gHKAUFVX3lxTE9UdnN0UV9kb2daUlJ3anFpdFdWTXFlczZuZ0VobTZweGNEVU16cWo0c09icUdmdWdiaDFBcTRNN3h6ajE3Uy1XYW9CM0VMTVE1U2JvWjBLRzFRSFE0amozMXRXX193dGEzaW5WYlhDVzRJeDlmWXBzSkhybmhmMTlpVXlaTFdId0hjV19ieXMwWmxmUDhPZlZDcG1kLU1yMlB1ZEV0U1hQcmd4R0RoNEhYZkExbG1pVUFlZGxhUHR4RXJYTGFSbmgwdkE?oc=5",
+      "url": "https://www.scmp.com/news/china/article/3363450/chinese-boy-9-missing-after-being-swept-away-wave-typhoon-dolphin-approached-coast",
       "source_id": "scmp_china",
       "source_name": "SCMP (China)",
       "source_short": "SCMP",
@@ -13896,7 +13896,7 @@
       "id": "1115e55b67e0e48f",
       "title": "Shanghai cancels at least 1,300 flights as Typhoon Dolphin hits China’s eastern coast",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdGtvcElBNThyOFktNjcySXRiVGJNaXBiMnZCNnFmQi1QaTc5MVRLck95ZjMtdGtvT0hUdms2dGV1WXJOekpxYm1sZkd1cmR4dzlkMDNJUGRWZzlMT0F1UENhRG5zQXZNc0NuUDlVMWFFTUpacnZNREItSTVaLUhBeQ?oc=5",
+      "url": "https://apnews.com/article/typhoon-dolphin-d40f4d49b0d89935366f360f1f13afd8",
       "source_id": "ap",
       "source_name": "AP News",
       "source_short": "AP",
@@ -13921,7 +13921,7 @@
       "id": "9460330866e756b7",
       "title": "颱風白海豚｜上海浙江福建等地近21萬人撤離 超市出現搶購潮",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1fUWhpc3FuREJ5YWl6STVyWVJiYmdCc280cUF6ekJfVGFFTUM5SWlZb3E1b0FoczRRQ1Z0YXEzOHotelNLQTN1dW92MFNnYXQtZXc?oc=5",
+      "url": "https://www.am730.com.hk/article/1046404",
       "source_id": "am730",
       "source_name": "AM730",
       "source_short": "AM730",
@@ -13950,7 +13950,7 @@
       "id": "20eea57a959a0478",
       "title": "Typhoon Dolphin hits Japan, heads towards China",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUWdLMlczbkcwQkhTU2hXeDdEWXd4Z0hhRmdvNTF1MlN4MWMtbEVZU09NWEdSOTU2c3RPR3JmVEM5aVZfNzh0NXZTMV9KZU1LVk5UemgwRGhQSGN6QWxjYzZyQmQ3QmxTUVFKMjh3aldEa3FkNnFhUkhPRDd1RlU1YmdQejVqSVBiOGVfZjRIc9IBlAFBVV95cUxQdFNNS3d4Wi1UVHRxbzRfbGtIRmF3UHdOcUhNcEhDRUt5R2N2M3VTcUotdTlNV0toeGkwcHo1WVhiVlFIdnVSMWQ4bkNhcGEtbkwxOXJSTnZteHZfR29rY2xTVHVLaXRJSVRLRnU0VG82SG1lQTdOeWQwcW42djVYUF80T01UWms5SGVZSVpZTDV0MzFm?oc=5",
+      "url": "https://www.aljazeera.com/news/2026/8/8/typhoon-dolphin-hits-japan-heads-towards-china",
       "source_id": "aljazeera",
       "source_name": "Al Jazeera",
       "source_short": "AJ",
@@ -13976,7 +13976,7 @@
       "id": "fcdc2da9b9b12978",
       "title": "Typhoon Dolphin hits Japan's Okinawa, China shuts ports ahead of landfall",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPb0J4a1l5M0xKRnRfV3I3SVhteEVqM2NOTVdiWnNYMi1zMlZ2WmtydHpDZmZvenRoMWRVeVBmSmotNldBa3U1bGRtcUhqZHdaam1oUDRCYmVoUVlTZkRrbEhuXzJzUTYtVU9GcUFzdXdjNm54S1o2ZlJfTm90bnJWYnBqRVR2TUQ2bWRsWVVlUlRSbWVhWWpYemp1S0c0a3ZSenZzZmdWODVYd1VINDhtSjlOZHpZSDVJbzFUVEVMVFh6YWs?oc=5",
+      "url": "https://www.reuters.com/business/environment/typhoon-dolphin-hits-japans-okinawa-china-shuts-ports-ahead-landfall-2026-08-08/",
       "source_id": "reuters",
       "source_name": "Reuters",
       "source_short": "Reuters",
@@ -14002,7 +14002,7 @@
       "id": "ac84e5caf3b82a05",
       "title": "Typhoon Dolphin batters Japan's Okinawa before bearing down on China",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1GRFItSGN5STI1S3plWkNyamltZkZQcEx2dmZsVFlMeGFRUkkxX0NUMmR6QzdLUzdRMy1OeXBLek5aNlZZVU5tWDV0YUxITGpKQllDUE9MODU2UQ?oc=5",
+      "url": "https://www.bbc.com/news/articles/cvglp2zlvrlo",
       "source_id": "bbc_search",
       "source_name": "BBC News (Archive)",
       "source_short": "BBC",
@@ -14028,7 +14028,7 @@
       "id": "3bd0fea2203d00f3",
       "title": "Typhoon Dolphin grounds hundreds of flights as it approaches eastern China",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeEltMjBCdlpOWVF3MWJ4dHE1RkdFZkl5dExhNlBFbHlsRGU1YXNDdGVaVXpUeHczZ2lmVEJVbEFWV01KYUNlMXcwN1Z6c294OW1fS3JLQzhZRHM3QjdVR01UTS1PaER3R2x2QmlWS1VkVk01QkdTZzF6Ymw0TzdDd2JnQTByQldwN0duZHNFa3Y0SlhOV2FiVjZxeC1oWWRlcUlyRkJLaWJPaTY2V2hoTXNseEd1V1ZRdmdDY9IBvAFBVV95cUxOTkM2dzdXX1lNb1JhSnZMYkJPbHg5ODUwZkhvWTVXZGN3d2tpNVVDV2RjM1FveDN1XzVzcXZIS05oQkpPSEF6VFlocWtoTERtTXg5QlhRVVNhM1NHZ1BLcm5fYjRvMGhBM0dZUlBVVXhYMDlwYi1TNjYwTWFFS1pSOHpYeFhOUFpqemZXMy1Cc2Q4NHNVZTRGRUZudUw2djhDVjE0NG5maDZaVFkwbHBEOVdnSTh5VmhVMGg2MA?oc=5",
+      "url": "https://www.scmp.com/news/china/article/3363380/typhoon-dolphin-causes-flight-chaos-china-shanghai-set-enter-danger-zone",
       "source_id": "scmp_china",
       "source_name": "SCMP (China)",
       "source_short": "SCMP",
@@ -14055,7 +14055,7 @@
       "id": "f9cceec177c5349f",
       "title": "Chinese scientists find some Yangtze flood controls may do more harm than good",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSkU1eDJvcHA3QkRmeWJKZnpBTWtRQkZXNkNtWGhhbmhnYS1TWGczeEc5MFgzcEpPb3JkenVIdTN3WmVHUFpiVGZPclJwNnpLems5azdkMTFSRk41WlZpM3RLZmNzM0NHTlZ5SFpSVXZfYWdsSGd0ekpsVjJEb0l3RkdrckFVb2RaMU5hOEZyRXBLNllJalBRRXhwOTd4MVhNeEphcnRmU1o2Smd3UHpETjFCSWpyb3N6WWNtTF9jVFdSR01MT3p2ZtIByAFBVV95cUxPQ29TdGNQSGR2dkpZVjktdTZwU0FVR2k4YlZmZl9OY3BjY0V4VFpyeE9PRWN0UFdyNDc3djdDOFBoZUtFSjNwdG1GdDZjLUhSbWJJT1duSUVva2g5ZDc1eFJHYnExM3FlR014R05acWFyOENFNkZSU1d1WWs4eFg3Vmo1cWhsWXFuVmE1eGczb0xUcmNoNjVNelVESDZvMFR2T1AzaFd6LVZaXzBZMnNYdWc4UzFHNFRkb1RWbkRENzhGOEFZY2FEUg?oc=5",
+      "url": "https://www.scmp.com/news/china/science/article/3363133/chinese-scientists-find-some-yangtze-flood-controls-may-do-more-harm-good",
       "source_id": "scmp_china",
       "source_name": "SCMP (China)",
       "source_short": "SCMP",
@@ -14082,7 +14082,7 @@
       "id": "fb34fc081f89bdf6",
       "title": "四川宜賓市高縣地震 有外牆倒塌致1死6傷",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1QdFNsSjV1aGJsNlVERkEzeDFSMzRZWWFrYmZWRm81R0VUbFB2MVpUUmRuMy1sU203U2NZYjlTR1N4Q2NJVjlDeElZOW1OTkpTT3JKckVyLUpVRFgzelJEUFFrcEhiZFlnSjh5Ng?oc=5",
+      "url": "https://news.now.com/home/international/player?newsId=657738",
       "source_id": "now_news",
       "source_name": "Now 新聞",
       "source_short": "Now",
@@ -14107,7 +14107,7 @@
       "id": "aaa22f027dcb89be",
       "title": "Eastern China braces for Typhoon Dolphin, shutting schools and tourist activities",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTm0za0swNG1VbTNRVnl3M0wxMkJTUnA1RXh1aXhIZDhkZmltX0dObFFlUnRhQUVvRXVZVkNJOEQ5aThzaVhlalNoazVna2F2OVNlbUJyZG1FazhMWTJXeHJ0djcwdFkxUDhuNjZfMzZpaGJTcEJCNndMaEd0ai00aTh3T3hDRml5Yi1pRlZrNkoxUHg3?oc=5",
+      "url": "https://apnews.com/article/china-typhoon-dolphin-zhejiang-6534c6d39b7119e19e4e901c0e3aa999",
       "source_id": "ap",
       "source_name": "AP News",
       "source_short": "AP",
@@ -14134,7 +14134,7 @@
       "id": "c70bf03598c2b4ba",
       "title": "Heavy rains drench Beijing as China braces for Typhoon Dolphin",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaE9ueWh4LXNJcW1yYjVqLUZRZ2Jjdk4xelBoRzdnMVNZeDhCeUg1blhmWUZoMkc5ZEwxVm1RTFBRZjRVZ3doaGU4RlR4STVZVDduLWdxVTNPaElwQXNMc21DVVhicVg1a29oOW5WT2kxNHkyMWRNQVMtcTVKc196eHFheXlBVkFMR1lnNEhfaV9jY1BlRlBPM29uRGdjOWczajBkNlpUVVFac3gxSGxJdWJ3?oc=5",
+      "url": "https://www.reuters.com/business/environment/heavy-rains-drench-beijing-china-braces-typhoon-dolphin-2026-08-07/",
       "source_id": "reuters",
       "source_name": "Reuters",
       "source_short": "Reuters",
@@ -14159,7 +14159,7 @@
       "id": "a52fb53ce11360ae",
       "title": "One killed as magnitude 4.9 earthquake hits southwestern China",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNREkwU2F3d2ZIY2JFc3N3X1lVcjhZSU9jTmNHTnhfbFF3dWVVRG1HSll4NF96OWIyNktUQ0ZhRk1GWE9saExPUUFFWHhHMGJNckdJZXBGc0RFekpSam93LW0xZ0Q5Tlppc3I3MmpSN1BpaWwtRWJYTGxtUHZHRG9CQkVoT1JTenZyTUZDYmJDVml4RmJWWnJYbEVMNEtJcVk4bnVYeklTTWZ2MEtGVm90NWJKdkxjUQ?oc=5",
+      "url": "https://www.reuters.com/business/environment/one-killed-magnitude-49-earthquake-hits-southwestern-china-2026-08-07/",
       "source_id": "reuters",
       "source_name": "Reuters",
       "source_short": "Reuters",
@@ -14187,7 +14187,7 @@
       "id": "490464d8bbd89810",
       "title": "四川宜賓高縣發生兩次地震最少一死 工作組赴震區指導應急處置",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE40dHctaVIyWlBpUGRRZG55NE9OZ3NidG14NTktb01adUc4VWw3ZmFpTGxGbjlCSzdXM0I4eGhyZnUza0pEdXRkRXVLUzY5NEpNWUZnNnphWXpZV1l0bE11LTBJcmJIenZQUmtUT3pNVQ?oc=5",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1865407-20260807.htm",
       "source_id": "rthk_zh",
       "source_name": "RTHK 大中華",
       "source_short": "RTHK",
@@ -14212,7 +14212,7 @@
       "id": "36d78baa11a4aa8b",
       "title": "四川宜賓高縣地震 釀1死6傷 (23:32) - 20260807 - 兩岸",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQU2RwVjd5S1huSTBGRFg1cF9wN3JxTlE3ZERJRy12ZkZFTExObXdBOVI4SGtpQnhaRndnOGwtS2cteWNhSWN0aTl4ZE8zTS1MMENRamp0RVFxVmZ2a0xUSHlabFBvUnE5Qnp1YW1VMU5UdzRpa3VSUWFydFdTcGI2M0J4blk2UEJwZFVSU1RzbFhHWHVhOGg5cnpjN09DVVJuNEpxeFA4SHFLRUI4RHNKajRXTnlmZWlBLU94UWFmX25yY1JoUWtCMzQwQWpLVTJDX3QxVTdWbTkzX0pPdExyTHdyRTkxT2d3ME1jN2hRYVJ1QXdLR1ZCZUVHaFR3WHpHc1ZfNVhBR3V1Y1BMVjI1dUZHdko2WGs?oc=5",
+      "url": "https://news.mingpao.com/ins/%E5%85%A9%E5%B2%B8/article/20260807/s00004/1786116387633/%E5%9B%9B%E5%B7%9D%E5%AE%9C%E8%B3%93%E9%AB%98%E7%B8%A3%E5%9C%B0%E9%9C%87-%E9%87%801%E6%AD%BB6%E5%82%B7",
       "source_id": "mingpao",
       "source_name": "明報 Ming Pao",
       "source_short": "明報",
@@ -14237,7 +14237,7 @@
       "id": "e05a7f034c677e8f",
       "title": "四川宜賓市高縣發生4.9級地震 至少1死6傷｜有片",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxQendoRGw0S2hnb3pzcTFPeXV2MXFCSzlOQzJCNkR4cEpTTU1EdXVVY1ZzcTJaRXhFMFFXYjBKcmhnVnAwcV84cHRKVWhETVNLZ0h0eHdIVVgxTzVaZmRqZUxBdS1YRGZPVFBnQmUwSC1EeTBFOURVMFlNVGhfNWFSYWpnRXJ1V2tlUEpaNHUzY2FVRTJIZmptbURWaDN0UG1URFpfQmxVemtzSXlmbWRlOWsyTF9vVFhnVUs5UldsMm5ySlYxdDJkYWsyUHdCT19SUEEzeFc4YTRnWDhPelRDYXRfNUNPWVhIcFVvTFRUTWJXU20yZ0RGOFM1dEVRSm5VZkQ4MU9MaklmREpCMWNBaVU4NjV2UElSOVhCbklFV05PckFZb2g1aWZ5Z05lYzJ1VTRnV3BiYlQ?oc=5",
+      "url": "https://www.stheadline.com/tv/tv-news/3601975/%E5%9B%9B%E5%B7%9D%E5%AE%9C%E8%B3%93%E5%B8%82%E9%AB%98%E7%B8%A3%E7%99%BC%E7%94%9F49%E7%B4%9A%E5%9C%B0%E9%9C%87-%E8%87%B3%E5%B0%911%E6%AD%BB6%E5%82%B7%E6%9C%89%E7%89%87",
       "source_id": "stheadline",
       "source_name": "星島頭條",
       "source_short": "星島",
@@ -14262,7 +14262,7 @@
       "id": "7d4debabd5ddc876",
       "title": "颱風白海豚｜周日吹襲浙江 料創天文台65年來紀錄 成登陸中國「最長途颱風」",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiwwNBVV95cUxOMWpFRkZwN3p4VWlFSFEwU24wallySExONVdDZHItZFlKXzBmT3hMNWg3RkwySU93NV82VHU4ajNtVUtFQ3pwbmNUME5oWmI3dEpNZjYzbFpmeW0zOEdibllHQkJBQXJqU2dDZTAya210OWFCUjZlMkJUYkZGTFhiVXdFMnZLVEoyVjVONGRpMThIVTFFUWc1eXNnMUJib2JSeEVSN3pDZ09Od3phX3VEWkJlRU95bTAyUEEzRHliTGgxV0NKX1FvVFlCZU1FeUgwOVZUMElxNV9HWkFOQThGY0UtLVJRXzJLUDR5cW4zRWtqS3lZem5pejU0ZzVPYUk4M3V6MWp2eHhOU09GN3IwQ0pCODBhMXF5NWhzdVFaem1IYkxuSGRmX0ZNNjBmMWduc2lLZzg3NXlvd0FBbDlLc1g4Y1R1U0N1RUJ6MzBrUzJDcFlZMi1Fb0Z3a1Rxd2UyMFBjTnNBTlVJdUNrUUo0dmdXejZ3T1JnRndEZjljNGNqX2YwZzlZaUhvMldwUXFvV0N2cnhsOXQ0aEhXN0pCZFg5N295VkFrU3RNdTJSY0tzM0RhdFV5SDZHMzZVYmVOMkpj?oc=5",
+      "url": "https://www.stheadline.com/society/3601904/%E9%A2%B1%E9%A2%A8%E7%99%BD%E6%B5%B7%E8%B1%9A%E5%91%A8%E6%97%A5%E5%90%B9%E8%A5%B2%E6%B5%99%E6%B1%9F-%E6%96%99%E5%89%B5%E5%A4%A9%E6%96%87%E5%8F%B065%E5%B9%B4%E4%BE%86%E7%B4%80%E9%8C%84-%E6%88%90%E7%99%BB%E9%99%B8%E4%B8%AD%E5%9C%8B%E6%9C%80%E9%95%B7%E9%80%94%E9%A2%B1%E9%A2%A8",
       "source_id": "stheadline",
       "source_name": "星島頭條",
       "source_short": "星島",
@@ -14287,7 +14287,7 @@
       "id": "c6c9a641a9d98e36",
       "title": "「白海豚」迫近 8月或有2至3個颱風登陸或影響中國 (14:42) - 20260806 - 兩岸",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMikANBVV95cUxNckhBSFFDTWpTZFBneGJyWGFLMk4xREtsVUZpTVBmMHJIS1ZnazRlRHZkZkpxdm9YanZYc2IwV2llLW92YmY2RzE3VlF6dENXUEM2djNUdUdzOEVuWTVDc3BzVF9SRDZuX2tUM25mQjVEbWlpOWgwdnRfMEpoUFNscG1JVXVmRzNLR1ZaOEg0WXp2TjBfYURBeEFVNTJveE81TTZXQ2wtZGdoZUtZcTNnTWMzUVdKYUJTX0MyLVNvcEJMMk5rZ0Z0N25MM0pyOVBhdGxMQ1FFNkF2dHZnYUc0clVwOXFVd2lpNjU3b3YzdkJ0UksySzVfVmQ1b0VQdjlpcmVhTW1yNzhDUjNySmM0TUtxOFhULWJINUc5a3k2UlBpRG5XSFMxdHBkNncxaGdjQkFMUlUxcnFpSjRmY09VdTJmVllUdVFPQlBKT3VuM29BZ19Kd3VfQXBWMkszcmpuS29Wal9sN2VGUnV0YnZ5MHZMdHhMajZ1QUNhcVBHXzlMdlBuZVk4RVU3ZV82SzVf?oc=5",
+      "url": "https://news.mingpao.com/ins/%E5%85%A9%E5%B2%B8/article/20260806/s00004/1785998758679/%E3%80%8C%E7%99%BD%E6%B5%B7%E8%B1%9A%E3%80%8D%E8%BF%AB%E8%BF%91-8%E6%9C%88%E6%88%96%E6%9C%892%E8%87%B33%E5%80%8B%E9%A2%B1%E9%A2%A8%E7%99%BB%E9%99%B8%E6%88%96%E5%BD%B1%E9%9F%BF%E4%B8%AD%E5%9C%8B",
       "source_id": "mingpao",
       "source_name": "明報 Ming Pao",
       "source_short": "明報",
@@ -14313,7 +14313,7 @@
       "id": "2bf92814b31750c7",
       "title": "颱風白海豚︱專家分析登陸華東成定局 破登陸中國生成點最東颱風紀錄",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiyANBVV95cUxNNVBTVzJSTUpfRGxkT3FGbWpVQllVZGN2dHE2OHFRS3l5Qjd1ZFMtVFptZFVpSF85Q3g5dVVnMndkY0dDelhsT191VUcwdXVNTWJqMXJ0dXM4NWgtLVlsZWc2d1Z4VTVXekpLbndlYUVKZ2JFSXAtOHM4STlDSUVHMnp0U2dmN013OE5CX0Z1SHhnZ0l5Q3pEcUMzaU9Da3Nld3ZwdjFHUG4wZDB2UVM4RU1ad1NFSERZX1NjUUh3QXpqQS1SU283Ymx2VlFqZXhqNWNCQjFWdENwREt2Tm1teUJrLUVZVWFnTEdIVi1qbG1xQWxFMERGUEpoSVMwbWhDV0Jva01taW5yTFVJbjJXaTRVTkR5SWFyQXhRSmlFbHlBT0dKX2RtTnJtM2JfSHc2dDJwN1ZLdGh6dzF3NEVlLUhuWjBEQUFoMVNMQXExQkhJTzItRGI4aGlGX05FNlhlaExvZjh0R01meVh0eW9udE1TeVAtWkhLdlk0Z2U4cmN3cWxwZ0pscThmdGdGVGNGQWczcksySUFZWmg3eFdNSkFZOWszcmQybFZjY25oMzNuYnFYZGZVX0Zvc29kakRtY0Z5dkhsYzU?oc=5",
+      "url": "https://www.stheadline.com/realtime-china/3601752/%E9%A2%B1%E9%A2%A8%E7%99%BD%E6%B5%B7%E8%B1%9A%E5%B0%88%E5%AE%B6%E5%88%86%E6%9E%90%E7%99%BB%E9%99%B8%E8%8F%AF%E6%9D%B1%E6%88%90%E5%AE%9A%E5%B1%80-%E7%A0%B4%E7%99%BB%E9%99%B8%E4%B8%AD%E5%9C%8B%E7%94%9F%E6%88%90%E9%BB%9E%E6%9C%80%E6%9D%B1%E9%A2%B1%E9%A2%A8%E7%B4%80%E9%8C%84",
       "source_id": "stheadline",
       "source_name": "星島頭條",
       "source_short": "星島",
@@ -14339,7 +14339,7 @@
       "id": "639d486568050507",
       "title": "颱風白海豚｜或破山竹「最東生成登陸中國」紀錄 或掀特大暴雨",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9xejlRdlFmU2JUckFiUjFaOFJGUEdZS3JqX1NzX1pnaU5VYTFNX3VkLUcxQUZMSThQMnVwX1ZWZDRHX2xiTDRoYzJkV0JWTEZNNnc?oc=5",
+      "url": "https://www.am730.com.hk/article/1045990",
       "source_id": "am730",
       "source_name": "AM730",
       "source_short": "AM730",
@@ -14366,7 +14366,7 @@
       "id": "d08f1577d2103887",
       "title": "China's northern power grids hit record loads as heatwave sweeps through",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOaFBHY2xtMWhSMXkwU05PVnVSQjJBVWZKRkFGbzRTN0VNN2d6ZFoydGZmUWJEQ3ZtUkZNa3FYVWppaHlKNjFvWDA0TnNIeVAxSmFiazdlNG9IZHAtOTRmbVBEMzhpejl2UWRrUFE5QVF6eVZRbzJON0xINzIzX01IbUt2NG0wZW1HX0pGZmF6bDE2S1RJekNPaXJVdjBmU0hBNXhrcDF3MXJTeW1YZEFveHdzTGU1SWJyZ2U0Zw?oc=5",
+      "url": "https://www.reuters.com/business/energy/chinas-northern-power-grids-hit-record-loads-heatwave-sweeps-through-2026-08-05/",
       "source_id": "reuters",
       "source_name": "Reuters",
       "source_short": "Reuters",
@@ -14392,7 +14392,7 @@
       "id": "c2e44c262079cde6",
       "title": "中國氣象局：上月全國雨量偏多 南方暴雨致廣東廣西等地反覆受災",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAwNzRPeFg0MFFrTDFMTFNNVFNSMEdESHhpSkhMbWRPcG9TM1RfNzZBZ2QyMUdTREVTZWJtUFc4dW9fX3Q3RWp1RDQzbFhjN0JRUkV1ay1LZURzcE84NGxaMjNxTXJCN3llU2dFUDVkWQ?oc=5",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1864927-20260804.htm",
       "source_id": "rthk_zh",
       "source_name": "RTHK 大中華",
       "source_short": "RTHK",
@@ -14423,7 +14423,7 @@
       "id": "03bddb4fcb355c32",
       "title": "四川宜賓高縣凌晨4.8級地震 暫無傷亡報告或房屋倒塌",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9RVzlFb0tqdVBuQmp3ejlPTUdubDRJd1lKN0lLc2RSS3NRdzhqbGYxNVVFY2NkV09KWVZibzJsd2JGUllkNUtXYTBLT1pBZUQ5NGk0a2pERkF3dnhKWWd4X1J6Z0tYZHZCQWxxUUEzMA?oc=5",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1864755-20260803.htm",
       "source_id": "rthk_zh",
       "source_name": "RTHK 大中華",
       "source_short": "RTHK",
@@ -14448,7 +14448,7 @@
       "id": "90b1b9eb7ef9da53",
       "title": "廣東新豐江水庫開閘洩洪 應對後續颱風白海豚或帶來的強降雨影響",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5iWXdpOEpGTDA4NEJuZTJMcGdCUHdUUXVEdzJDdlI5QTlZNEFZZ0tLNzhmb2VBUGl3ZGJhazhZeE9lcXRPN1dNREgyM2JycXAzTkRQZF8xWVA0THVaOFJFSUQweTZnTDlDaFZEd0w0bw?oc=5",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1864824-20260803.htm",
       "source_id": "rthk_zh",
       "source_name": "RTHK 大中華",
       "source_short": "RTHK",
@@ -14477,7 +14477,7 @@
       "id": "4e0b629effaac3bb",
       "title": "白海豚減弱為強颱風級 料周四起影響中國 或登陸華東、近海北上",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMivgNBVV95cUxNZnRuS183NkJ0a1FjWldpX09JWWs5QU9ITXRGSUtpbkhRX2hsbDd5N3Fzalk0Wm16clA0X2xmQ1MxNDBsVkN3SGVWTWpDdHMxbHV5bjMyMWNjM243TW55NVdmc0xNSlZ5VGdqZFBTbEUzemxtc0NLOXNXSE9FUkYydnA2U2xhQ3VCN29WVGpVaE9IeVBFSjFpM1NYMzlTQWYxWjBmbFUyODA2WWpfeG96eFNnNGRaa2xfVG1qaEhxcC0tOTY2UFh4akpzWjNmTEdaZ05sUnotaVUxTndnOHVlNF90aG9NSzB0RGlDNUpwNTdkSWVLWTRZWGx2RVZrd2RKLU5hZnd6RGVCbjJPY1BramdKX1duSE1rSkJUSE44dGFNbWF0Nko3dnQyVjNlTkF4dnh4Z0tQTDRmMjJaS0p5ZnFacGNnSlNVaXo0T1lWVVRnR3Uzc3NxMnVzakFxaF9tR1RacUk3TVh0OU14eUJ1QnpQNF9Dcl9pWmNGeUVkcUJlM3hUNHZyRzhNTzJpLWxwZFI5YkFIVXhVTEk1eWgtVWVZZmhqemR3RWtNTmxFd3VXT2xla2VET21WSFh0Zw?oc=5",
+      "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60376303/%E7%99%BD%E6%B5%B7%E8%B1%9A%E6%B8%9B%E5%BC%B1%E7%82%BA%E5%BC%B7%E9%A2%B1%E9%A2%A8%E7%B4%9A-%E6%96%99%E5%91%A8%E5%9B%9B%E8%B5%B7%E5%BD%B1%E9%9F%BF%E4%B8%AD%E5%9C%8B-%E6%88%96%E7%99%BB%E9%99%B8%E8%8F%AF%E6%9D%B1-%E8%BF%91%E6%B5%B7%E5%8C%97%E4%B8%8A",
       "source_id": "hk01",
       "source_name": "香港01 HK01",
       "source_short": "HK01",
@@ -14503,7 +14503,7 @@
       "id": "b6bcc2e3cb1ca6d9",
       "title": "四川宜賓凌晨四次地震最高4.8級 暫未有傷亡報告 (09:11) - 20260803 - 兩岸",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxQakt2N0IwenppcmJEUzV2OFU3TjNVMnBISXNCNk9wWG9UZEMxM2l4d0ZrN1MyQmdzWXVZQ3VzUUFtVEFPMGM1ZjBES0dReEh2Nm5HLW5JckxlVTRWcHB3amwxWXdYTHo3YS1oWFhVeGVhRWlVbFl3ZzgySDVQNmc2MnpGSkJjYWpzRlJxTVhCbEVZVWFXc2FQMGJ5SGlDYnF2UWhtSThpQmZ2cnJDenhNMmZkcF9QNW5pdlhFb0lNSzI5QlYyb091U2U2WFdVdnhRZmFUOGQxVmtlWnhuUGZOdmdOWm5KVm83OWdrbXNkZXBab0RXWTVab0wzQUllc2NoNEtfbXEtbWU2SF9wM0Q0cXdidkJQMW5TVVRDSUpwSFBybE1CVjBCMi1JQ184bVlaYTN4QnpxQW5zNlpLcGlpZGFQdlh5WG1Ga3BURU9fRXk1RkU0ODMybjl5Ym9BcWttY2VGbUpQTmxnT2hYUXhLYWRnZWF2cGZFNlZiWHhWakQya2p1?oc=5",
+      "url": "https://news.mingpao.com/ins/%E5%85%A9%E5%B2%B8/article/20260803/s00004/1785718734217/%E5%9B%9B%E5%B7%9D%E5%AE%9C%E8%B3%93%E5%87%8C%E6%99%A8%E5%9B%9B%E6%AC%A1%E5%9C%B0%E9%9C%87%E6%9C%80%E9%AB%984-8%E7%B4%9A-%E6%9A%AB%E6%9C%AA%E6%9C%89%E5%82%B7%E4%BA%A1%E5%A0%B1%E5%91%8A",
       "source_id": "mingpao",
       "source_name": "明報 Ming Pao",
       "source_short": "明報",
@@ -14528,7 +14528,7 @@
       "id": "16474f141ce8437b",
       "title": "Landslide death toll rises in China's Gansu Province as heavy rains continue",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOU211TUJlRDhVUV9BaEFiVG9wY18xdnJ0U1NBZDgtRFZsVTVDN0puSnkyRnk0Mi11Q0RrcV9NalNyY2RxUDNNNjkwM3FnNlVNTkZMcVBVeGF3RHBHNXFqclEtME9JSWxpRHJjRXNMRUgtVlpfYl9lUzlfZ1RsRm1SRXdjMGJsSy1lYzVEWjBFbVNhRHVjenMzWkRfYUUwV3BvRmdSdXBsVnVnaGhxSFV1YXRULWplREx5YVVJcEFFQVZBUEd6?oc=5",
+      "url": "https://www.reuters.com/business/environment/landslide-death-toll-rises-chinas-gansu-province-heavy-rains-continue-2026-08-02/",
       "source_id": "reuters",
       "source_name": "Reuters",
       "source_short": "Reuters",
@@ -14553,7 +14553,7 @@
       "id": "21c82056ee66903d",
       "title": "Southwest China landslide death toll rises to 51 as search and rescue continues",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOa3UwQlgzVjNPQ1NsTUhSZ2o5SUljZExNOTFMeS1WLTZDU1F3YlRfenl3cG5hMTZuRXlSM3Q3SjZ6MkpzNzQ0SUNnVWxJcVdNQ0x6OTNabG54ZnJWT3pKUEk4REtzNGJnUTBTeWxIbkx0T3dyZzkxZy1JbDZ4SnQxYWJ5aVZMeGM0cEZnX09uSzd6WGtpaWFCN0RkRHFxd3huRWtjX1BwNk5nYkFLUld3bkI3WmVIS2JWVlE3WE1zWjdGU3dWYUQ5S1hR0gHKAUFVX3lxTE1uYjlRQlJlVmtRWHA1QzMzdkdkNUxQSHdlSHJZVUVtSmFEeHQzdDEyaVRBN0UwOVVCbGlWWDJrUTQwRVQxZ3dIdmpDTDFBQTdpSWJPUU10cnlXT3JYYWRfQWxteWV1TWJQdFl3d0dwU0tWNTBweG1XcEdzWWZaNmZPMHdEN2dNc2hxeVhlUWJ6RlpuS0g5RllhQVRfYUp4ODJpT29HMThCTzFxSHFpOHhPZWNWNnk3aE5vNUU3WkFQS1ptOHdlem93QVE?oc=5",
+      "url": "https://www.scmp.com/news/china/politics/article/3362468/southwest-china-landslide-death-toll-rises-51-search-and-rescue-continues",
       "source_id": "scmp_china",
       "source_name": "SCMP (China)",
       "source_short": "SCMP",
@@ -14580,7 +14580,7 @@
       "id": "10a01f630c94ba87",
       "title": "Southwest China landslide leaves 51 dead, 10 missing",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZndzZWxoVUZmVUlEUXVaNF93dmZEMndFcmF2MFljZ3FVejVac2JZVy1fVS0xWFdhYzJDWUhwei1oSjNhVkhWaGVyUnY1aWE5dkROb3dvLXNoSFJVSmc2N3FkeXpzNW0wblg0TmZlcDdSMXdTZl9md2dsX3V5LWpRNDdzbF95MVIwREc1TWhBT0pzZUotZlFfVFp4bzBLOEY1RWhpS0FvdEo4QQ?oc=5",
+      "url": "https://www.reuters.com/world/asia-pacific/southwest-china-landslide-leaves-51-dead-10-missing-2026-07-30/",
       "source_id": "reuters",
       "source_name": "Reuters",
       "source_short": "Reuters",
@@ -14607,7 +14607,7 @@
       "id": "689b2abf306824d9",
       "title": "熊本地震｜中國駐日大使館提醒注意防範地震災害",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ucFV4UklwMDZFR1pPVzQwOG92eUQ0ZV9TWmJabkpZcWtpT0hzQXM5SzdudTBjTGNFTjg5bXlvcEJOTWpqNnBVRmtnaFJlTmpoU05nN0wxZDVVeGF6OVN2dHAxakZLMV9XdmdaeQ?oc=5",
+      "url": "https://news.now.com/home/international/player?newsId=656584",
       "source_id": "now_news",
       "source_name": "Now 新聞",
       "source_short": "Now",
@@ -14633,7 +14633,7 @@
       "id": "e31ec133ef7f1afd",
       "title": "唐山地震50周年 李強受習委託前往慰問 - 20260729 - 中國",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxORTZyLTQtVGh2UXJpQzdYaHJSYmhpQk5GcEk4OTBGOV8yQ1lGRnJiVG5ZaHV6ZUFZYUxGamhlX3E2elJUVWxkeGxseklIN2hVX09TN1VBdy1uNlRKMWZWNENNbEZkNTVxeG50QlJKdHVMZDYyUmg3Nk9pbXVZZy1VNVpDd0lmeFB3MnlXTFdMSnlYNnFOZER2MVdyeUt4NDVlLTVjZXlTNDdSamdoZEVSdVlDY05GTHFuX2phUHVSRGNhMDd0MnQ5TVphWmtmSTU5a1hGQVIzXzdOUGd1emd1dWVsUTdCS1hkZnVuWW04Q0g2enFvMlZzR3MxVXZBVTVCblhwZ3lqSUE3R1kwQVRxQVJkV3hvWTRVV2x5dVNwTkdET3ZYb1BQYklsTnJ5aUJNSnV0MVVaX0EyeC1nRHZqemZ4VzdnUzk1VFNjOVVIRVBHbEE?oc=5",
+      "url": "https://news.mingpao.com/pns/%E4%B8%AD%E5%9C%8B/article/20260729/s00013/1785257319514/%E5%94%90%E5%B1%B1%E5%9C%B0%E9%9C%8750%E5%91%A8%E5%B9%B4-%E6%9D%8E%E5%BC%B7%E5%8F%97%E7%BF%92%E5%A7%94%E8%A8%97%E5%89%8D%E5%BE%80%E6%85%B0%E5%95%8F",
       "source_id": "mingpao",
       "source_name": "明報 Ming Pao",
       "source_short": "明報",
@@ -15396,7 +15396,8 @@
       "is_priority": false,
       "priority_ids": [],
       "priority_labels": [],
-      "published_at": "2026-07-23T07:00:00+00:00"
+      "published_at": "2026-07-23T07:00:00+00:00",
+      "region_checked": true
     },
     {
       "id": "1f8c7a21a8802377",
@@ -15421,7 +15422,8 @@
       "is_priority": false,
       "priority_ids": [],
       "priority_labels": [],
-      "published_at": "2026-07-22T07:00:00+00:00"
+      "published_at": "2026-07-22T07:00:00+00:00",
+      "region_checked": true
     },
     {
       "id": "4d7f3fd5876db661",
@@ -15500,7 +15502,8 @@
       "is_priority": false,
       "priority_ids": [],
       "priority_labels": [],
-      "published_at": "2026-07-20T07:00:00+00:00"
+      "published_at": "2026-07-20T07:00:00+00:00",
+      "region_checked": true
     },
     {
       "id": "8f6876dabcee0974",
@@ -15581,7 +15584,8 @@
       "is_priority": false,
       "priority_ids": [],
       "priority_labels": [],
-      "published_at": "2026-07-19T07:00:00+00:00"
+      "published_at": "2026-07-19T07:00:00+00:00",
+      "region_checked": true
     },
     {
       "id": "5d2083f5f975683d",
@@ -15656,7 +15660,8 @@
       "is_priority": false,
       "priority_ids": [],
       "priority_labels": [],
-      "published_at": "2026-07-18T07:00:00+00:00"
+      "published_at": "2026-07-18T07:00:00+00:00",
+      "region_checked": true
     },
     {
       "id": "c1d16935293de042",
@@ -15756,7 +15761,8 @@
       "is_priority": false,
       "priority_ids": [],
       "priority_labels": [],
-      "published_at": "2026-07-17T07:00:00+00:00"
+      "published_at": "2026-07-17T07:00:00+00:00",
+      "region_checked": true
     },
     {
       "id": "192e47810e0bec24",
@@ -15857,7 +15863,8 @@
       "is_priority": false,
       "priority_ids": [],
       "priority_labels": [],
-      "published_at": "2026-07-15T07:00:00+00:00"
+      "published_at": "2026-07-15T07:00:00+00:00",
+      "region_checked": true
     },
     {
       "id": "b9d1a0d11f730f4f",
@@ -15882,7 +15889,8 @@
       "is_priority": false,
       "priority_ids": [],
       "priority_labels": [],
-      "published_at": "2026-07-15T07:00:00+00:00"
+      "published_at": "2026-07-15T07:00:00+00:00",
+      "region_checked": true
     },
     {
       "id": "0aafc8cfc84e045c",
@@ -15959,7 +15967,8 @@
       "is_priority": false,
       "priority_ids": [],
       "priority_labels": [],
-      "published_at": "2026-07-14T07:00:00+00:00"
+      "published_at": "2026-07-14T07:00:00+00:00",
+      "region_checked": true
     },
     {
       "id": "b28a7d3fc6685e13",
@@ -16010,7 +16019,8 @@
       "is_priority": false,
       "priority_ids": [],
       "priority_labels": [],
-      "published_at": "2026-07-13T07:00:00+00:00"
+      "published_at": "2026-07-13T07:00:00+00:00",
+      "region_checked": true
     },
     {
       "id": "d3230ec537147cbf",
@@ -16088,7 +16098,8 @@
       "is_priority": false,
       "priority_ids": [],
       "priority_labels": [],
-      "published_at": "2026-07-12T07:00:00+00:00"
+      "published_at": "2026-07-12T07:00:00+00:00",
+      "region_checked": true
     },
     {
       "id": "9850ff6513aacec0",
@@ -16115,7 +16126,8 @@
       "is_priority": false,
       "priority_ids": [],
       "priority_labels": [],
-      "published_at": "2026-07-12T07:00:00+00:00"
+      "published_at": "2026-07-12T07:00:00+00:00",
+      "region_checked": true
     },
     {
       "id": "b9df4a1147d39196",
@@ -16142,7 +16154,8 @@
       "is_priority": false,
       "priority_ids": [],
       "priority_labels": [],
-      "published_at": "2026-07-12T07:00:00+00:00"
+      "published_at": "2026-07-12T07:00:00+00:00",
+      "region_checked": true
     },
     {
       "id": "da8d27b83336b51c",
@@ -16168,7 +16181,8 @@
       "is_priority": false,
       "priority_ids": [],
       "priority_labels": [],
-      "published_at": "2026-07-12T07:00:00+00:00"
+      "published_at": "2026-07-12T07:00:00+00:00",
+      "region_checked": true
     },
     {
       "id": "b9998ebfb160e5d2",
@@ -16193,7 +16207,8 @@
       "is_priority": false,
       "priority_ids": [],
       "priority_labels": [],
-      "published_at": "2026-07-12T07:00:00+00:00"
+      "published_at": "2026-07-12T07:00:00+00:00",
+      "region_checked": true
     },
     {
       "id": "eb0b9be4862159f6",
@@ -16219,7 +16234,8 @@
       "is_priority": false,
       "priority_ids": [],
       "priority_labels": [],
-      "published_at": "2026-07-12T07:00:00+00:00"
+      "published_at": "2026-07-12T07:00:00+00:00",
+      "region_checked": true
     },
     {
       "id": "e46b9714ca420956",
@@ -16244,7 +16260,8 @@
       "is_priority": false,
       "priority_ids": [],
       "priority_labels": [],
-      "published_at": "2026-07-12T07:00:00+00:00"
+      "published_at": "2026-07-12T07:00:00+00:00",
+      "region_checked": true
     },
     {
       "id": "5782074b29489e1a",
@@ -16270,7 +16287,8 @@
       "is_priority": false,
       "priority_ids": [],
       "priority_labels": [],
-      "published_at": "2026-07-12T07:00:00+00:00"
+      "published_at": "2026-07-12T07:00:00+00:00",
+      "region_checked": true
     },
     {
       "id": "1c5fe16bdf6b4b1a",
@@ -16377,7 +16395,8 @@
       "is_priority": false,
       "priority_ids": [],
       "priority_labels": [],
-      "published_at": "2026-07-11T07:00:00+00:00"
+      "published_at": "2026-07-11T07:00:00+00:00",
+      "region_checked": true
     },
     {
       "id": "43eb4f474d92aaf4",
@@ -16402,7 +16421,8 @@
       "is_priority": false,
       "priority_ids": [],
       "priority_labels": [],
-      "published_at": "2026-07-11T07:00:00+00:00"
+      "published_at": "2026-07-11T07:00:00+00:00",
+      "region_checked": true
     },
     {
       "id": "b47054010240685d",
@@ -16428,7 +16448,8 @@
       "is_priority": false,
       "priority_ids": [],
       "priority_labels": [],
-      "published_at": "2026-07-11T07:00:00+00:00"
+      "published_at": "2026-07-11T07:00:00+00:00",
+      "region_checked": true
     },
     {
       "id": "9f05e485a7e3450c",
@@ -16478,7 +16499,8 @@
       "is_priority": false,
       "priority_ids": [],
       "priority_labels": [],
-      "published_at": "2026-07-11T07:00:00+00:00"
+      "published_at": "2026-07-11T07:00:00+00:00",
+      "region_checked": true
     },
     {
       "id": "ed6f0756bd88464a",
@@ -16503,7 +16525,8 @@
       "is_priority": false,
       "priority_ids": [],
       "priority_labels": [],
-      "published_at": "2026-07-10T07:00:00+00:00"
+      "published_at": "2026-07-10T07:00:00+00:00",
+      "region_checked": true
     },
     {
       "id": "3776701f39e01176",
@@ -16528,7 +16551,8 @@
       "is_priority": false,
       "priority_ids": [],
       "priority_labels": [],
-      "published_at": "2026-07-10T07:00:00+00:00"
+      "published_at": "2026-07-10T07:00:00+00:00",
+      "region_checked": true
     },
     {
       "id": "d582e077c13bac58",
@@ -16553,7 +16577,8 @@
       "is_priority": false,
       "priority_ids": [],
       "priority_labels": [],
-      "published_at": "2026-07-10T07:00:00+00:00"
+      "published_at": "2026-07-10T07:00:00+00:00",
+      "region_checked": true
     },
     {
       "id": "b71f449026ee309a",
