@@ -1217,3 +1217,60 @@ body {
     align-items: flex-start;
   }
 }
+
+/* SharePoint / iframe embed mode (?embed=1) */
+html.embed-mode,
+html.embed-mode body {
+  background: #ffffff;
+}
+
+html.embed-mode .page-shell {
+  max-width: 100%;
+  padding: 8px 6px 18px;
+}
+
+html.embed-mode .masthead-rule {
+  display: none;
+}
+
+html.embed-mode .masthead-inner {
+  padding-bottom: 12px;
+  align-items: center;
+}
+
+html.embed-mode .masthead-kicker {
+  margin-bottom: 3px;
+}
+
+html.embed-mode .masthead h1 {
+  font-size: 22px;
+}
+
+html.embed-mode .masthead-sub {
+  display: none;
+}
+
+html.embed-mode .kpi-strip {
+  margin-top: 12px;
+}
+
+html.embed-mode .kpi-cell {
+  padding: 12px 16px;
+}
+
+html.embed-mode .kpi-value {
+  font-size: 24px;
+}
+
+html.embed-mode .toolbar {
+  position: static;
+  background: #ffffff;
+  backdrop-filter: none;
+  margin-top: 14px;
+  padding: 10px 0;
+}
+
+html.embed-mode .site-footer {
+  display: none;
+}
+

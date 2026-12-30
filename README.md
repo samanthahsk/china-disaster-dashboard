@@ -60,5 +60,12 @@
 如日後想額外經自己 SMTP 寄信（非必需），可到 Repo → **Settings** → **Secrets and variables** → **Actions** 新增：
 - `SMTP_HOST` / `SMTP_PORT` / `SMTP_USER` / `SMTP_PASS` / `DIGEST_TO`（及可選 `ALERT_TO`）
 
+## 嵌入 Microsoft SharePoint（`?embed=1` 精簡模式）
+喺 SharePoint 頁面新增 **`Embed`（內嵌）** Web Part（建議用 One column 單欄區塊），貼入以下代碼：
+```html
+<iframe src="https://samanthahsk.github.io/china-disaster-dashboard/?embed=1" width="100%" height="1200" style="border:0;" loading="lazy"></iframe>
+```
+若 SharePoint 提示不允許內嵌外部網站，請由 Site Owner 到 **設定 ⚙️ → Site information → View all site settings → HTML Field Security**，新增允許網域：`samanthahsk.github.io`。
+
 ## 合規提示
 - BBC、The Guardian、SCMP、RTHK、GDACS、USGS 為官方公開 RSS/Atom；CNN、AP、Reuters、明報、HK01、Now、星島、東網、AM730 因無公開活躍 RSS，透過 Google News RSS 搜尋補位（僅供公開資訊監察與個人／研究參考，如需商業再發佈請改用官方授權新聞 API）。
