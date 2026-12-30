@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updated_at": "2026-12-30T15:58:50.177772+00:00",
-    "updated_hkt": "2026-12-30 23:58 HKT",
+    "updated_at": "2026-12-30T16:57:36.680233+00:00",
+    "updated_hkt": "2026-12-31 00:57 HKT",
     "lookback_window": "7d",
     "total_articles": 663,
     "priority_articles": 44,
@@ -83,7 +83,7 @@
       "fetched": 17,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-30T15:58:50.177772+00:00"
+      "checked_at": "2026-12-30T16:57:36.680233+00:00"
     },
     {
       "id": "bbc_zh",
@@ -96,7 +96,7 @@
       "fetched": 38,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-30T15:58:50.177772+00:00"
+      "checked_at": "2026-12-30T16:57:36.680233+00:00"
     },
     {
       "id": "guardian_china",
@@ -109,7 +109,7 @@
       "fetched": 20,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-30T15:58:50.177772+00:00"
+      "checked_at": "2026-12-30T16:57:36.680233+00:00"
     },
     {
       "id": "cnn",
@@ -122,7 +122,7 @@
       "fetched": 100,
       "matched": 13,
       "error": "",
-      "checked_at": "2026-12-30T15:58:50.177772+00:00"
+      "checked_at": "2026-12-30T16:57:36.680233+00:00"
     },
     {
       "id": "ap",
@@ -133,9 +133,9 @@
       "note": "Google News RSS",
       "status": "ok",
       "fetched": 100,
-      "matched": 24,
+      "matched": 23,
       "error": "",
-      "checked_at": "2026-12-30T15:58:50.177772+00:00"
+      "checked_at": "2026-12-30T16:57:36.680233+00:00"
     },
     {
       "id": "reuters",
@@ -148,7 +148,7 @@
       "fetched": 100,
       "matched": 5,
       "error": "",
-      "checked_at": "2026-12-30T15:58:50.177772+00:00"
+      "checked_at": "2026-12-30T16:57:36.680233+00:00"
     },
     {
       "id": "aljazeera",
@@ -159,9 +159,9 @@
       "note": "Google News RSS",
       "status": "ok",
       "fetched": 100,
-      "matched": 27,
+      "matched": 28,
       "error": "",
-      "checked_at": "2026-12-30T15:58:50.177772+00:00"
+      "checked_at": "2026-12-30T16:57:36.680233+00:00"
     },
     {
       "id": "bbc_search",
@@ -174,7 +174,7 @@
       "fetched": 100,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-30T15:58:50.177772+00:00"
+      "checked_at": "2026-12-30T16:57:36.680233+00:00"
     },
     {
       "id": "scmp_china",
@@ -187,7 +187,7 @@
       "fetched": 50,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-30T15:58:50.177772+00:00"
+      "checked_at": "2026-12-30T16:57:36.680233+00:00"
     },
     {
       "id": "rthk_zh",
@@ -200,7 +200,7 @@
       "fetched": 20,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-30T15:58:50.177772+00:00"
+      "checked_at": "2026-12-30T16:57:36.680233+00:00"
     },
     {
       "id": "rthk_en",
@@ -213,7 +213,7 @@
       "fetched": 20,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-30T15:58:50.177772+00:00"
+      "checked_at": "2026-12-30T16:57:36.680233+00:00"
     },
     {
       "id": "mingpao",
@@ -226,7 +226,7 @@
       "fetched": 100,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-30T15:58:50.177772+00:00"
+      "checked_at": "2026-12-30T16:57:36.680233+00:00"
     },
     {
       "id": "hk01",
@@ -239,7 +239,7 @@
       "fetched": 100,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-30T15:58:50.177772+00:00"
+      "checked_at": "2026-12-30T16:57:36.680233+00:00"
     },
     {
       "id": "now_news",
@@ -249,10 +249,10 @@
       "language": "ZH",
       "note": "Google News RSS",
       "status": "ok",
-      "fetched": 32,
+      "fetched": 33,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-30T15:58:50.177772+00:00"
+      "checked_at": "2026-12-30T16:57:36.680233+00:00"
     },
     {
       "id": "stheadline",
@@ -265,7 +265,7 @@
       "fetched": 100,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-30T15:58:50.177772+00:00"
+      "checked_at": "2026-12-30T16:57:36.680233+00:00"
     },
     {
       "id": "oncc",
@@ -278,7 +278,7 @@
       "fetched": 100,
       "matched": 3,
       "error": "",
-      "checked_at": "2026-12-30T15:58:50.177772+00:00"
+      "checked_at": "2026-12-30T16:57:36.680233+00:00"
     },
     {
       "id": "am730",
@@ -291,7 +291,7 @@
       "fetched": 79,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-30T15:58:50.177772+00:00"
+      "checked_at": "2026-12-30T16:57:36.680233+00:00"
     },
     {
       "id": "gdacs",
@@ -301,10 +301,10 @@
       "language": "EN",
       "note": "UN / EU Official Alert Feed",
       "status": "ok",
-      "fetched": 123,
+      "fetched": 129,
       "matched": 3,
       "error": "",
-      "checked_at": "2026-12-30T15:58:50.177772+00:00"
+      "checked_at": "2026-12-30T16:57:36.680233+00:00"
     },
     {
       "id": "usgs_eq",
@@ -317,7 +317,7 @@
       "fetched": 462,
       "matched": 6,
       "error": "",
-      "checked_at": "2026-12-30T15:58:50.177772+00:00"
+      "checked_at": "2026-12-30T16:57:36.680233+00:00"
     }
   ],
   "articles": [
@@ -17029,7 +17029,7 @@
       "id": "52977d541cd14831",
       "title": "颱風美莎克｜廣西水災沖毁養殖場 900條蛇逃出咬傷人",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1hblZvTzhuYXBWU25peHY1bVRobXZXNTh3V3dudHFLRHhXZU9oODFDZFdXdmJFY0drOHhXTFdIdHpoQi12ZXpmQUdmMjQ1WERDcUE?oc=5",
+      "url": "https://www.am730.com.hk/article/1040209",
       "source_id": "am730",
       "source_name": "AM730",
       "source_short": "AM730",
@@ -17055,7 +17055,7 @@
       "id": "26f5ab8550dde008",
       "title": "Tornadoes wreak havoc across central China as Typhoon Bavi looms offshore",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONnhsUFd4ZmV0R3YzVFlsUlNTWjF6dHo5eXZZNnI4MEpBUlBwQmhFMU51X1AzcUtONGczZVI4TlNoRU9EaUg0MjFiZzFRbVlLRXI0ZlhjZmFrM0s2MEhIT3pQODVhaXZSTzJ5VmlHYTBUSFhwSlJHRUQ3QnNMX2FfOWpsd2I4MWZDUDBObW1MUTM4ZU0zLUt1X0VuOXBiUTlIZFBwdzVzRGFfQ2lESVFZY1RvdURGakVWTFg2MW9mOA?oc=5",
+      "url": "https://www.reuters.com/business/environment/storms-kill-least-eight-central-china-typhoon-bavi-looms-offshore-2026-07-07/",
       "source_id": "reuters",
       "source_name": "Reuters",
       "source_short": "Reuters",
@@ -17081,7 +17081,7 @@
       "id": "a0ea0577d02b317f",
       "title": "21 who died in landslide in northwest China were forestry workers",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbEtZcGdudGZXMTRMSDhZcFdUbWRuSE5IX3ZXcjNqMEIxdDB6UkRWM1Q2THh4SDcwSkNNbE82SktwMGoybWtjNVVoOXFJeHBPaTBteElySFl0Z3NqN1Y4NGtLYmxSTEsxa1hpelZuWTB2Z01mRHZvZmhvWm01djBFUFI4clltRGlFcno2enhGY2EwVmM?oc=5",
+      "url": "https://apnews.com/article/china-landslide-gansu-village-e2eb95f2d9982ce85f50de4a3c7df362",
       "source_id": "ap",
       "source_name": "AP News",
       "source_short": "AP",
@@ -17108,7 +17108,7 @@
       "id": "00b17276e0289fe5",
       "title": "Tornadoes kill 17 in central China as Typhoon Bavi looms offshore",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNLWNwUGlFTTZkLS00VzdqTnF4NTJXVXBoMVp2ZWx1U3N6N3czMGtRdWFQTkc2dXZrOG8yQ2hoZTYwVUVtVGxxMndDYmt6Q1NwNDJIaVpmREFvRnAyTEhpZUxRSGt4RHRTYnc0U0ZpZzJ2Q0ZCb3ZkNW9TWjRPcjdlUVhyYW9hbUZTZm1ZWm9mdVN1YWEtREpEcFJERTExV1RLdzhCY0FISjLSAa4BQVVfeXFMT0d2VVkyM251X0djMmJmeWxwVklVOTJhY1NJTDlPNFVNbUo3T2lfMVZDVGdNMlA2ZTlyUXNYVDlSald6MzhjQ0RyQTEyZjREZHQzRXV3bEc1dkZ4QTE5UXhCRzZ4clIwT0kzdTk5bVNDb21mR3dzckZqaFduTklFMThkTjNJU1kyQnc5TElrNGtTMnhlLUZsc0FGNWluenU0eDY5S2VRbGQzZWlxcGJR?oc=5",
+      "url": "https://www.aljazeera.com/news/2026/7/7/tornadoes-kill-17-in-central-china-as-typhoon-bavi-looms-offshore",
       "source_id": "aljazeera",
       "source_name": "Al Jazeera",
       "source_short": "AJ",
@@ -17134,7 +17134,7 @@
       "id": "ec4df4423dfa7780",
       "title": "Typhoon Maysak floods construction site in south-west China – video",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdHRVSnJWVzlqSGFkQUZXcTB3bWw3MHdZbFZ5N2NzMzhLdC12djBlMEVoLW95Z1dLbHVOQXBsT3VjbmZWU0lrdG9RMjRvVnhRVTY2WVk4WWN1UkRPWV8yX2xPejRWVWE1czdZRjlWU2ZSVXlVdUVSY0NwTVdKYmtaSndxTENtaUhROWtGWGZST29tcDRjbUpVRzNlN3FEOUNVdE55ejJiREUyYkNJTGQ5cThfdnQ?oc=5",
+      "url": "https://www.theguardian.com/world/video/2026/jul/06/typhoon-maysak-floods-construction-site-south-west-china-video",
       "source_id": "guardian_china",
       "source_name": "The Guardian (China)",
       "source_short": "Guardian",
@@ -17160,7 +17160,7 @@
       "id": "5efc5d626056f3eb",
       "title": "Watch: Fatal Typhoon Maysak floods burst dam wall in China",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBuM2ZfUE5Fa041eks4UWhUeXpybF9wTGVtNFpuak9VbHBsR1JSMnNyc2NfNVNvUHVVQURCWC10N0hJdjdmMmtPeTcxeDNmVUs5MlJaaEJFQQ?oc=5",
+      "url": "https://www.bbc.com/news/videos/c1eyyevn5j7o",
       "source_id": "bbc_search",
       "source_name": "BBC News (Archive)",
       "source_short": "BBC",
@@ -17186,7 +17186,7 @@
       "id": "633ba62015b33e19",
       "title": "內地多地暴雨成災 習近平強調要全力組織搶險救援",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBEdWgwVjFIN1pEOURDbG1ReUNzU0xNMXczNVVucEZfcE53Q1QzcDJZNklZdGZ0S2xQSm95OGZmMlFoalBlNnJfaE5xQ1FrWkNJTDJvUjJVWTVjOWhKZVg2NG1XalY0T0UwSjJZTDR6Zw?oc=5",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1861387-20260707.htm",
       "source_id": "rthk_zh",
       "source_name": "RTHK 大中華",
       "source_short": "RTHK",
@@ -17212,7 +17212,7 @@
       "id": "793e5f2265e8742d",
       "title": "廣西暴雨引發洪水4人死亡 雲南廣東等水庫搶險人員跨省馳援",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0tTG5wMjdoRHRPVG9jWng1TDZIaENTbHZIaXloclE4TzduTGRBUXZ1WmlveHpXeFdPd1JFcE9XTmxvSk5fNWozYjRhMERiVk1XbnkwYU43OThXeUNyczMzbTFNaUNDUlJCMWpia0lRMA?oc=5",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1861372-20260707.htm",
       "source_id": "rthk_zh",
       "source_name": "RTHK 大中華",
       "source_short": "RTHK",
@@ -17248,7 +17248,7 @@
       "id": "41ee4cc99ed3ca78",
       "title": "甘肅省宕昌縣山泥傾瀉找到21人 其中5人搶救無效死亡",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ZZ2hxUEVUNUVXblJ3bXdDMkRHZWppT2laaVVCLVhNREVjSWlOb0syS3YzWUQwZzNWZGVHaVpUX2s5X0NtMDUyeUc3NHlWNnExYVpZWTA5Y0lXZ3RtREJEMUxMNVRRaDJyYjZuUFNOMA?oc=5",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1861367-20260707.htm",
       "source_id": "rthk_zh",
       "source_name": "RTHK 大中華",
       "source_short": "RTHK",
@@ -17273,7 +17273,7 @@
       "id": "ed907851340ed5e1",
       "title": "廣西南寧極端暴雨釀4死、逾9萬人受災 大量養殖蛇逃脫 據報有村民被咬傷",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1JSjZnUXlHVHhEQTIzbmpkcmN4TmxiOGt0Uk1DVnV5VHA5SkRhRmFWblNCdGtEa3FFY3o1LU1zM1FrQXUxWVZzSXBUZ0g0N1lpZVRkdHRQMU0taE90TVZ2Y19TWWNoTkdlVlp5VA?oc=5",
+      "url": "https://news.now.com/home/international/player?newsId=653697",
       "source_id": "now_news",
       "source_name": "Now 新聞",
       "source_short": "Now",
@@ -17299,7 +17299,7 @@
       "id": "af972981367d6067",
       "title": "廣西極端暴雨釀6死、逾37萬人受災 大量養殖蛇逃脫 據報有村民被咬傷",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE02OGpRamNFZlpvYTdzQ0I5b3RTUjJpMkJGVklnNklXTFNBTnktb09MRUtQa1hsUnJlYTVzMjlaNURvWkx2d3l3SG1iZm5DUFdTakZiZGJNTG1IN2l3Zk5idmJoZXVUcFU3NGdoaA?oc=5",
+      "url": "https://news.now.com/home/international/player?newsId=653711",
       "source_id": "now_news",
       "source_name": "Now 新聞",
       "source_short": "Now",
@@ -17324,7 +17324,7 @@
       "id": "7eb3c3977ac81716",
       "title": "Flooding kills two in China's Nanning as east braces for super typhoon",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQkU3ZTVDd1lfcTF2bmpMVnZ1b0JVV0RxNkJvbHIwLW5YMUVBYTVWc2tQRll1ZUptTXZjeVlpMHVsZ25SNzJLM3JtYXY4SVhOR2NkUkhGQTJxYUNibUZNSUJQWW52TWRNWUhvZlBWTW1LaDVfS1RJLUl1QjdURU5GczAycnFiUHRLTzAzWmprZ1hDUkVmMm9DVC1MRjdybG9ITXp6UHhhQXliRWRqbUFfVmVTZTVCdw?oc=5",
+      "url": "https://www.reuters.com/business/environment/chinese-city-nanning-top-flooding-alert-due-typhoon-maysak-2026-07-06/",
       "source_id": "reuters",
       "source_name": "Reuters",
       "source_short": "Reuters",
@@ -17351,7 +17351,7 @@
       "id": "781ae5b6fc9cbe42",
       "title": "Typhoon causes severe flooding in Southwest China",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUFZKU3U1amZydV9XRjE4VjYzdUNXLURxVlBFLThwWkxWX21IcnhMM3NWLW13NzJueHRHcXZMbXFiSDNEVXBkcmtCMmdvMDdVMXRZaHc4cE5lbi16QlFfZ3NVVm1jbEtsMklvY3NTNUdhTWVCc3Q2ZzlESkotb3I3aG9CSlB3dVVFZndiOWpyM3VTY0VLLVFjOF9TZVM?oc=5",
+      "url": "https://www.cnn.com/2026/07/06/weather/video/typhoon-maysak-severe-flooding-southwest-china-vrtc",
       "source_id": "cnn",
       "source_name": "CNN",
       "source_short": "CNN",
@@ -17379,7 +17379,7 @@
       "id": "9d8c57cc3af1106f",
       "title": "Typhoon Maysak kills two and forces thousands to evacuate in China",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdkhpWHZUZDVwcW8wY25RUGpEdHYteGJ4NFNDcHRzNWhkU1NhbnBwTURWS1lCZXJvY2szZHZrZVdVYWFKeGR5bGYtUDFOcjdVQUd2RnJJYnVISV9NdmlWQmtWbXlUblI1ZlJEUWcxd1dSU0hoa3dYWVFrSk5LZ1B4TFVTNlFsN0E0MGttTEpXamIyX1Vic2dBbGVwWTZPSllXb0o4cFZoWm53YmdVNmtCcWhB?oc=5",
+      "url": "https://www.theguardian.com/world/2026/jul/06/typhoon-maysak-kills-two-and-forces-thousands-to-evacuate-in-china",
       "source_id": "guardian_china",
       "source_name": "The Guardian (China)",
       "source_short": "Guardian",
@@ -17405,7 +17405,7 @@
       "id": "5a20f5694102dc65",
       "title": "美莎克襲廣西洪水肆虐 防城港父將嬰兒放膠桶涉水求醫｜有片",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMisANBVV95cUxPVEhiQ0NRdUd3U1FsTGk0d0I5dGxOdWc3M2cyUmdzQ2NjTmVMaEN3TE5FVE9YNklXVlNWaXF1czhIRkhnQjlZSmh1ckIxY0ctOGtqTW4zQlZWQXVURlF2RTN3dW1wWEFla3dYdGtteGxSRUpIM21IdmVaYzdWSGl4R2VQeXlhME5oaWFpMWVMcVZ0UGlVTjNYdThWbWJHS2hfdEZJcVVNMEpYVEVPUnAtenhYUWF1dUVIZUJ3RldkQjR5bjdVaUdkTXg2TlRhYUpZZW9ncWk0QlMteGhZMmdydnRJczEwczN0Vk9MWUg5ZzlFdm9sRDlDZFg5ZVpReDgtZWxNaHZvUkhabnN0clJoa2hYXzRhWnpXdWRMLTFkMjNNRWdVR3RTdU5YemtjMWhqdTJiUUdtanhOSG5fM3VlcEF3Q25tVXl2Q1RPUVR5d1pGWnZUVHo5bWZzMm8zRTFoWlYyTkRLTFo1eElOb1p5clc1WG9MNm1RdTYxY2VWWDNrelJMNGFVdUVXc3pnZEJNbXJUN2J1cGhQRVdUNm15aldTZHp3RHFOelBWU0lwbnQ?oc=5",
+      "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60367159/%E7%BE%8E%E8%8E%8E%E5%85%8B%E8%A5%B2%E5%BB%A3%E8%A5%BF%E6%B4%AA%E6%B0%B4%E8%82%86%E8%99%90-%E9%98%B2%E5%9F%8E%E6%B8%AF%E7%88%B6%E5%B0%87%E5%AC%B0%E5%85%92%E6%94%BE%E8%86%A0%E6%A1%B6%E6%B6%89%E6%B0%B4%E6%B1%82%E9%86%AB-%E6%9C%89%E7%89%87",
       "source_id": "hk01",
       "source_name": "香港01 HK01",
       "source_short": "HK01",
@@ -17430,7 +17430,7 @@
       "id": "c77829173332228d",
       "title": "有片｜廣西六藍水庫壩體斷裂現缺口 洪水狂瀉淹沒村莊居民困屋頂",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiyANBVV95cUxOM1oyOEl2V215OXB6cXZZNVdULWFjajNvOVYySWVvZ2xpd3NPQkh5QURNRjFvQUpBRThEM0JrSURWMThwQ2taMHlUd0tfTWNtekdXY0gzczdUNnZ5Q1UxUDJoUEhianFEcE1YVTVlVUtDenpma0JOa1VmQW5YWVlKWlIzbHppRjItWkFjRDdmYTBSMElGSGRsRDdvRjIxTkZuOU5oMmVWRTE1S1h0ZjV0NWJ2VzBMaGM3SmlscDBBRmNvMXBCaDlFNXdNVndVb2RQa2NIODRVb3JseGNidFJlbjAwcTF5Qm45aC1BQ2FZU29vOS03SkFfQW5jVllzRWtTOE9OMnRqNWtHRXdZVXVvZ1FFTTZULWVYSjdacWphMU9QV3hFRWV5WWJXLWRKNV9Ldi1TTWNIUmlPOXJ4UGE4V2N6ZGhGODRuWHJ3Z1RETnNyRHRYV2JiX3VjaFd4bEN1RC1qRzVpdUh3NzR3XzMtMllLdGxaazJTbF9DaFdPNTA3MklrbEY1aEhDZ0JMWDByaXhPa3JMNE9VY1FiU2xPX2l3T2djZnVQVGxfbm1nWkxESXFGenkxbXBHVWh0azdlNlYtSFdFcUQ?oc=5",
+      "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60367067/%E6%9C%89%E7%89%87-%E5%BB%A3%E8%A5%BF%E5%85%AD%E8%97%8D%E6%B0%B4%E5%BA%AB%E5%A3%A9%E9%AB%94%E6%96%B7%E8%A3%82%E7%8F%BE%E7%BC%BA%E5%8F%A3-%E6%B4%AA%E6%B0%B4%E7%8B%82%E7%80%89%E6%B7%B9%E6%B2%92%E6%9D%91%E8%8E%8A%E5%B1%85%E6%B0%91%E5%9B%B0%E5%B1%8B%E9%A0%82",
       "source_id": "hk01",
       "source_name": "香港01 HK01",
       "source_short": "HK01",
@@ -17455,7 +17455,7 @@
       "id": "b69e93572b7b05df",
       "title": "颱風美莎克襲廣西釀2死逾5.5萬人受災 橫州六藍水庫現50米潰口",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiqwNBVV95cUxOMklhVmVIbjRLMlhrdGg5c1FGWDJwN0xxWnRiQndOQ2hjaWpaTFdyMHF6Qk90VmJnbVVaa0ZmSDREQWg1UEppZDR1YXNDSGJkaVNVd19peXRKc3M5anR2WGFqQXNRaWhiYjlDdWRSWm5QbUI5R1hxV0lLajRKb0FPMnlRR3J1czJheG51U2hNVWRGTHRkZ253RDYtTC1vU2RZdWdUOU5wNG5CS21PSmlqejFEMW1ycVhPLTgxRnJDRWdLN2Vnb3E3bk5QRWFTQy1Fa1BXdXBydlpqbmdoQmwzeFhsc2U2aTFoN2l1cmZZN3I4YWtCQ3VhX2ppNmJDVWtvQ0Z0dHdXSE16QW02NUpBQ2VoNmZHMjd3Z2FaZnRlLVpmRDFacHBMMTJaV2ozT05CZ3hVa1dfaXdNaXoxRkVDS0FBb2ZGalFMV2lyRUhVUy1zRG9IQjZlZll3Z29NTml0aGxiSUVTZWVnSjNPQS02dF9aQmhEQVZhX1dIMFBXRkJKM2Q2cEhJdVRhRGh5TjhtNVVGdWpsb2ZMUWtiQm5DaVhETk13bHRVeHJj?oc=5",
+      "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60367227/%E9%A2%B1%E9%A2%A8%E7%BE%8E%E8%8E%8E%E5%85%8B%E8%A5%B2%E5%BB%A3%E8%A5%BF%E9%87%802%E6%AD%BB%E9%80%BE5-5%E8%90%AC%E4%BA%BA%E5%8F%97%E7%81%BD-%E6%A9%AB%E5%B7%9E%E5%85%AD%E8%97%8D%E6%B0%B4%E5%BA%AB%E7%8F%BE50%E7%B1%B3%E6%BD%B0%E5%8F%A3",
       "source_id": "hk01",
       "source_name": "香港01 HK01",
       "source_short": "HK01",
@@ -17480,7 +17480,7 @@
       "id": "f11f74f65b0afe62",
       "title": "廣西暴雨成災有水庫現缺口 南寧市至少兩死、逾五萬人受災",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9UVXpkeWw1b0JpbkNjcHE3N1VwbGwwMGtvZ3pNV3Fua0dRMW11ZTdacXluSWlmbjdGOEExdXkwZ3Rtc3pacFVsYk5BTXJsTmZvSWlEOXYwWmQ2WW8xUGRYQkpKang4ZjRHMmRUaA?oc=5",
+      "url": "https://news.now.com/home/international/player?newsId=653583",
       "source_id": "now_news",
       "source_name": "Now 新聞",
       "source_short": "Now",
@@ -17506,7 +17506,7 @@
       "id": "f866137d06fcb2fe",
       "title": "廣西暴雨連場多個水庫現險情甚至出現缺口 威脅下游多個鄉鎮",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1JSlllMTY4NG05RGxiczBjYUpMbTZkY2JJSGtBSGxVZGJvb2dLNzUxWGdYeFR0Y21JWkpienNEZ1BQbEJLYV94ZEJKeGpteVJpYk01ODlQblB6eHBFamh4SHFtNW1QZDJtMDQxVw?oc=5",
+      "url": "https://news.now.com/home/international/player?newsId=653558",
       "source_id": "now_news",
       "source_name": "Now 新聞",
       "source_short": "Now",
@@ -17531,7 +17531,7 @@
       "id": "ba07e623509ef6bd",
       "title": "委內瑞拉地震增至最少3342人死 中國救援物資由北京啟運 (10:27) - 20260706 - 兩岸",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiqgNBVV95cUxQekZ6akczb2dRa01LMFVYNUtHVmVkRGpCd2Q4aUN5OUFaQ0VrUlZJRzNRcDlrNks3Q1dVUFpYSk04b05BZmN5bWFUbGh0NXVaa0ZRcjU1LVh5UDFSa25mRjVST1VmMmw0QnRwZGcwWGY1cjRzSnc1TXN3SHF1V2E4SlpUbkNLdnY3LVN5MGtZRUtCODFyY0daX09EZzVSNndLbGFDUTg5R0tSalI3NU5sb1BHdXZYcFlWTmJYQXhYWURPaDF5UEdrVTlKMWlGNWxwWEJTUndjT3JwcGlCZFgwU25ORDVEaUpPVkRBYks1UHdSa0JNdWRhTzNkclZveW9CV2pzOHc5dmNsQWc0WTdhYXVfODBGbUNrX01NREdlU1NobE1xZDhDR0hFMmJkSHBwaXBmUWptRmJXTnZvcVBPaWxLZW9iLWxzRktXSTRMVTRtM29mSDl6RzdpaExlUElEd203QnRtamNRWmk3aFJzSWtaSjd2cVZ2N29ZZDhhS3YxbnFobGlZZzFhZldia2YzUFVJVFNMUklPb2N6V05ZT3p5ZU93SlhKSWc?oc=5",
+      "url": "https://news.mingpao.com/ins/%E5%85%A9%E5%B2%B8/article/20260706/s00004/1783304566683/%E5%A7%94%E5%85%A7%E7%91%9E%E6%8B%89%E5%9C%B0%E9%9C%87%E5%A2%9E%E8%87%B3%E6%9C%80%E5%B0%913342%E4%BA%BA%E6%AD%BB-%E4%B8%AD%E5%9C%8B%E6%95%91%E6%8F%B4%E7%89%A9%E8%B3%87%E7%94%B1%E5%8C%97%E4%BA%AC%E5%95%9F%E9%81%8B",
       "source_id": "mingpao",
       "source_name": "明報 Ming Pao",
       "source_short": "明報",
@@ -17556,7 +17556,7 @@
       "id": "33dae73c80a3f746",
       "title": "Tropical Storm Maysak killed 2 in China’s south and heavy rains leave 5 dead in north",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPU2FBYmoxYWYybkdvaE56VnNaV1lJYk5fZW0wblpHNk0wOEw3dHd3RE1LZ2ZCeGxMdkhHRy1zWndDWk81NE9FWjNsVFNUcDVmODduWDVRVlFoc2lCTVZKcFlRWURqQ0pOeGpXTXMza090ZkZENVNFejczZjRPQzVfSUozRXlqbzVjeWh5UXJ0NnZrYjNNYnNKdGhhUEpPQk5OVzRLUw?oc=5",
+      "url": "https://apnews.com/article/china-vietnam-typhoon-maysak-rain-flooding-dd8d58f86bcb36a978090c7c2c70a9c9",
       "source_id": "ap",
       "source_name": "AP News",
       "source_short": "AP",
@@ -17607,7 +17607,7 @@
       "id": "2cc9de1ab2e1204f",
       "title": "EXCLUSIVE: Inside Taiwan's nightmare scenario: Chinese blockade, earthquake, sabotage and invasion",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNX2tIVDBRWmhSV3BlZlQ1S1Nub0tyOVNaeDMzLS1ZZEF5UkxxMEVadWhQOUotYndyODdxbXJNcGJrekZaZ0hkcVVBdXZEY0VLRE5hdXdQQ2F3UGNmcWpQdXA5UmVBcjhxM3FkX2dLVGhLXzl2emVPOXBaaGJETTdra2dlbnJ2cm5XUDR2cFZXM2lfZmtodGswU2trRnZ3Qnd1WlRvRVJVWTgzNWFVRzYzb1NPdGttWktwY2RWZkFZZzkwQjRxbnc?oc=5",
+      "url": "https://www.reuters.com/world/china/inside-taiwans-nightmare-scenario-chinese-blockade-earthquake-sabotage-invasion-2026-07-03/",
       "source_id": "reuters",
       "source_name": "Reuters",
       "source_short": "Reuters",
@@ -17633,7 +17633,7 @@
       "id": "574e6a8cfd47e8f1",
       "title": "Earthquake jolts southwest China",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUmR4RHJPYmxtNzh3dHFKN2dwQjg4S05pWFNRczZobDlPSjJOV0RFclpjZHRKRk9RMWV4bHZYTGtvLWJLMER3QU5sUEhuek01WFA4ZTlfSlQ2bnRSRE9VT2RjNmpQczRXRW4yM0RaMmJTQV9ZdGRYTVdxM3Qya0dxYmJDVnd1THkwZk5n0gGQAUFVX3lxTE1YNUlVQWJHd0lJTzB0d2NtX0NoQTFoN3B1bkhIdEJudzk1Z18zQ2xjVUpTOVFCYUxNRlpWblpPZ1c2WDFQN3EtUGR3RDBFc3p6S3pXV0pRTU1JUDdTTVdJUGpROGQ0OUFjREdieTc3c1dSREpEMUE4d2M1OWdzRXk0X3hRSzBoM2hacktuTGh2aw?oc=5",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/6/29/earthquake-jolts-southwest-china",
       "source_id": "aljazeera",
       "source_name": "Al Jazeera",
       "source_short": "AJ",
