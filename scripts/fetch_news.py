@@ -89,7 +89,7 @@ def local_name(tag: str) -> str:
 
 def build_source_url(source: dict[str, Any], lookback: str) -> str:
     stype = source["type"]
-    if stype in ("rss", "usgs_atom", "nmc_alarm"):
+    if stype in ("rss", "usgs_atom"):
         return source["url"]
     site = source["site"]
     if stype == "gnews_en":
@@ -211,72 +211,150 @@ def fetch_xml(url: str, timeout: int = 15) -> bytes:
     return data
 
 
-def fetch_nmc_items(source: dict[str, Any], timeout: int = 12) -> list[dict[str, str]]:
-    """Fetch active official Orange/Red alerts from China Meteorological Administration (NMC)."""
-    base_url = source["url"].rstrip("?")
-    max_pages = int(source.get("max_pages", 4))
-    skip_types = [s for s in source.get("skip_types", []) if s]
-    items: list[dict[str, str]] = []
+NOISE_BLOCK_RE = re.compile(
+    r"<(script|style|noscript|nav|footer|aside|header|svg|form)[^>]*>.*?</\1>",
+    re.I | re.S,
+)
+ARTICLE_BLOCK_RE = re.compile(r"<(article|main)[^>]*>(.*?)</\1>", re.I | re.S)
+P_TAG_RE = re.compile(r"<p[^>]*>(.*?)</p>", re.I | re.S)
+META_DESC_RE = re.compile(
+    r'<meta[^>]+(?:property=["\']og:description["\']|name=["\']description["\'])[^>]+content=["\']([^"\']+)["\']',
+    re.I,
+)
+META_DESC_REV_RE = re.compile(
+    r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+(?:property=["\']og:description["\']|name=["\']description["\'])',
+    re.I,
+)
 
-    for page in range(1, max_pages + 1):
-        url = f"{base_url}?pageNo={page}&pageSize=100"
-        req = urllib.request.Request(
-            url,
-            headers={"User-Agent": USER_AGENT, "Accept": "application/json"},
-        )
-        with urllib.request.urlopen(req, timeout=timeout) as resp:
-            payload = json.loads(resp.read().decode("utf-8"))
-        rows = (((payload.get("data") or {}).get("page") or {}).get("list")) or []
-        if not rows:
-            break
 
-        for row in rows:
-            title = (row.get("title") or "").strip()
-            if not title:
-                continue
-            # Skip cancellations / lifts
-            if "解除" in title or "取消" in title:
-                continue
+def extract_article_text(page_html: str) -> tuple[str, str]:
+    """Return (meta_description, main_body_text) stripped of nav/footer/scripts."""
+    meta_parts: list[str] = []
+    for m in META_DESC_RE.finditer(page_html):
+        meta_parts.append(clean_html(m.group(1)))
+    if not meta_parts:
+        for m in META_DESC_REV_RE.finditer(page_html):
+            meta_parts.append(clean_html(m.group(1)))
+    meta_desc = " ".join(dict.fromkeys(p for p in meta_parts if p))
 
-            is_red = "红色" in title or "紅色" in title
-            is_orange = "橙色" in title
-            if not (is_red or is_orange):
-                continue
+    cleaned = NOISE_BLOCK_RE.sub(" ", page_html)
+    # Prefer <article>/<main> block; fallback to all <p> tags
+    block_match = ARTICLE_BLOCK_RE.search(cleaned)
+    scoped = block_match.group(2) if block_match else cleaned
+    paragraphs = [clean_html(m.group(1)) for m in P_TAG_RE.finditer(scoped)]
+    paragraphs = [p for p in paragraphs if len(p) >= 20]
+    body_text = " ".join(paragraphs) if paragraphs else clean_html(scoped)
+    return meta_desc[:1000], body_text[:12000]
 
-            # Keep ALL Red alerts; skip routine low-impact Orange alerts (e.g. fog/haze/frost)
-            if is_orange and not is_red and any(st in title for st in skip_types):
-                continue
 
-            issue_raw = (row.get("issuetime") or "").strip()
-            pub_iso = ""
-            if issue_raw:
-                try:
-                    parsed = dt.datetime.strptime(issue_raw, "%Y/%m/%d %H:%M").replace(tzinfo=HKT)
-                    pub_iso = parsed.astimezone(dt.timezone.utc).isoformat()
-                except Exception:
-                    pub_iso = ""
+def count_kw_matches(kw: str, text: str) -> int:
+    kw_low = kw.lower()
+    if CJK_RE.search(kw_low):
+        return text.count(kw_low)
+    return len(re.findall(rf"(?<![a-z0-9]){re.escape(kw_low)}(?![a-z0-9])", text))
 
-            rel_url = (row.get("url") or "").strip()
-            full_url = (
-                rel_url
-                if rel_url.startswith(("http://", "https://"))
-                else f"https://www.nmc.cn{rel_url}"
-            )
-            level_label = "紅色預警" if is_red else "橙色預警"
-            items.append(
-                {
-                    "title": title,
-                    "link": full_url,
-                    "summary": f"中國氣象局／中央氣象台官方{level_label}（發佈時間：{issue_raw} CST）",
-                    "published_raw": pub_iso,
-                    "publisher": "中國氣象局 NMC",
-                    "severity": "high" if is_red else "medium",
-                    "ext_id": (row.get("alertid") or "").strip(),
-                }
-            )
-        if page < max_pages:
-            time.sleep(0.3)
-    return items
+
+def enrich_region_from_article(art: dict[str, Any], cfg: dict[str, Any], timeout: int = 8) -> bool:
+    """Try to resolve generic 'Mainland China' region using URL slug + article body.
+
+    Returns True if the article's region (or priority tags) was updated.
+    """
+    url = art.get("url", "")
+    slug_low = ""
+    if url and not GNEWS_HOST_RE.match(url):
+        parsed = urllib.parse.urlparse(url)
+        slug_low = urllib.parse.unquote(parsed.path).replace("-", " ").replace("_", " ").replace("/", " ").lower()
+
+    meta_desc = ""
+    body_text = ""
+    if url and url.startswith(("http://", "https://")) and not GNEWS_HOST_RE.match(url):
+        lower_u = url.lower()
+        if not lower_u.endswith((".pdf", ".mp3", ".mp4")):
+            try:
+                req = urllib.request.Request(
+                    url,
+                    headers={
+                        "User-Agent": BROWSER_UA,
+                        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+                    },
+                )
+                with urllib.request.urlopen(req, timeout=timeout) as resp:
+                    ctype = (resp.headers.get("Content-Type") or "").lower()
+                    if "html" in ctype or not ctype:
+                        raw_html = resp.read(600_000).decode("utf-8", errors="ignore")
+                        meta_desc, body_text = extract_article_text(raw_html)
+            except Exception:
+                pass
+
+    meta_low = meta_desc.lower().replace("喜馬拉雅山西", "").replace("喜马拉雅山西", "")
+    body_safe = body_text.lower().replace("喜馬拉雅山西", "").replace("喜马拉雅山西", "")
+    lead_low = body_safe[:1800]
+    rest_low = body_safe[1800:]
+
+    if not any([slug_low, meta_low, lead_low, rest_low]):
+        return False
+
+    scores: list[tuple[int, str, str]] = []
+    for region_label, kws in cfg["regions"].items():
+        if region_label == "中國內地 Mainland China":
+            continue
+        score = 0
+        best_kw = ""
+        best_kw_hits = 0
+        for kw in kws:
+            s_hits = min(count_kw_matches(kw, slug_low), 2) if slug_low else 0
+            m_hits = min(count_kw_matches(kw, meta_low), 2) if meta_low else 0
+            l_hits = min(count_kw_matches(kw, lead_low), 5) if lead_low else 0
+            r_hits = min(count_kw_matches(kw, rest_low), 4) if rest_low else 0
+            kw_score = s_hits * 3 + m_hits * 3 + l_hits * 2 + r_hits * 1
+            if kw_score > 0:
+                score += kw_score
+                if kw_score > best_kw_hits:
+                    best_kw_hits = kw_score
+                    best_kw = kw
+        # Require meaningful mention (slug/meta/lead hit, or >= 2 body hits)
+        if score >= 2:
+            scores.append((score, region_label, best_kw))
+
+    if not scores:
+        return False
+
+    scores.sort(key=lambda x: x[0], reverse=True)
+    top_score = scores[0][0]
+    # Keep top province plus a runner-up only if it has substantial presence (>= 40% of top score and >= 4)
+    chosen = [scores[0]]
+    if len(scores) > 1 and scores[1][0] >= max(4, top_score * 0.4):
+        chosen.append(scores[1])
+
+    art["region"] = chosen[0][1]
+    art["regions"] = [c[1] for c in chosen]
+    if not art.get("summary") and meta_desc:
+        art["summary"] = meta_desc[:257].rstrip() + ("..." if len(meta_desc) > 260 else "")
+
+    kws = list(art.get("keywords") or [])
+    for _, _, kw in chosen:
+        if kw and kw not in kws:
+            kws.append(kw)
+    art["keywords"] = kws[:6]
+
+    # Re-evaluate priority focus regions using slug + meta + lead text (high confidence only)
+    priority_text = " ".join([
+        art.get("title", "").lower(),
+        slug_low,
+        meta_low,
+        lead_low,
+    ])
+    priority_ids: list[str] = []
+    priority_labels: list[str] = []
+    for pr in cfg.get("priority_regions", []):
+        if any(kw_matches(kw, priority_text) for kw in pr["keywords"]):
+            priority_ids.append(pr["id"])
+            priority_labels.append(pr["label"])
+    if priority_ids:
+        art["is_priority"] = True
+        art["priority_ids"] = priority_ids
+        art["priority_labels"] = priority_labels
+    return True
 
 
 def parse_feed_items(xml_bytes: bytes, source_type: str) -> list[dict[str, str]]:
@@ -512,13 +590,10 @@ def main() -> int:
             "checked_at": now.isoformat(),
         }
         try:
-            if source["type"] == "nmc_alarm":
-                raw_items = fetch_nmc_items(source)
-            else:
-                xml_bytes = fetch_xml(url)
-                if source["type"].startswith("gnews_"):
-                    time.sleep(0.6)
-                raw_items = parse_feed_items(xml_bytes, source["type"])
+            xml_bytes = fetch_xml(url)
+            if source["type"].startswith("gnews_"):
+                time.sleep(0.6)
+            raw_items = parse_feed_items(xml_bytes, source["type"])
             status_entry["fetched"] = len(raw_items)
 
             for item in raw_items:
@@ -528,14 +603,7 @@ def main() -> int:
                 pub_dt = parse_date(item["published_raw"]) or now
                 if now - pub_dt > max_age:
                     continue
-                # Preserve explicit official severity if provided (e.g. NMC 红色=high / 橙色=medium)
-                if item.get("severity"):
-                    classified["severity"] = item["severity"]
-                aid = (
-                    hashlib.sha1(f"{source['id']}|{item['ext_id']}".encode("utf-8")).hexdigest()[:16]
-                    if item.get("ext_id")
-                    else article_id(classified["title"], source["id"], item["link"])
-                )
+                aid = article_id(classified["title"], source["id"], item["link"])
                 status_entry["matched"] += 1
                 is_new = aid not in merged
                 record = {
@@ -562,12 +630,13 @@ def main() -> int:
                     merged[aid] = record
                     new_count += 1
                 else:
-                    # Refresh summary/priority metadata if updated
+                    # Refresh summary/priority metadata without clobbering body-enriched priority tags
                     if not merged[aid].get("summary") and record["summary"]:
                         merged[aid]["summary"] = record["summary"]
-                    merged[aid]["is_priority"] = record["is_priority"]
-                    merged[aid]["priority_ids"] = record["priority_ids"]
-                    merged[aid]["priority_labels"] = record["priority_labels"]
+                    if not merged[aid].get("region_checked") or record["is_priority"]:
+                        merged[aid]["is_priority"] = record["is_priority"]
+                        merged[aid]["priority_ids"] = record["priority_ids"]
+                        merged[aid]["priority_labels"] = record["priority_labels"]
         except Exception as exc:
             status_entry["status"] = "error"
             status_entry["error"] = str(exc)[:180]
@@ -617,6 +686,29 @@ def main() -> int:
         time.sleep(0.5)
     if decode_attempts:
         print(f"Decoded {decoded_count}/{decode_attempts} Google News URL(s) to direct publisher links.")
+
+    # Enrich generic 'Mainland China' news articles by checking URL slug + article body (once per article)
+    max_enrich = int(os.environ.get("MAX_ENRICH_PER_RUN", "25"))
+    enrich_attempts = 0
+    enriched_count = 0
+    for art in final_list:
+        if enrich_attempts >= max_enrich:
+            break
+        if art.get("group") == "official":
+            continue
+        if art.get("region") != "中國內地 Mainland China":
+            continue
+        if art.get("region_checked"):
+            continue
+        enrich_attempts += 1
+        updated = enrich_region_from_article(art, cfg)
+        art["region_checked"] = True
+        if updated:
+            enriched_count += 1
+            print(f"  [REGION] {art['source_short']:7s} -> {art['region']} | {art['title'][:55]}")
+        time.sleep(0.4)
+    if enrich_attempts:
+        print(f"Enriched province for {enriched_count}/{enrich_attempts} generic China article(s).")
 
     # Build lightweight category & priority metadata for frontend
     category_meta = {

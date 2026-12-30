@@ -1,13 +1,13 @@
 {
   "meta": {
-    "updated_at": "2026-12-30T07:25:48.556917+00:00",
-    "updated_hkt": "2026-12-30 15:25 HKT",
+    "updated_at": "2026-12-30T07:32:35.206561+00:00",
+    "updated_hkt": "2026-12-30 15:32 HKT",
     "lookback_window": "7d",
-    "total_articles": 49,
-    "priority_articles": 1,
+    "total_articles": 44,
+    "priority_articles": 0,
     "new_in_run": 0,
-    "sources_total": 20,
-    "sources_ok": 20
+    "sources_total": 19,
+    "sources_ok": 19
   },
   "priority_regions": [
     {
@@ -83,7 +83,7 @@
       "fetched": 17,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-30T07:25:48.556917+00:00"
+      "checked_at": "2026-12-30T07:32:35.206561+00:00"
     },
     {
       "id": "bbc_zh",
@@ -96,7 +96,7 @@
       "fetched": 38,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-30T07:25:48.556917+00:00"
+      "checked_at": "2026-12-30T07:32:35.206561+00:00"
     },
     {
       "id": "guardian_china",
@@ -109,7 +109,7 @@
       "fetched": 20,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-30T07:25:48.556917+00:00"
+      "checked_at": "2026-12-30T07:32:35.206561+00:00"
     },
     {
       "id": "cnn",
@@ -122,7 +122,7 @@
       "fetched": 100,
       "matched": 3,
       "error": "",
-      "checked_at": "2026-12-30T07:25:48.556917+00:00"
+      "checked_at": "2026-12-30T07:32:35.206561+00:00"
     },
     {
       "id": "ap",
@@ -135,7 +135,7 @@
       "fetched": 100,
       "matched": 6,
       "error": "",
-      "checked_at": "2026-12-30T07:25:48.556917+00:00"
+      "checked_at": "2026-12-30T07:32:35.206561+00:00"
     },
     {
       "id": "reuters",
@@ -148,7 +148,7 @@
       "fetched": 100,
       "matched": 2,
       "error": "",
-      "checked_at": "2026-12-30T07:25:48.556917+00:00"
+      "checked_at": "2026-12-30T07:32:35.206561+00:00"
     },
     {
       "id": "aljazeera",
@@ -161,7 +161,7 @@
       "fetched": 100,
       "matched": 7,
       "error": "",
-      "checked_at": "2026-12-30T07:25:48.556917+00:00"
+      "checked_at": "2026-12-30T07:32:35.206561+00:00"
     },
     {
       "id": "bbc_search",
@@ -174,7 +174,7 @@
       "fetched": 100,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-30T07:25:48.556917+00:00"
+      "checked_at": "2026-12-30T07:32:35.206561+00:00"
     },
     {
       "id": "scmp_china",
@@ -187,7 +187,7 @@
       "fetched": 50,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-30T07:25:48.556917+00:00"
+      "checked_at": "2026-12-30T07:32:35.206561+00:00"
     },
     {
       "id": "rthk_zh",
@@ -200,7 +200,7 @@
       "fetched": 20,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-30T07:25:48.556917+00:00"
+      "checked_at": "2026-12-30T07:32:35.206561+00:00"
     },
     {
       "id": "rthk_en",
@@ -213,7 +213,7 @@
       "fetched": 20,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-30T07:25:48.556917+00:00"
+      "checked_at": "2026-12-30T07:32:35.206561+00:00"
     },
     {
       "id": "mingpao",
@@ -226,7 +226,7 @@
       "fetched": 100,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-30T07:25:48.556917+00:00"
+      "checked_at": "2026-12-30T07:32:35.206561+00:00"
     },
     {
       "id": "hk01",
@@ -239,7 +239,7 @@
       "fetched": 100,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-30T07:25:48.556917+00:00"
+      "checked_at": "2026-12-30T07:32:35.206561+00:00"
     },
     {
       "id": "now_news",
@@ -252,7 +252,7 @@
       "fetched": 33,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-30T07:25:48.556917+00:00"
+      "checked_at": "2026-12-30T07:32:35.206561+00:00"
     },
     {
       "id": "stheadline",
@@ -265,7 +265,7 @@
       "fetched": 100,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-30T07:25:48.556917+00:00"
+      "checked_at": "2026-12-30T07:32:35.206561+00:00"
     },
     {
       "id": "oncc",
@@ -278,7 +278,7 @@
       "fetched": 100,
       "matched": 3,
       "error": "",
-      "checked_at": "2026-12-30T07:25:48.556917+00:00"
+      "checked_at": "2026-12-30T07:32:35.206561+00:00"
     },
     {
       "id": "am730",
@@ -291,7 +291,7 @@
       "fetched": 82,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-30T07:25:48.556917+00:00"
+      "checked_at": "2026-12-30T07:32:35.206561+00:00"
     },
     {
       "id": "gdacs",
@@ -304,20 +304,7 @@
       "fetched": 118,
       "matched": 2,
       "error": "",
-      "checked_at": "2026-12-30T07:25:48.556917+00:00"
-    },
-    {
-      "id": "nmc_china",
-      "name": "中國氣象局 NMC 預警",
-      "short": "中央氣象台",
-      "group": "official",
-      "language": "ZH",
-      "note": "Official CMA/NMC API (橙色/紅色預警)",
-      "status": "ok",
-      "fetched": 5,
-      "matched": 5,
-      "error": "",
-      "checked_at": "2026-12-30T07:25:48.556917+00:00"
+      "checked_at": "2026-12-30T07:32:35.206561+00:00"
     },
     {
       "id": "usgs_eq",
@@ -330,141 +317,10 @@
       "fetched": 471,
       "matched": 5,
       "error": "",
-      "checked_at": "2026-12-30T07:25:48.556917+00:00"
+      "checked_at": "2026-12-30T07:32:35.206561+00:00"
     }
   ],
   "articles": [
-    {
-      "id": "e7789d09037dc013",
-      "title": "广东省韶关市乐昌市气象台发布森林火险橙色预警信号",
-      "summary": "中國氣象局／中央氣象台官方橙色預警（發佈時間：2026/12/30 12:52 CST）",
-      "url": "https://www.nmc.cn/publish/alarm/44028141600000_20261230125344.html",
-      "source_id": "nmc_china",
-      "source_name": "中國氣象局 NMC 預警",
-      "source_short": "中央氣象台",
-      "group": "official",
-      "language": "ZH",
-      "category": "fire",
-      "region": "廣東 Guangdong",
-      "regions": [
-        "廣東 Guangdong"
-      ],
-      "keywords": [
-        "林火",
-        "森林火险",
-        "广东"
-      ],
-      "severity": "medium",
-      "is_priority": false,
-      "priority_ids": [],
-      "priority_labels": [],
-      "published_at": "2026-12-30T04:52:00+00:00"
-    },
-    {
-      "id": "1975fdfe5cb004ed",
-      "title": "贵州省毕节市赫章县气象台发布大风橙色预警信号",
-      "summary": "中國氣象局／中央氣象台官方橙色預警（發佈時間：2026/12/30 12:40 CST）",
-      "url": "https://www.nmc.cn/publish/alarm/52052741600000_20261230124053.html",
-      "source_id": "nmc_china",
-      "source_name": "中國氣象局 NMC 預警",
-      "source_short": "中央氣象台",
-      "group": "official",
-      "language": "ZH",
-      "category": "typhoon",
-      "region": "貴州 Guizhou",
-      "regions": [
-        "貴州 Guizhou"
-      ],
-      "keywords": [
-        "大风",
-        "贵州"
-      ],
-      "severity": "medium",
-      "is_priority": true,
-      "priority_ids": [
-        "guizhou"
-      ],
-      "priority_labels": [
-        "貴州"
-      ],
-      "published_at": "2026-12-30T04:40:00+00:00"
-    },
-    {
-      "id": "a8f70f4c460c2e9b",
-      "title": "广东省韶关市南雄市气象台发布森林火险橙色预警信号",
-      "summary": "中國氣象局／中央氣象台官方橙色預警（發佈時間：2026/12/30 11:41 CST）",
-      "url": "https://www.nmc.cn/publish/alarm/44028241600000_20261230114239.html",
-      "source_id": "nmc_china",
-      "source_name": "中國氣象局 NMC 預警",
-      "source_short": "中央氣象台",
-      "group": "official",
-      "language": "ZH",
-      "category": "fire",
-      "region": "廣東 Guangdong",
-      "regions": [
-        "廣東 Guangdong"
-      ],
-      "keywords": [
-        "林火",
-        "森林火险",
-        "广东"
-      ],
-      "severity": "medium",
-      "is_priority": false,
-      "priority_ids": [],
-      "priority_labels": [],
-      "published_at": "2026-12-30T03:41:00+00:00"
-    },
-    {
-      "id": "6ff82447abb55401",
-      "title": "青海省玉树藏族自治州杂多县发布大风橙色预警信号",
-      "summary": "中國氣象局／中央氣象台官方橙色預警（發佈時間：2026/12/30 10:50 CST）",
-      "url": "https://www.nmc.cn/publish/alarm/63272241600000_20261230105000.html",
-      "source_id": "nmc_china",
-      "source_name": "中國氣象局 NMC 預警",
-      "source_short": "中央氣象台",
-      "group": "official",
-      "language": "ZH",
-      "category": "typhoon",
-      "region": "青海 Qinghai",
-      "regions": [
-        "青海 Qinghai"
-      ],
-      "keywords": [
-        "大风",
-        "青海"
-      ],
-      "severity": "medium",
-      "is_priority": false,
-      "priority_ids": [],
-      "priority_labels": [],
-      "published_at": "2026-12-30T02:50:00+00:00"
-    },
-    {
-      "id": "8ce58c932589557a",
-      "title": "青海省玉树藏族自治州曲麻莱县发布大风橙色预警信号",
-      "summary": "中國氣象局／中央氣象台官方橙色預警（發佈時間：2026/12/30 10:40 CST）",
-      "url": "https://www.nmc.cn/publish/alarm/63272641600000_20261230104000.html",
-      "source_id": "nmc_china",
-      "source_name": "中國氣象局 NMC 預警",
-      "source_short": "中央氣象台",
-      "group": "official",
-      "language": "ZH",
-      "category": "typhoon",
-      "region": "青海 Qinghai",
-      "regions": [
-        "青海 Qinghai"
-      ],
-      "keywords": [
-        "大风",
-        "青海"
-      ],
-      "severity": "medium",
-      "is_priority": false,
-      "priority_ids": [],
-      "priority_labels": [],
-      "published_at": "2026-12-30T02:40:00+00:00"
-    },
     {
       "id": "faf39a9b990a8dd7",
       "title": "四川瀘縣4.5級地震",
@@ -730,20 +586,22 @@
       "group": "international",
       "language": "EN",
       "category": "earthquake",
-      "region": "中國內地 Mainland China",
+      "region": "甘肅 Gansu",
       "regions": [
-        "中國內地 Mainland China"
+        "甘肅 Gansu"
       ],
       "keywords": [
         "earthquake",
         "china",
-        "northwest china"
+        "northwest china",
+        "gansu"
       ],
       "severity": "normal",
       "is_priority": false,
       "priority_ids": [],
       "priority_labels": [],
-      "published_at": "2026-12-15T08:00:00+00:00"
+      "published_at": "2026-12-15T08:00:00+00:00",
+      "region_checked": true
     },
     {
       "id": "07292871922dd813",
@@ -769,12 +627,13 @@
       "is_priority": false,
       "priority_ids": [],
       "priority_labels": [],
-      "published_at": "2026-12-15T08:00:00+00:00"
+      "published_at": "2026-12-15T08:00:00+00:00",
+      "region_checked": true
     },
     {
       "id": "47110837f6e6a093",
       "title": "Thousands displaced by earthquake in northwest China face extreme cold",
-      "summary": "",
+      "summary": "Temperatures dip below freezing in Gansu, intensifying struggles for displaced families after Monday’s deadly quake. Temperatures dip below freezing in Gansu, intensifying struggles for displaced families after Monday's deadly quake.",
       "url": "https://www.aljazeera.com/news/2026/12/15/thousands-displaced-by-earthquake-in-northwest-china-face-extreme-cold",
       "source_id": "aljazeera",
       "source_name": "Al Jazeera",
@@ -782,20 +641,22 @@
       "group": "international",
       "language": "EN",
       "category": "earthquake",
-      "region": "中國內地 Mainland China",
+      "region": "甘肅 Gansu",
       "regions": [
-        "中國內地 Mainland China"
+        "甘肅 Gansu"
       ],
       "keywords": [
         "earthquake",
         "china",
-        "northwest china"
+        "northwest china",
+        "gansu"
       ],
       "severity": "normal",
       "is_priority": false,
       "priority_ids": [],
       "priority_labels": [],
-      "published_at": "2026-12-15T08:00:00+00:00"
+      "published_at": "2026-12-15T08:00:00+00:00",
+      "region_checked": true
     },
     {
       "id": "a5f8a44e784b85f6",
@@ -928,7 +789,7 @@
     {
       "id": "b0f1c79380082c78",
       "title": "China earthquake: More than 60 killed in freezing northwest region",
-      "summary": "",
+      "summary": "At least 62 people have died and more than 100 others were injured after a 5.4-magnitude earthquake struck China’s northwest Gansu province early Monday, damaging thousands of buildings, blocking roads and trapping people beneath the rubble.",
       "url": "https://edition.cnn.com/2026/12/14/china/china-earthquake-scores-killed-intl-hnk",
       "source_id": "cnn",
       "source_name": "CNN",
@@ -936,19 +797,21 @@
       "group": "international",
       "language": "EN",
       "category": "earthquake",
-      "region": "中國內地 Mainland China",
+      "region": "甘肅 Gansu",
       "regions": [
-        "中國內地 Mainland China"
+        "甘肅 Gansu"
       ],
       "keywords": [
         "earthquake",
-        "china"
+        "china",
+        "gansu"
       ],
       "severity": "normal",
       "is_priority": false,
       "priority_ids": [],
       "priority_labels": [],
-      "published_at": "2026-12-14T08:00:00+00:00"
+      "published_at": "2026-12-14T08:00:00+00:00",
+      "region_checked": true
     },
     {
       "id": "6d631d17c6de7709",
@@ -973,7 +836,8 @@
       "is_priority": false,
       "priority_ids": [],
       "priority_labels": [],
-      "published_at": "2026-12-14T08:00:00+00:00"
+      "published_at": "2026-12-14T08:00:00+00:00",
+      "region_checked": true
     },
     {
       "id": "a297c939185298b7",
@@ -998,7 +862,8 @@
       "is_priority": false,
       "priority_ids": [],
       "priority_labels": [],
-      "published_at": "2026-12-14T08:00:00+00:00"
+      "published_at": "2026-12-14T08:00:00+00:00",
+      "region_checked": true
     },
     {
       "id": "c589aa2879e93ea9",
@@ -1011,20 +876,22 @@
       "group": "international",
       "language": "EN",
       "category": "earthquake",
-      "region": "中國內地 Mainland China",
+      "region": "甘肅 Gansu",
       "regions": [
-        "中國內地 Mainland China"
+        "甘肅 Gansu"
       ],
       "keywords": [
         "earthquake",
         "china",
-        "northwest china"
+        "northwest china",
+        "gansu"
       ],
       "severity": "normal",
       "is_priority": false,
       "priority_ids": [],
       "priority_labels": [],
-      "published_at": "2026-12-14T08:00:00+00:00"
+      "published_at": "2026-12-14T08:00:00+00:00",
+      "region_checked": true
     },
     {
       "id": "9aa053ed06c57795",
@@ -1050,7 +917,8 @@
       "is_priority": false,
       "priority_ids": [],
       "priority_labels": [],
-      "published_at": "2026-12-14T08:00:00+00:00"
+      "published_at": "2026-12-14T08:00:00+00:00",
+      "region_checked": true
     },
     {
       "id": "47e7c7aa6754c23a",
@@ -1080,7 +948,7 @@
     {
       "id": "0f66cb71c8b84acd",
       "title": "Death tolls rises after earthquake hits northwest China",
-      "summary": "",
+      "summary": "A magnitude 5.8 earthquake struck China’s northwestern Gansu province, killing more than 60 people. A magnitude 5.8 earthquake struck China's northwestern Gansu province, killing more than 60 people.",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/death-tolls-rises-after-earthquake-hits-northwest-china",
       "source_id": "aljazeera",
       "source_name": "Al Jazeera",
@@ -1088,25 +956,27 @@
       "group": "international",
       "language": "EN",
       "category": "earthquake",
-      "region": "中國內地 Mainland China",
+      "region": "甘肅 Gansu",
       "regions": [
-        "中國內地 Mainland China"
+        "甘肅 Gansu"
       ],
       "keywords": [
         "earthquake",
         "china",
-        "northwest china"
+        "northwest china",
+        "gansu"
       ],
       "severity": "normal",
       "is_priority": false,
       "priority_ids": [],
       "priority_labels": [],
-      "published_at": "2026-12-14T08:00:00+00:00"
+      "published_at": "2026-12-14T08:00:00+00:00",
+      "region_checked": true
     },
     {
       "id": "9d392daa2e850f9c",
       "title": "Earthquake in northwest China kills at least 62 people",
-      "summary": "",
+      "summary": "Quake in Gansu kills at least 62 in the province and two more in the neighbouring region of Ningxia, state media report.",
       "url": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39",
       "source_id": "aljazeera",
       "source_name": "Al Jazeera",
@@ -1114,20 +984,24 @@
       "group": "international",
       "language": "EN",
       "category": "earthquake",
-      "region": "中國內地 Mainland China",
+      "region": "甘肅 Gansu",
       "regions": [
-        "中國內地 Mainland China"
+        "甘肅 Gansu",
+        "寧夏 Ningxia"
       ],
       "keywords": [
         "earthquake",
         "china",
-        "northwest china"
+        "northwest china",
+        "gansu",
+        "ningxia"
       ],
       "severity": "normal",
       "is_priority": false,
       "priority_ids": [],
       "priority_labels": [],
-      "published_at": "2026-12-14T08:00:00+00:00"
+      "published_at": "2026-12-14T08:00:00+00:00",
+      "region_checked": true
     },
     {
       "id": "d003cfd55a5dd6ce",
