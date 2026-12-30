@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updated_at": "2026-12-30T10:56:19.358226+00:00",
-    "updated_hkt": "2026-12-30 18:56 HKT",
+    "updated_at": "2026-12-30T11:52:32.851657+00:00",
+    "updated_hkt": "2026-12-30 19:52 HKT",
     "lookback_window": "7d",
     "total_articles": 662,
     "priority_articles": 44,
@@ -83,7 +83,7 @@
       "fetched": 17,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-30T10:56:19.358226+00:00"
+      "checked_at": "2026-12-30T11:52:32.851657+00:00"
     },
     {
       "id": "bbc_zh",
@@ -96,7 +96,7 @@
       "fetched": 38,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-30T10:56:19.358226+00:00"
+      "checked_at": "2026-12-30T11:52:32.851657+00:00"
     },
     {
       "id": "guardian_china",
@@ -109,7 +109,7 @@
       "fetched": 20,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-30T10:56:19.358226+00:00"
+      "checked_at": "2026-12-30T11:52:32.851657+00:00"
     },
     {
       "id": "cnn",
@@ -120,9 +120,9 @@
       "note": "Google News RSS",
       "status": "ok",
       "fetched": 100,
-      "matched": 13,
+      "matched": 12,
       "error": "",
-      "checked_at": "2026-12-30T10:56:19.358226+00:00"
+      "checked_at": "2026-12-30T11:52:32.851657+00:00"
     },
     {
       "id": "ap",
@@ -135,7 +135,7 @@
       "fetched": 100,
       "matched": 24,
       "error": "",
-      "checked_at": "2026-12-30T10:56:19.358226+00:00"
+      "checked_at": "2026-12-30T11:52:32.851657+00:00"
     },
     {
       "id": "reuters",
@@ -148,7 +148,7 @@
       "fetched": 100,
       "matched": 5,
       "error": "",
-      "checked_at": "2026-12-30T10:56:19.358226+00:00"
+      "checked_at": "2026-12-30T11:52:32.851657+00:00"
     },
     {
       "id": "aljazeera",
@@ -159,9 +159,9 @@
       "note": "Google News RSS",
       "status": "ok",
       "fetched": 100,
-      "matched": 28,
+      "matched": 27,
       "error": "",
-      "checked_at": "2026-12-30T10:56:19.358226+00:00"
+      "checked_at": "2026-12-30T11:52:32.851657+00:00"
     },
     {
       "id": "bbc_search",
@@ -174,7 +174,7 @@
       "fetched": 100,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-30T10:56:19.358226+00:00"
+      "checked_at": "2026-12-30T11:52:32.851657+00:00"
     },
     {
       "id": "scmp_china",
@@ -187,7 +187,7 @@
       "fetched": 50,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-30T10:56:19.358226+00:00"
+      "checked_at": "2026-12-30T11:52:32.851657+00:00"
     },
     {
       "id": "rthk_zh",
@@ -200,7 +200,7 @@
       "fetched": 20,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-30T10:56:19.358226+00:00"
+      "checked_at": "2026-12-30T11:52:32.851657+00:00"
     },
     {
       "id": "rthk_en",
@@ -213,7 +213,7 @@
       "fetched": 20,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-30T10:56:19.358226+00:00"
+      "checked_at": "2026-12-30T11:52:32.851657+00:00"
     },
     {
       "id": "mingpao",
@@ -226,7 +226,7 @@
       "fetched": 100,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-30T10:56:19.358226+00:00"
+      "checked_at": "2026-12-30T11:52:32.851657+00:00"
     },
     {
       "id": "hk01",
@@ -239,7 +239,7 @@
       "fetched": 100,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-30T10:56:19.358226+00:00"
+      "checked_at": "2026-12-30T11:52:32.851657+00:00"
     },
     {
       "id": "now_news",
@@ -252,7 +252,7 @@
       "fetched": 35,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-30T10:56:19.358226+00:00"
+      "checked_at": "2026-12-30T11:52:32.851657+00:00"
     },
     {
       "id": "stheadline",
@@ -265,7 +265,7 @@
       "fetched": 100,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-30T10:56:19.358226+00:00"
+      "checked_at": "2026-12-30T11:52:32.851657+00:00"
     },
     {
       "id": "oncc",
@@ -278,7 +278,7 @@
       "fetched": 100,
       "matched": 3,
       "error": "",
-      "checked_at": "2026-12-30T10:56:19.358226+00:00"
+      "checked_at": "2026-12-30T11:52:32.851657+00:00"
     },
     {
       "id": "am730",
@@ -291,7 +291,7 @@
       "fetched": 80,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-30T10:56:19.358226+00:00"
+      "checked_at": "2026-12-30T11:52:32.851657+00:00"
     },
     {
       "id": "gdacs",
@@ -304,7 +304,7 @@
       "fetched": 120,
       "matched": 3,
       "error": "",
-      "checked_at": "2026-12-30T10:56:19.358226+00:00"
+      "checked_at": "2026-12-30T11:52:32.851657+00:00"
     },
     {
       "id": "usgs_eq",
@@ -317,7 +317,7 @@
       "fetched": 466,
       "matched": 6,
       "error": "",
-      "checked_at": "2026-12-30T10:56:19.358226+00:00"
+      "checked_at": "2026-12-30T11:52:32.851657+00:00"
     }
   ],
   "articles": [
@@ -9537,7 +9537,7 @@
       "id": "8f311253f1592564",
       "title": "中科院：尼泊爾冰川斷裂致冰岩崩泥石流 6至7分鐘衝至西藏吉隆 (10:30) - 20260830 - 兩岸",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMizANBVV95cUxOTk1VSmJuSFVOYlQ1TWJhQlplUHN5Z1pLdU9qcXh3Qjk4RloxdnN6VzdQRlV2VDhEeDh2NV9yT0JiZFJ1dWpXbjZNTHFJWTJWSF94MjZVTkdHa2lqeEFjOUNwMVMtblFZQmxtbVJId0hRMk5zQWg4RHhuMUpHSHpLVnlBUU8ydm15aENscElZS2tzaFBFYVFBMUw4X2xYMkVUaGVhbzN3QjFyb1lyRGdsYkJQN2xhX0V1aHZUZGw3WDloWWZGSkphMU1qSFcydS1xal9xRHEwQnJ3czdUVGQ4RG1EOUptcGlpVENiNDRsYzl0czBtdzlBa1ItYlItU1gyU2xRUGx2SkZfeG45Nm5CdVc1dUw3YTVVRUd3Y0RzUUxpc1FfRDN4Q3RvZXpiNFNENWJqTVdISkdKVzIzTGpSRmlnckdyYzF2Q2RXZms2eGJjdnVQUnd4VHdIT3RCcmhEdW1XRERDZ0xKWjBmVU9EMUpKOVNlaGgtUXJld0k2alFnT0lvZXJDdDZVaWVRNGZSOWgyNHJyQTdRVG1JWVV3UElvYlBpOC1VbmVHLVM2VkZiSUt2RURaTVZCQUROV0lxbnB5VlhPYTZhdmlQ?oc=5",
+      "url": "https://news.mingpao.com/ins/%E5%85%A9%E5%B2%B8/article/20260830/s00004/1788054778713/%E4%B8%AD%E7%A7%91%E9%99%A2-%E5%B0%BC%E6%B3%8A%E7%88%BE%E5%86%B0%E5%B7%9D%E6%96%B7%E8%A3%82%E8%87%B4%E5%86%B0%E5%B2%A9%E5%B4%A9%E6%B3%A5%E7%9F%B3%E6%B5%81-6%E8%87%B37%E5%88%86%E9%90%98%E8%A1%9D%E8%87%B3%E8%A5%BF%E8%97%8F%E5%90%89%E9%9A%86",
       "source_id": "mingpao",
       "source_name": "明報 Ming Pao",
       "source_short": "明報",
@@ -9951,7 +9951,7 @@
       "id": "8b16f6acaccdc036",
       "title": "西藏尼泊爾泥石流｜尼8歲童攀樹保命 母喜聞兩子均生還",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9tSW4zUnNfQWJGUkI1cnZ5VUVxZGg5T0h3U3d3MEJCcEdpN1hUcGNuWWxXVHBHNlVBUkhBX19fRUoxRG5NVUlpRk1IZkp0Q1pVLUE?oc=5",
+      "url": "https://www.am730.com.hk/article/1050143",
       "source_id": "am730",
       "source_name": "AM730",
       "source_short": "AM730",
@@ -10026,7 +10026,7 @@
       "id": "b6ba5bae9c3a5d68",
       "title": "570+ Dead, 2,500 Missing in Nepal-China Flood - The Lead with Jake Tapper - Podcast on CNN Podcasts",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMlU0VFZ5TWR6VG5jQmJMMGFwUS1BMUt0WnZ2a0dSVk9TTEd3LVhCVThhODc1dEtZNG4xN0RxVzJoT1hpOGcwRE4xOWk3Zjl4UGEwSjhzWHdldHdWb1FVYTlBYVFiSDYwQkNWZlRTNkhMTGlzVFRZZnAzcXNOcFFkYVJQVTVCaVZEdTBNb2RySkxhZzF1ZHZtLUs1enNHRTFYSVhpcy05TlFkdw?oc=5",
+      "url": "https://www.cnn.com/audio/podcasts/the-lead-with-jake-tapper/episodes/8ff03020-b8ed-11f0-a395-f310a246041a",
       "source_id": "cnn",
       "source_name": "CNN",
       "source_short": "CNN",
@@ -10052,7 +10052,7 @@
       "id": "a25264e6873bc163",
       "title": "Nepal-China flood survivors reach safe areas as families await news of nearly 3,000 missing",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaGxpdW44Q2I3WGtJczYyMF9nS1Q2RHpQeWxySF9ZYW5yU3pDSHB3dC1DeTJUSU1fWDdlUjBqTXlXQVE1d0VPVlhCOXZ1RHVSb2hBRDg3SVJpVXZRZVp3S1ItcmpaNEFzRHp2X1dvVGd3TW90VjF5VXE5WmJlYmhtSzIyX1d6YkRfVzlKUQ?oc=5",
+      "url": "https://apnews.com/article/nepal-china-flood-rescue-fde34c839b648f93f6aa011f044deb00",
       "source_id": "ap",
       "source_name": "AP News",
       "source_short": "AP",
@@ -10078,7 +10078,7 @@
       "id": "446cca8fae88d4c2",
       "title": "Nepal and China resume flood rescue as death toll surpasses 600",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeFpCbVNKQmk1RXRwMzdtQ0lnSUVEVGQ1SVQwaTZ2N2MtRlpVTGRfRVh2ZENJM0Z4cXZSbUMwM0NGd3JnOVlhdGtaM1VZSUtsQ25Pa1owY19VLWljekVrOXVfbjg1MkN5cDZjalVrcURQdWo5MFhDaFdUS3JrWFY2aDJEVDczTHJEaDVBd1dhYnNRWk5WR2NjQlhDTVA0V2FXdUHSAacBQVVfeXFMT2pidHFmRXFDSGEwczQxQnpTcEg3a2ZJZ3RHUlFyUlBENmpnZkZQeDlZUEN4ZWVJSzRqNWYyenhvellWZWlwZjlNU2FXVXNqZWNaSWViSzhHVGM0R3VkX2J2Zkc2NEdocEthQWg4VG1yREtsS2tZMWVCSHE3TjVBdkppdE5NZVlhQnZkdV9FcTlUUzFzUkNLVFI4U0ZKenowZld6a1hvSDQ?oc=5",
+      "url": "https://www.aljazeera.com/news/2026/8/29/nepal-and-china-resume-flood-rescue-as-death-toll-nears-600",
       "source_id": "aljazeera",
       "source_name": "Al Jazeera",
       "source_short": "AJ",
@@ -10104,7 +10104,7 @@
       "id": "14cce05488b53cc5",
       "title": "Chinese control of information hampers assessment of Tibet flood damage",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQTBKN05PTVdrVzVTalRLRXdUY3pNRjQ4bHFiMGp2UGEwMklWYmxiWlRrcndEem5qSENLRm9XaHZqRGxsam9EX0tOR3pwLXdPZm9YTUM3QkFHQ3RJbUtSYTZXUXJjZDQ1S25SS3ZOYTd1UkFjLWlsQi04R2dCazJ0ZGRaZF9LU2daYklUa3g4SmZjWGxhUUZfZFVUWVYtZXQzenlCX2E4WHV6WHdaajFYSg?oc=5",
+      "url": "https://www.theguardian.com/world/2026/aug/28/chinese-controls-information-hamper-assessment-tibet-flood-damage",
       "source_id": "guardian_china",
       "source_name": "The Guardian (China)",
       "source_short": "Guardian",
@@ -10129,7 +10129,7 @@
       "id": "c9179a4e09df6d42",
       "title": "How the Nepal flash flood unleashed a wave of anti-China misinformation",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcUdXNEtGd2k5M0wwZUlmSzIzSVo0M1JjT3pSaG9jaS1RRm1DUDhETzZvcUN0Uzd5U2RteVdlWGlWLTBOUUIybkI3Z1JfQUg0akhBN2NxSWg3akVqbFdFRV9PY3dtby1MWklIRkRsMUdtNzFRWlNzY21NMjFZWDQwUjRlRy14ZG5oaUt2bm1RUmF1S0lURE5Cbld4Rm53TUgzTjkxdU94cXdMZXBWZ2ZMcjJubGluMWN3T1HSAboBQVVfeXFMTkFsbTYydmlBN0ZLX2lHajRYS3pYcVJzMXI1Y3pvZHlBSUFVcFZ2M0VWTFRNSFlMNDdPM3hVTEVmTWxBdEwwVlJoX2NQdnl3RG1nSDVGMks2eFVIYTdqM0F6QTd4WkFoU05NM0d3ajZYOWNwdGkyNXhyZ0xELThKcjhZZEhWNXBES1JnY2lqVTEtaE12OVZjM21zVW0wN0NSQWVZYVB5dGlUR1hLUHJiVFFfVFYxQTdvbDl3?oc=5",
+      "url": "https://www.scmp.com/news/china/science/article/3365633/how-nepal-flash-flood-unleashed-wave-anti-china-misinformation",
       "source_id": "scmp_china",
       "source_name": "SCMP (China)",
       "source_short": "SCMP",
@@ -10156,7 +10156,7 @@
       "id": "7ca195c110409194",
       "title": "'High risk' of lake breaching and causing second flood, warns China",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5sbkt3dnZiSE8yUDBnQ3BmLWYydUdHek9uWGV0S3BUODhMSk9WR0pfNFVPaHhTeXhhYV9EZjFINHBwaDJsNmdhSm0zVnkycG1WMUxhc2dMYXBtQQ?oc=5",
+      "url": "https://www.bbc.com/news/articles/ckg8l2x8wr8o",
       "source_id": "bbc_search",
       "source_name": "BBC News (Archive)",
       "source_short": "BBC",
@@ -10182,7 +10182,7 @@
       "id": "2d41354bbc9ea72a",
       "title": "Why Nepal faces another flood threat from a new lake on China border",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNenZCaUxiWTIzNThxSm5nOHJDVG82SWZDVUp6LWFweFlXWlZ5RVR1UGJwcU5fcTByOGJMNDF2ZGw2THpVcEdIYjdKWnhjTkQ4RVlTMlpPSGNnVXBUOGg1eDBwY242OVRCLU9nMEFhMjhQSXBpdUJGQUl1QjdsN3AySm9jWHAwQ0x1UkpRZzgxbFRkcUN1QWY3Zl9mb0hxMEnSAaQBQVVfeXFMT09LbUlUWlRUTklscDVCbkhCcm9fOVRnZmEzMXI1RTNFaFdRZHYyenRXWlR1UjZ5U1E5M19RSHNkRUpRV19CczNzc2lieGhnc2ZwMENRRW9kV3cwU18wd2RpcWN0VE9MQmdUbEtRamJMckxPUmhoTlVvZGJhTy1RT1dqc2RrUVZwTVozc1A1cW1EdWczRWxsLTVHYTJZNFplUFhKdFk?oc=5",
+      "url": "https://www.aljazeera.com/news/2026/8/28/is-nepal-facing-another-devastating-flood-from-a-new-lake",
       "source_id": "aljazeera",
       "source_name": "Al Jazeera",
       "source_short": "AJ",
@@ -10208,7 +10208,7 @@
       "id": "e1686d4e5b59624d",
       "title": "Mapping how a glacier collapse triggered a deadly landslide and flooding along the Nepal-China border",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9iUTk4aXk0TUpyR1pya1hoNnlLSU5WZzJJcGlXVWozc3hxcGRiMmpQNHQ4RXNlSHM4WU1CMzJxbXVDd2ZpT2xPRjRseHc4VmJZeGs1aGx2dDJXY292Z054SnBWaG9TbWpySl9yM3hLdw?oc=5",
+      "url": "https://www.reuters.com/graphics/NEPAL-FLOODS/MAP/byvrdywwlve/",
       "source_id": "reuters",
       "source_name": "Reuters",
       "source_short": "Reuters",
@@ -10261,7 +10261,7 @@
       "id": "01ff8b34bc46a469",
       "title": "Storm travel chaos as Typhoon Saudel makes double landfall in China",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTFpsM182NnNmdEIxX3czQURUMGhDTWwxTXQ3RGJOSnl2M1lTVHZvR3dZTjlBU0hiNUJxaU84WGFueGVaRm1NMDNtLU9nWFNlQUFxNkYxVmd1ZXlFZS1yS0N6TW5ta2xzazh4RFM5ZjZDNFFVa2tYb3BOdXM4dVU5WlQ0MzBMT0o4RlUtakFEREdFb0ROLWtYUktkUVBDSnVVbEZWR0ZqUnpBcURxTWfSAa4BQVVfeXFMTTR3TXJPX1FmcnJSaWdxTlU0YkdYdnhweFdZWVJYR2JQVGdvekxpMnFIc19zTWNtSnRGeTJrQzkyeG82NDJ0RENQbEtpWkZUYzdFN3hDSVdyaHFNVlpaV2V5ZDVaanV0Y1RfYzRqZ1hnRE9aSW8tTXpKSmhJSDR6Snl2WkwzYVJHbVlfY2NFeUV3cFAtMlVEUTZXMDZPcHc5QmU2UDMzd2NIRmxadlVB?oc=5",
+      "url": "https://www.scmp.com/news/china/article/3365546/storm-travel-chaos-typhoon-saudel-makes-double-landfall-china",
       "source_id": "scmp_china",
       "source_name": "SCMP (China)",
       "source_short": "SCMP",
@@ -10287,7 +10287,7 @@
       "id": "dbbf7ab10f55af22",
       "title": "Nepal-Tibet flood: this is the cost of not acting in the face of the climate crisis | Sunil Acharya",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMXZkSGxkTm1rTnhRLUZQOVVHWHMwcHdzVkE1MnJUTlY5TFY2OTR2M2dBbDhQODhzbDhRWEttdnY4STl3RnNHSVB0NmhfRVFsZjVkOVFmbkNxTXVXOS1ETk1LNXl0S3RoaGc2NnRJMU9JTEo1OC1VdkdCTm9HQnd1ZWpBd2Q2NkFpSkVvNm56OXdGbm8xdGRFYnUxaTdFdjhYcUl3?oc=5",
+      "url": "https://www.theguardian.com/commentisfree/2026/aug/28/nepal-tibet-flood-climate-crisis-global-heating",
       "source_id": "guardian_china",
       "source_name": "The Guardian (China)",
       "source_short": "Guardian",
@@ -10312,7 +10312,7 @@
       "id": "1d51c07434eab0fa",
       "title": "Death toll from Nepal-Tibet flood surpasses 470 as barrier lake threatens",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQd0FXNzcyYlN3Unlmb1lxWnhtMUZwOWt3T0h2UkVRa3R6ai03Qmg2bTJZejlYUWdPX0dRU1c0NWZ6dlV5UWw0QmdsaTl3N3dINzlPaTdISllvUnUzUWtuWXoyR083dk55NDlPaGo0LTNhd3QtYUQxOGFZcXRFNk0wN1cxb2VtVkJ1Zy12SEpzUVFkOGhvREg5NTV0OTk0c1VWMVZ3Z1lsaW80WXkwREZ1btIBtgFBVV95cUxPT2pibU9xN1M2eHlpbDlMeUhUX1FZT3RtQm94czAya3YwclFRUGpVV1ptYUZQaEJ0SjdGSDBpZkROWlZMQzBEem1NZ2RibVUzSDhFSXhIT3BDQWdwa2FZMG55UE9UR0VuSmRSRGgybWpUTDRXN0VmRl9qWF9vdHc3Z3NwYU5Oc1FCZ2N3UDZLbGM3UHIxcjhFemxFTlUzbkRKcmQtemc2TG5MdUJwcXRoOS1JeXNyQQ?oc=5",
+      "url": "https://www.aljazeera.com/news/2026/8/28/death-toll-from-nepal-tibet-flood-passes-470-as-barrier-lake-threatens",
       "source_id": "aljazeera",
       "source_name": "Al Jazeera",
       "source_short": "AJ",
@@ -10369,7 +10369,7 @@
       "id": "3cfb46fa6038f38d",
       "title": "颱風沙德爾在浙江省台州沿海登陸",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5GRS0zbktxWlk1M05iZXV1WlRvLXFROHlzQm1EanpBNExQNnZXVF9sRDNxd2FhUEtVRGpHMm9Kb3d0SWZYcWlZQ3BqQTFMbERucHlBSVYxcm91ZnhnTmZLYkdlalRxM3dOU3NGWEdYVQ?oc=5",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1867867-20260828.htm",
       "source_id": "rthk_zh",
       "source_name": "RTHK 大中華",
       "source_short": "RTHK",
@@ -10394,7 +10394,7 @@
       "id": "ee441c530e7f4933",
       "title": "颱風沙德爾｜1小時內兩度登陸浙江暴雨波及9省 玉環坎門迎「一年三颱」",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiswNBVV95cUxOb2pUVTBPX1dEOXg1bmdMbnNnX0lzdGpQUGJOX0pjTWNTbWJZVWVHMWRPQW50eXVkMUhaaDRyX3JYdFRJZHFoczhZLXFUOEFiOS1vZVNPTlJVdGJGS0IzUmZUOUtSME5kX1lITTRLMVNadWUwM1E2V0plcWdKeTVIWU9IcnlaZXpIOVlFbm5YRkxRaXl0OGtDS05iRXVhWEVRdE1UZXNRS1poU2V6ZFg1bGFieWdXcFdnWERxWTByOEMyaFQ4eDJVaWtGclNZa1NlbXBIenM2Z2s1QVgxUmEzdWRKSHJHNjVDRm1vTE9mTEcwbW5mWGdoTEtybWwzX05zVFNWSHRCekhIazNCaElBdjE3d0tOaWNxeHNSN1JVeEJxUmRBVUhhY1VmV1dHVXdOU296ZENFQU0tZVNwQXNUS1BVZnVMSWF3V3JJZTF2T2xVTDdKU3BNVTl4YnhhTGRMRWpqaW1UVnZqSmxiQWdJSG9zRkUyZGNCdDZqeURWQXFNS3BlUDBDVWEtYmNNN000OTU5R0FuRmlXcm8xbjMzUkJ5ajB5ajFlMmRnSTEyUHV6eDA?oc=5",
+      "url": "https://www.stheadline.com/realtime-china/3609050/%E9%A2%B1%E9%A2%A8%E6%B2%99%E5%BE%B7%E7%88%BE1%E5%B0%8F%E6%99%82%E5%85%A7%E5%85%A9%E5%BA%A6%E7%99%BB%E9%99%B8%E6%B5%99%E6%B1%9F%E6%9A%B4%E9%9B%A8%E6%B3%A2%E5%8F%8A9%E7%9C%81-%E7%8E%89%E7%92%B0%E5%9D%8E%E9%96%80%E8%BF%8E%E4%B8%80%E5%B9%B4%E4%B8%89%E9%A2%B1",
       "source_id": "stheadline",
       "source_name": "星島頭條",
       "source_short": "星島",
@@ -10420,7 +10420,7 @@
       "id": "36929f2ce093363b",
       "title": "颱風沙德爾今早於浙江台州玉環市登陸",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5XYlJHWmVIeU0tcmdvNk55MThSc0ZIbkM1VGQ2QUJYMjNMbTRBazFQNFdkTXRSdFN5dFpDVUJxR2Z3ck1zZVh1NThmQ2VIaGM2Mk4zYkRmNmhzZkc1dHJHTWE2QmZBMVI4T3c2WQ?oc=5",
+      "url": "https://news.now.com/home/international/player?newsId=660265",
       "source_id": "now_news",
       "source_name": "Now 新聞",
       "source_short": "Now",
@@ -10445,7 +10445,7 @@
       "id": "fa68356b2c2f21f6",
       "title": "Why a newly formed lake is sparking fears of more flooding along the Nepal-China border",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQN0lwMHJGdlJ5MXhxdGZQZ1R3OU4wY2ZGanNnRlBjLUpkQ3pRajRqTm5nRUtCaWxjT05RdzNRZGVtNTlGTXdXS3JjSHpmU1hYejZHX205SnpzWXZYbFUwRzdZdnhDSUZIUkRYeXlzcVpjYmRRck9wTU1rOHN0TkJwaDM1RzlyMkJ1bVhkTHBOYndxMTFjRm5BWlpEeUE?oc=5",
+      "url": "https://apnews.com/article/nepal-lake-china-flood-tibet-climate-5086eb25e29b23019632f7817739f807",
       "source_id": "ap",
       "source_name": "AP News",
       "source_short": "AP",
@@ -10471,7 +10471,7 @@
       "id": "1d2d259f7a848db7",
       "title": "Rescuers retrieve flood survivors caked in mud as death toll in Nepal-China border disaster climbs",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQX1h2VHVFZU5pU194eE9xcUU4MHVQTTJoZjFyVE1zTWxSMC1DMGFLcC1ZR2oteFV4VUhpTklUNVVFZ09iakJIakt1QVlieVNEbzVDVFRCd01TMV9qVmdvMndjd2JXT0h1TlcxbWpJYWVwenNUeDBNcHRJVDJrb1Y0bnd5REJyV1VMWWdSLThYUnBHRzVMYnVn?oc=5",
+      "url": "https://apnews.com/article/nepal-tibet-china-glacier-floods-ae9973b5fd2b1dc6d54c3e88b1b55bdc",
       "source_id": "ap",
       "source_name": "AP News",
       "source_short": "AP",
@@ -10497,7 +10497,7 @@
       "id": "8b9ca7c44d8aeaa5",
       "title": "Nepal-China mountain region hit by deadly flood has danger but also draws trekkers to its heights",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQLWFsbzJ3Zjcwc21DdjM5S19UdFNlRTVsYkQyQ3g0RWNLMWdqSzdfUXVmLTlPM2JzbmtIYTV3bmlIeFZReDlkQWxvWkk4cGd3ZUZlZ3h4ZHF3a3RnSzFyS0VTTDNsLXZjLUFQTFlGdHBkSWRGNUFaazdlcEhTVDhwcWM5R0Q5QmV0bnV0VlFxdjhDWjRMMzRHeGpDTmE?oc=5",
+      "url": "https://apnews.com/article/nepal-mountains-peaks-flood-trekking-e267709aff51a8a0a0a58dffd51e149b",
       "source_id": "ap",
       "source_name": "AP News",
       "source_short": "AP",
@@ -10523,7 +10523,7 @@
       "id": "96be94664dad8f38",
       "title": "Chinese rescue team finds 'nothing but ruins' at flood-hit Himalayan border crossing",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNTU5TmV6N2N0dHN6Q293S0JVZjRwbGtkQ2lyV1ZpTUt0eTBTNDJvVkI1Qk5mTWFlM25yOUFQVG1VQWZqbjhrLVNRQU81UjBhakxqRmlETF9rVDNCUm4zUzVrY1dTaWlsMkoxeGpHYUREcjJvdldPX2hTTk5HVlU3anBIbGlQMlpuODB4OUdDNmJVSUdCeHQwZmMzd3pVRDFSRVFxeTBpWU9fZWh2NEhtbFJhT0pwUVE?oc=5",
+      "url": "https://www.reuters.com/business/environment/rescuers-scour-nepal-flood-debris-risk-fresh-flooding-grows-2026-08-28/",
       "source_id": "reuters",
       "source_name": "Reuters",
       "source_short": "Reuters",
@@ -10549,7 +10549,7 @@
       "id": "bcf0f77a98fb7ce9",
       "title": "Nepal-Tibet flood rescue efforts resume after being halted by overflowing lake",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVnluNExnWUJjLW9OeGNENVdNaU5xOWJ0TlM5b1lEdk1LYkZlQ2M0UDVZMXJUNDZRVWQxVFM3bnVWS1VhQ0hjT18weG5HYTFNZ1ZQQUpWUE1IMEFvSWxZTGR5dHNSajJfRW5ZWFQ5SmpwWGpnRjJHb290OWFwenFCdk5IbWF4clNiY3RkNkY2TFBXMzhjUGloWWhvTW9Jcm0yVTktdk9RUGQ2QVpTRVp4TFFpVm4?oc=5",
+      "url": "https://www.theguardian.com/world/2026/aug/28/flash-flood-risk-halt-rescue-tibet-nepal-death-toll-china-lake-burst",
       "source_id": "guardian_china",
       "source_name": "The Guardian (China)",
       "source_short": "Guardian",
@@ -10574,7 +10574,7 @@
       "id": "bfeb75a9041cc0a8",
       "title": "Which countries have citizens killed or missing after Nepal-Tibet flash flood?",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORXJxQm1RQTBuanNKU2JnczRRVTI0eXhwbkdSQTBRamVCYWV2a3FTNThkMzA0U0VKaElCRWR3YWZWaHowU3AxWlhCdmxLR280YUlRazFscmg1eXlVaXgxSkdwMkhYOEhpQUF5REFlTzBOZGU3eFRqQmRmeXhYQ3o3SVU4MlhKWDBxcEFqVzRoQzA4VGRYWHc2d3dCdnVad19kWjBkbkNBWEFjazQ?oc=5",
+      "url": "https://www.theguardian.com/world/2026/aug/28/which-countries-citizens-dead-missing-nepal-tibet-flash-flood",
       "source_id": "guardian_china",
       "source_name": "The Guardian (China)",
       "source_short": "Guardian",
@@ -10600,7 +10600,7 @@
       "id": "04fbba2a9314a632",
       "title": "西藏日喀則泥石流增至5死逾5百失聯 尼泊爾指山洪釀5百多人死",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE05a1JpbWtSTmNCXzJKSkhSMkJNWnVIUHEzN0tXUHB1bXVPaGVSQURqZElCdUhCb3c3M3FtWU1rU2lweHdmV05FUGlGRnY4UjY2UDA5OENKRE9IVk04Um5OT25KOEJmNC1BM2RSWGIwdw?oc=5",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1867997-20260828.htm",
       "source_id": "rthk_zh",
       "source_name": "RTHK 大中華",
       "source_short": "RTHK",
@@ -10627,7 +10627,7 @@
       "id": "f3fb6138a63d80c9",
       "title": "西藏日喀則泥石流災害增至最少5人遇難 558人失聯",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE50cHNnbDVmU0JtbVk2Q25HS1JHQ21RVU1YMHEwdW56eXR5dGRNQWVBZE1acG9zRkUyRmhHTUoyd2pHSml6cU1FS1BoNGxacVNiNGRVQllxT1ZYSVh3TVotS2Z0SnhVWWNYejFtWVJMUQ?oc=5",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1867948-20260828.htm",
       "source_id": "rthk_zh",
       "source_name": "RTHK 大中華",
       "source_short": "RTHK",
@@ -10653,7 +10653,7 @@
       "id": "69beeae7d8a79d6a",
       "title": "西藏泥石流｜導遊臨時換行程逃過一劫嘆：無比幸運又沉重的一天",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMivANBVV95cUxOTVNGLURmZzNzdW1CZV9pM3ZId2ZqdkNvcFBRd0xYVU5SY1NBNEowX3hZOVp5OXJ1bk9XNXJvMHRyR0xpNV9GLWE5VW9tVjA2UHRRcWpfaHNKZkR4UnVMSEtMQmZyanItNlJzZ0JrcjhJakRNbDhMYmUtdTJ6UWZncjhLaUIwREk1WjVaVWhSNjM2aUQ3bUJOLUJBMmVUbXFCLVRaZ2pNRlJzT1Z5bnhRdEZfTWtKb0ZDWFc1RndlNk5OVktxWUpMbUpzZHZVaV9UQmcxZ2VmR180aEJFdUstN0tQSHI2ZXF6LUF6UzhpU2czTmtPcHVvczNfeDBoeXBnUFI1X0Q5Y0ljVnNnR3FaWGlGS0NKYWdvSXhBOFNLT0s3UHBPNHVqdUd1dkswVnBIN04xQ09TQTg4ZUJOZjUxUTZ6bDZXWFVUekRYZGt4dnpFc1ZiSkItQWJsaTFpcE83NGZhS0ZXaU9yTTI0YjZzM29UUWFLTXBubTBubEhQdFFWNlpBY1lwOG51Sk1SMkpWeUYzZk9rR1YwNUlRTGZockplQ2NCSTF1aTJ1OVhjRkJpUGFrc2UyWnlOUDA?oc=5",
+      "url": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60384330/%E8%A5%BF%E8%97%8F%E6%B3%A5%E7%9F%B3%E6%B5%81-%E5%B0%8E%E9%81%8A%E8%87%A8%E6%99%82%E6%8F%9B%E8%A1%8C%E7%A8%8B%E9%80%83%E9%81%8E%E4%B8%80%E5%8A%AB%E5%98%86-%E7%84%A1%E6%AF%94%E5%B9%B8%E9%81%8B%E5%8F%88%E6%B2%89%E9%87%8D%E7%9A%84%E4%B8%80%E5%A4%A9",
       "source_id": "hk01",
       "source_name": "香港01 HK01",
       "source_short": "HK01",
@@ -10678,7 +10678,7 @@
       "id": "d0896dbdb35da10a",
       "title": "西藏泥石流｜尼泊爾增至469死 美日領袖慰問 慈善團體發起募捐",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiqgNBVV95cUxPdjg5Uno1RC1xVWdfY1Z2TzZNZ3dLdlRqYmx2STdlUzU0SjNHNW1tM3pNS2hkU0QxLVdrNWtpVHFXc2ZTSmVYS1F0REQ2Q1E5SzVwSVZzS2Jld1BJTzJOQVRZYUFQd1pzaXM3ZDdSR3A5OFpQVkEwM0Q4TFdaY0lQQWxEMXhTMnRVYWpWYzY3UTdYVi1Xb1NkdzlqUGRzcjBjTlo3UzJfWkdCNDdQR1VjcmxPRGJjZmZ6QWlHYjQtQXdwbkNrNzdUeW5qLUJpM011bkcxTFZfUUNOekVSbDZ6czVYV3RWY1F3YnJJSmVWWl9XR0hGOFBhMnlNdkhJcDFaeHE4YXoxZDdSZXhxRjNReG1jMlEtQTFvOVctcy1DdzhSMXliekRoeEszc1BsVEZrWGVDOUZVU2JYRnZDV2d1eGN6X1IwdjFTc21LLWVQX2l5X1RrWDBSTUE0ZWtkdkNuelJCNDV5c3VkQ1pZdFlUQ2l6MGVJdHJaT2Vhb0hoOFFQUFpSS3lsVmJiak5OZFBTM25SbThMSUhWbDdXb3lIREFaYTRqWjBTaFE?oc=5",
+      "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60384454/%E8%A5%BF%E8%97%8F%E6%B3%A5%E7%9F%B3%E6%B5%81-%E5%B0%BC%E6%B3%8A%E7%88%BE%E5%A2%9E%E8%87%B3469%E6%AD%BB-%E7%BE%8E%E6%97%A5%E9%A0%98%E8%A2%96%E6%85%B0%E5%95%8F-%E6%85%88%E5%96%84%E5%9C%98%E9%AB%94%E7%99%BC%E8%B5%B7%E5%8B%9F%E6%8D%90",
       "source_id": "hk01",
       "source_name": "香港01 HK01",
       "source_short": "HK01",
@@ -10703,7 +10703,7 @@
       "id": "1c8c6892dd69aab7",
       "title": "中尼邊境泥石流｜增至超過390人死亡、逾1400人失蹤 水利部專家赴西藏處理堰塞湖險情",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1lXzMtblp5LWVsWXZMY3N1Sy14bzZmSllhWTRfT2hvamNxTndYQ0RkWGtIbWROREE3NkZBVl9MR0VIYWFLVGlfbEpaaTZXcXpXSkZKT2xlM1J5UlBsSjEzRFNYcXk0OXRzblB2SQ?oc=5",
+      "url": "https://news.now.com/home/international/player?newsId=660264",
       "source_id": "now_news",
       "source_name": "Now 新聞",
       "source_short": "Now",
@@ -10728,7 +10728,7 @@
       "id": "e315bd21bc493f9e",
       "title": "冰崩釀泥石流 西藏吉隆口岸夷平地 罹難失蹤逾1800人 堰塞湖恐日內潰 - 20260828 - 中國",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi6ANBVV95cUxNVjdFdWgzcDRBMWdPUWJvXzZyTVJyZklaaExLa0Z4UDRzeHpvRmxDSU5Tbi1KZ2hjR1pDcHJfamZkYTQ4Y3NEbU9yRGZrWjlhdERydm5PVHF1M3NLTmZhUVQwb1BLWF9VNEplV00tQzhiemE4SlZkZ0hxNzJDemw2dnYtTWxhWC05RVhPQS01My11QmxkTlpMRUR1Um5oMkxDcEM1SWl5T2g5Y1U2ZjhXbkZLdmtrX3ZBMnJvZ2FUd3d2VFc2djBCa01kTWEzM3FhZWNybVBWVlJYeE91RDVWdFdKVmduYWRybkVZZDEtVTYzSEZkOW02MF8xeGhqMHFfcTVYcW5TTm83U29fVDhKaS1pbEswamlNWlJGMWVrRGtJTURCZ2xBSm93Q2lHU1ZaUk9iLUpvSVBvMDNZbkUyaWJ1N2c1al81Um1hWEpwQlNTQ2ROUnBSekJYVm5wTjlQQk9UcmhVMW4tLTZoU1Izekh0RzFGempjZi1nNklsRTM4cFJac1RTbzFWeG5LUnN3TTNEbEdTd2RCX3JlWFI3VnVNM1NZMmhCQ09CWUdDaktoSjdwQ0Z3OUx0RHAzdnlkemN4MFl1dWY1QkV0WlFGZEVRb0RxclRtNG5sMFdOSVZCUUEzRjNxUQ?oc=5",
+      "url": "https://news.mingpao.com/pns/%E4%B8%AD%E5%9C%8B/article/20260828/s00013/1787853350738/%E5%86%B0%E5%B4%A9%E9%87%80%E6%B3%A5%E7%9F%B3%E6%B5%81-%E8%A5%BF%E8%97%8F%E5%90%89%E9%9A%86%E5%8F%A3%E5%B2%B8%E5%A4%B7%E5%B9%B3%E5%9C%B0-%E7%BD%B9%E9%9B%A3%E5%A4%B1%E8%B9%A4%E9%80%BE1800%E4%BA%BA-%E5%A0%B0%E5%A1%9E%E6%B9%96%E6%81%90%E6%97%A5%E5%85%A7%E6%BD%B0",
       "source_id": "mingpao",
       "source_name": "明報 Ming Pao",
       "source_short": "明報",
@@ -10753,7 +10753,7 @@
       "id": "fd7538260a2c9fbd",
       "title": "中尼邊境泥石流｜高市早苗致函中國、尼泊爾領導人 向受災者致慰問 (16:45) - 20260828 - 兩岸",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi4wNBVV95cUxNTkNuRUVCWWh1ZmY2NmVJSEVYTEticmh0THhtbENxS2FDSGtOeS1saWhmd3RHdzBSTS1pQm5OMXQtUTktNGRHUXNoci1TOXh5V3JfNkp6clpCeFpqNHh3Q1N1ckpTaWlwQ1BtTFF4MDBBMVhMaFVLNGh5NkxILWRLQ1VRNlhlQzBVTFJKaWotbmJ4NTctcnpOTHB5TERKMTZwM1hLYkF1Yk5PclBveVhZM0xHbDRJRV9rZ21wYmZsQThFU1VENjhyelVBMUxfZ1RQS1k0RGNHb1g3MkhqamNpaF8zYmNULXFZTGd2ck1NRTlxaTd5bWhyYVh1THF6QXFtVkExT1dPZXBpTVVuUGZZS3NXWmcxSmFSREpwMUJjV3pTb3daNU5BRkoxM1pVcHJQT1dDNTV4OS01VmZqdTZReFp4V3MyT09WanBucm8tZDFWT0pfNGxhYTlCMF9sc1BzYlI2NUE5ZHZqUjhhNGpFMEoxSFY5dzBYRmhTNXVfY0dyLUd2X1p5TzQ4Z1BFUE1RQTl3ejNZZ3BDWXZoam1LTnhtOVRwdjZJazMwNE1jRG82VjhIT1JBUl8xcU91azJraUVpM2hkaGVXbldxMzFsRExGRkRXcUtzRmhRdXpsMXRQRVU?oc=5",
+      "url": "https://news.mingpao.com/ins/%E5%85%A9%E5%B2%B8/article/20260828/s00004/1787904242173/%E4%B8%AD%E5%B0%BC%E9%82%8A%E5%A2%83%E6%B3%A5%E7%9F%B3%E6%B5%81-%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97%E8%87%B4%E5%87%BD%E4%B8%AD%E5%9C%8B-%E5%B0%BC%E6%B3%8A%E7%88%BE%E9%A0%98%E5%B0%8E%E4%BA%BA-%E5%90%91%E5%8F%97%E7%81%BD%E8%80%85%E8%87%B4%E6%85%B0%E5%95%8F",
       "source_id": "mingpao",
       "source_name": "明報 Ming Pao",
       "source_short": "明報",
@@ -10779,7 +10779,7 @@
       "id": "8149b0fde495b9c4",
       "title": "四川內江市隆昌市5.1級地震 (13:44) - 20260828 - 兩岸",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNbV9hSGRCNm80Z0JibEZzZloxcXV6QlZaZF9aZWEtTXQyTVNoTWE4V3RnR005X2pjUVZZS2g2aTRmUE5nNDBJNFVDOUtic0Z6RmlESWtCbUpWcXVBcW1zZ1Vzc0VKWEJCOHc3TzloLXQ1bnotR0tmRnRHbVZIdDlJU0ZJQmRob000LUNBV2JrbUQwR2pWOC1CQWpYamtkZHU5Sm5YQWJpUk9pNHlTVGozdHNjVTRoTm9iYjN2ZGo0QW1FT1BoTEpLUnNzWmJ4RTE2Z1F2SG5oa3lSWENZdi1ZMk9zMlctUExYMTUzN2ZwM0dSaEExdEdJNVctMGxhV1VNZ004Y2xaOU1CNzNYQ3JVWFdLdF9xNjA?oc=5",
+      "url": "https://news.mingpao.com/ins/%E5%85%A9%E5%B2%B8/article/20260828/s00004/1787895777532/%E5%9B%9B%E5%B7%9D%E5%85%A7%E6%B1%9F%E5%B8%82%E9%9A%86%E6%98%8C%E5%B8%825-1%E7%B4%9A%E5%9C%B0%E9%9C%87",
       "source_id": "mingpao",
       "source_name": "明報 Ming Pao",
       "source_short": "明報",
@@ -10804,7 +10804,7 @@
       "id": "ff9ab933d428b1de",
       "title": "西藏尼泊爾泥石流｜中尼增至474死逾1500失蹤 尼泊爾救出117遊客 包括16中國人(更新)",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5jeW5DQllWTkNIYXlOSDRtcXVfdmFYcjkzZlFKaC1fMXJ4M2JuRGhyOFVyS3M0X2s1TVpqdkhwU3Q3TFdGWGVkSWtta0VZaDA3N2c?oc=5",
+      "url": "https://www.am730.com.hk/article/1049984",
       "source_id": "am730",
       "source_name": "AM730",
       "source_short": "AM730",
@@ -10829,7 +10829,7 @@
       "id": "eacfc581b38f411b",
       "title": "西藏尼泊爾泥石流｜港專家：高位冰崩或數分鐘發生 科技監測亦難預先疏散",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBIZTU5b2tkM3N0SE5RU3VuVGZnMGVtaWJNWjZYMWd2emhOZnZGX0ZFcDhDalE5U2hvSDhfdnQzNUpTOHJjQ2k4RWpvZE0tMU1pblE?oc=5",
+      "url": "https://www.am730.com.hk/article/1049993",
       "source_id": "am730",
       "source_name": "AM730",
       "source_short": "AM730",
@@ -10854,7 +10854,7 @@
       "id": "4e359362122540f2",
       "title": "西藏尼泊爾泥石流｜李強抵西藏視察慰問災民 促信息發布公開透明",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1JVGllNFVSdHpvSTN5SDV5ZU9RWWcxeVVMbU5XQ3ZPZktXWlpvQzF1TFpNbTVra1FtbEZ1VnY3S0NERlZ4cnZzR0daQjNqVXlkbGc?oc=5",
+      "url": "https://www.am730.com.hk/article/1050093",
       "source_id": "am730",
       "source_name": "AM730",
       "source_short": "AM730",
@@ -10879,7 +10879,7 @@
       "id": "b4195d18676011b6",
       "title": "Follow the river down the path of devastation in Nepal and China after landslide",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNclJJQ0VfRGgycGdSMlYyYW0xeHUwbUVCb2xrX3hXVWhhcEUwdEg4eU9FZHEzTWxMR3Y5RzFtRExxajBYckwydC1lMHIzaVFjakpxTkRCUWpBV2ROQWh6ZWtCRjlYMjNDeHBVYVl2d1ZlbVV2U0pVTFo2WHBGT0ZraVYzRk8?oc=5",
+      "url": "https://www.cnn.com/2026/08/28/asia/map-nepal-china-flood-landslide-damage-vis",
       "source_id": "cnn",
       "source_name": "CNN",
       "source_short": "CNN",
@@ -10905,7 +10905,7 @@
       "id": "bcbaa25ecddce647",
       "title": "What lessons can be learned from the Nepal-Tibet flood disaster?",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVVNvRXNrdU5aUHowNXd3U20wQVYzcktDU0hwWWlHT2JxUHp6TFFwcDhodHpRRjdFa3JIY1JaZnpZZ2pIZkFNY1RkYnV1MElRS0NWaC1FTU1SY0Q1TXZmMDFaZ0YwS2k4Mmd6SXlrMUtHTllhQjhVSkZab1RTWUFDa0REdlgwYVZCbWhYcnh1ZWZNaFNpN243QTRtUk9xYXo1Mi1nNWttT293SDJBa1HSAbMBQVVfeXFMTk1DSHJETWRMdnZhWTkzelZkdFZsRzhJUFhkVVZZazFHZDVTekFWZnFPR19fQk5Lb2QydlRod18zQUJJUGZ4LV9FV1ZoMERIcEd6VzhWNUU1N3ltNWRBeC1KTHlsOUpmWUZrb193cERfbHljX21ETzFob2pYc3EzQ3ZUeGFUWWFpMWsyR21sd3IwVzJQTlp5a05sc3ZuOGRRX2dWeHRuSi1MMFhWSFZiWjZWbVU?oc=5",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/8/28/what-lessons-can-be-learned-from-the-nepal-tibet-flood",
       "source_id": "aljazeera",
       "source_name": "Al Jazeera",
       "source_short": "AJ",
@@ -10930,7 +10930,7 @@
       "id": "966d64c426898a2d",
       "title": "Nepal-Tibet flood: Families of missing people endure agonising wait",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUmFNcWYzS0JPODJOdUlSaU10N2ozYnNvZ3VrMW5adWRvS2hwNHlWUUJVY3lRNkQ3MGw4RmVFdkU4aTlyeFFfTDQ0Z3Qtck1udG9QaTFmWU9lbWxRZkRvU3ZjZ3lRY0VuYTQxOXV4eGd4cjNQTFdxakJtT01YbzI4NkRBNm1hTi00V1JuakFSdG9TWDk0RVFNcEdIVFlUMTBHSVlFOUcwcG5sQlM4UU12ZlJjUVhDckVU0gG-AUFVX3lxTFAyblI0TGx0Ull2U3ZTZDllUHFtRGlHcFdFM20wcGpWMk05TEZEakdIYmFYMkVHaGN5eHJaVmJSZ1A2ZkFrS0poYndFVVBTMTc2ZjFWYlJMZnFWbHpXVDluVXFCRElhTGlQWUxDZDRUbmFIaGFNcGMyTVRVeklnU3FfMkRJdW45UXBkbEk3Z0VzSW9zLVAzVjlzOTZuN3JRSFg1Uk1YRnhjMWRwQ0RNeVVBdmFIV3Bkc0JkWTdJVUE?oc=5",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/8/28/nepal-tibet-flood-families-of-missing-people-endure-agonising-wait",
       "source_id": "aljazeera",
       "source_name": "Al Jazeera",
       "source_short": "AJ",
@@ -10955,7 +10955,7 @@
       "id": "a86510a5d4cca229",
       "title": "China-Nepal flash flood: death toll rises to 392, over 1,000 missing",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaHlnY1BUTWpkWVlMZWdpeFMtd0ZnbzdEb2FPdHlNQ3VOSF84YkhXTktwZUpQTF9UOGtjcEV3dUllOVB2S3RFVnNHSmhJdzVscW1mVWRSNEY5eThwWjh6UkFyMlVFWHFUTWpFdVZFUGY1VmVLckxRdU1RZTJCVW1ZeEtqSGRSSHFOUDlFMzNZSUhvWGVNX2xWZS1wUVVtSG9RSEt2Z1lBUzFpNlA4T3hXSFZvWGl0Rzdsc3dfdVdQcmhaQTJ2MFpwMtIByAFBVV95cUxQM0p6RG1fM0VaUDJ0NzVLbkdKWFp5aGNzLXlyM2JOczJSYjZiSU9mOXZsZFFFTTE4NVlfazJKMGRFVGhZaVpyN2R1VEVqZ3U5TnB6RzVjX3VYbGt2Z0tCZkltYnJnVkhFaUJSUnpsN0hDdk0xTURTVUt1cFk3dFFFRzc2ekE5bzZYN2lyWmlyby1ieG5VZklaTU91a3pkdlVxYXZDbDNRVWdUNGROcmsya0h4am5haHlxd1FocGU3QnNuYTA4TkR3dg?oc=5",
+      "url": "https://www.scmp.com/news/china/politics/article/3365394/china-nepal-border-disaster-1000-plus-missing-beijing-sends-rescue-teams",
       "source_id": "scmp_china",
       "source_name": "SCMP (China)",
       "source_short": "SCMP",
@@ -10982,7 +10982,7 @@
       "id": "30d6c9a86964e580",
       "title": "Typhoon Narra: record flood waters submerge homes and force mass evacuations in China",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdFQxbldsT2pGUTFVX0pwWGF5MTF3V3lSaG5Cb3RlN1JMTGZsbVhscEw1VVhkMU5BOVdhcy1KV1o1c0ktZmlOMnBwYXh1MkRiWkxKdHRDNjVWNHVrUHFQTHplV0p0ZXJSWHpLVEo3NW9zOVo2NU1sc2tFeERIQTBBLUh3cUEzbzNsQmxHbA?oc=5",
+      "url": "https://www.theguardian.com/world/2026/aug/26/typhoon-narra-floods-evacuations-china",
       "source_id": "guardian_china",
       "source_name": "The Guardian (China)",
       "source_short": "Guardian",
@@ -11009,7 +11009,7 @@
       "id": "6931a985352b5bd1",
       "title": "Nepal, China warn of fresh flood risks with lake threatening to burst",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSHFFMmE2MDBjZUxUUXdRbWV3bmU1MVk3Mndta3B4WjNnMnJmZk1tRlhuSUNYUHNhQ3dXVlU2YVpnNGNTMHFxZWh3SWRjSWN1bVFudVpBSjE1d0ViNWlmWnF6MExkWW5KTUhWMTFoVkkxTHNESGJLZWdvdFlaNzZkeUFjM2pmSnFENEN1SFZJVHRMbUJZdlVEaFdUYkw2QlhGSVZHT1ZZbTdPOHJYdWxrQmtCUXN5a1h4NndMSQ?oc=5",
+      "url": "https://www.reuters.com/business/environment/nepal-china-warn-fresh-flood-risks-with-lakes-threatening-burst-2026-08-27/",
       "source_id": "reuters",
       "source_name": "Reuters",
       "source_short": "Reuters",
@@ -11035,7 +11035,7 @@
       "id": "98b2efbfa140d0fc",
       "title": "Tracing the deadly path of the Nepal-Tibet flash flood",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9nbmdfNHMzdzJKcDB4NnhIbVpJTEkzano1QW1fRk9LZ1V0RV9OeXQ0TVhMMjZRUEpQMUJIMEhNOUk4Q0sxalMzS2xJenBUNUU3WU16RUlpbw?oc=5",
+      "url": "https://www.bbc.com/news/videos/cp80m87pez3o",
       "source_id": "bbc_search",
       "source_name": "BBC News (Archive)",
       "source_short": "BBC",
@@ -11061,7 +11061,7 @@
       "id": "c119882c45a9d400",
       "title": "Race to get aid into Nepal and Tibet amid warnings flood lake could burst",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5SRU5FVmdMYXVFMUdxQWx3andleHVXazFfdlJqTS1KREsxSklsMWpQWDV4aFJYcmFMcDRFQV9ub0dfd3JZVFVPMmNsN3B2SkRpblZNRkhEUG9jNXdKR1RqejBpa2dzYnZKMXZwN3dsSGZEajlyY0xxYVp4V0lybkU?oc=5",
+      "url": "https://www.theguardian.com/world/2026/aug/27/nepal-tibet-flash-floods-aid",
       "source_id": "guardian_china",
       "source_name": "The Guardian (China)",
       "source_short": "Guardian",
@@ -11086,7 +11086,7 @@
       "id": "7f6e7f9d72421874",
       "title": "沙德爾再次增強為強颱風 預計明天在浙江至福建一帶沿海登陸",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8xOWtHeHRtR1VHSXIyZ0JSanpNUWp6NjBXWWphdVBGY1VIaWM3cjV2SHpsay1VYTNiY3lLTXhEWDNtVmdtSUwtYy03TlYwa2ZPSUxFWm50RDhKcVhzNFp4VGtTUi02WHZRX3dtWWlfRQ?oc=5",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1867808-20260827.htm",
       "source_id": "rthk_zh",
       "source_name": "RTHK 大中華",
       "source_short": "RTHK",
@@ -11113,7 +11113,7 @@
       "id": "f5cabe3e6025d069",
       "title": "颱風沙德爾料周五在浙閩沿海登陸 深圳部分列車停運",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxQU2Q4UlUzMjc5N1V2aXZIcEpjSDRyOXZsTWUxUlJHVjRiY1NVVGNLZlZtUlJfUjFIbUZJcDRtWHhzWnBqVEhnVUdxbjJCU21jQ2pPQzNIVi0temdFOVRoZ0FOUjRYODB3NEdsTHlHQnVvNnppS0hxc3ZjS0doUEh6MGd3MjBXRHB4ekNZdjg4eThCODZDNDhOSDZyQ2swYkpXQV9KZFVhV09OeklXLXZvSVRmaGpZMGNVRG84UTRBN3JIbEFtTFgwUndMbEFsUk02RXVKazR6VmNfRWhodHQ3UXNsZjVIdzhzM0x6WXJGQ3d6ZDRPemYzT21jV2RzY0ViZUhldmJ0OGxORlM3Z0hqVG9JVWhNQkRxS0hYVHBNRDQzbi1MUmxvSDlmNS15eUNlU2ZLZEw3MTFnb2dmRGIxNUlOT0psVGF5NnowemwwdUgzdTE4SnJRN2F6VDc1QjRuaFVVTV9hNGRsLVVuZEVmcDZHMm5wd2JwZG9mYnY1Mkx4Zi1yUkVLcFVQUQ?oc=5",
+      "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60384253/%E9%A2%B1%E9%A2%A8%E6%B2%99%E5%BE%B7%E7%88%BE%E6%96%99%E5%91%A8%E4%BA%94%E5%9C%A8%E6%B5%99%E9%96%A9%E6%B2%BF%E6%B5%B7%E7%99%BB%E9%99%B8-%E6%B7%B1%E5%9C%B3%E9%83%A8%E5%88%86%E5%88%97%E8%BB%8A%E5%81%9C%E9%81%8B",
       "source_id": "hk01",
       "source_name": "香港01 HK01",
       "source_short": "HK01",
@@ -11142,7 +11142,7 @@
       "id": "76363e68754cc237",
       "title": "Magnitude 5 earthquake hits Tibet, hundreds of miles north of Himalayan flood",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNeVNuajR1bUFrM0czdVhwOVF6SjFNMEoxTy1JRmI3bXR5eVZaUUY4NW9ISmVwMDhIakpsWGxUMTBCbGZ5TEVWUXpBZ3E2QUhCVTYwOE1sbnRoYUx0SEtaN2dOcmdmTkZ3QXM4UVNkaS02VmgyTm1yV2x5NGxKSTJTbUxudjc0dHBxNmtOaW5ZOGpfUW0yUTZETXNwdms1V01HaHNKZ1oyV3JmbFlMUTZIREVBMFZjdzNKWWdtVFF6RG1FMzRodkE?oc=5",
+      "url": "https://www.reuters.com/business/environment/magnitude-5-earthquake-hits-tibet-hundreds-miles-north-himalayan-flood-2026-08-27/",
       "source_id": "reuters",
       "source_name": "Reuters",
       "source_short": "Reuters",
@@ -11169,7 +11169,7 @@
       "id": "2c31ee0aa90954e5",
       "title": "How the deadly Nepal and Tibet flash flood unfolded – a visual guide",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQSGozalNEU3lkcExsVUgtNzNUcGVkMktULU5JNkp1UXR0anBfLXJKZnNhSDBuNlljX1o1RFdzVlF0LWlncGxINDMtMmFEN2tnZjlSQUVyeHM2dWV0ZlRoTlZsbG5pTmhCdHFYNjE5Rm1mYTVudGVjbHRxMlR3OEhGejZyQ1JZaHg3bDZYT1lsRmtEWkwteVk0dmpQLWlBTHU4ajdhMzJVZXFCQ0dXa2YxdnRRcUtoZ056RVp2Q0IwVWxyNmt2blMyYmo2b3I5VkNvamhxdA?oc=5",
+      "url": "https://www.theguardian.com/world/2026/aug/27/nepal-tibet-flash-flood-visual-guide-why-how-flooding-happened-floods-cause-reason-explained",
       "source_id": "guardian_china",
       "source_name": "The Guardian (China)",
       "source_short": "Guardian",
@@ -11195,7 +11195,7 @@
       "id": "61807d8b6b313130",
       "title": "Nearly 1,400 missing, mostly tourists, after Nepal-Tibet flash flood kills at least 356",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTVd4UTBIMGlYbjFOa1RGRE1GbjhtRVUtd2hPc19hdXNaVmo0NVVhZmhiUHRGY0k4LTU1UVBWX1ZlYjloNTRBMmljbjg2REJLRm5zZXNJQjRjdE81MGRnZjdtVUtHLTFRTUxOaHJqakN4OVpWUjkyVDFZOS1QNktaY0RSM3Y2ZnFHMG5kTTVqcHAwNDZGenI5MWpxWmJnYTgtNUk0aW9MX2g?oc=5",
+      "url": "https://www.theguardian.com/world/2026/aug/27/what-caused-nepal-flash-flood-glacial-collapse-tibet-border",
       "source_id": "guardian_china",
       "source_name": "The Guardian (China)",
       "source_short": "Guardian",
@@ -11221,7 +11221,7 @@
       "id": "58d1c60c39bb7bb4",
       "title": "What caused the catastrophic flood in Nepal and Tibet – and how does a glacier collapse?",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNMWJOekJCVjhYeFpkQ2xHbDZoRGwtZU42dHRTdEpRaVhGRHhTYllFUnAxQXduXzJpZjhvMklmME1fZXVPSGJTVzNZLWZ1MkFqLWhSUHk4T0kzMDVONkZiLWZFSmJlVWI5RG16UzJhOVVuR08xWk40ZVd1akJ5aE04V0ZTcEEtV0M1NFpla2RuX0pOLWs1dXVEdWlrdW9IZlItS3gzWS0yM2l1TUZRRG9BQ2hGcjRrdXQ1a041X1JNb0JHekNWRksxZEhCWmVhMlNQSkRV?oc=5",
+      "url": "https://www.theguardian.com/world/2026/aug/27/what-caused-the-catastrophic-flash-flood-in-nepal-and-tibet-and-how-does-a-glacier-collapse",
       "source_id": "guardian_china",
       "source_name": "The Guardian (China)",
       "source_short": "Guardian",
@@ -11246,7 +11246,7 @@
       "id": "403171f955b5d841",
       "title": "Nepal-Tibet flash flood: what we know so far on day three",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbjFfbjhJMkFYd2ZhcUNBRjZFekJiR3RZUjkyM1hKb1pIaUx5V1drMHRVZm1iUDRTWjBLcTdRcUswWFBWQ2ZiMGQzMm5keGw5c3Q4QTBXOG9zT0xjemdqTG8zNVgxa0NoN3FMTnlZU3dRcVFVV1YwT0c1c3pVM3NZWUgxaXdfa1NSQUdISC1BQXQwb190UHVBZXdQQUZLaVExRDVZRHpwMDZzSXpt?oc=5",
+      "url": "https://www.theguardian.com/world/2026/aug/28/nepal-tibet-flash-flood-what-we-know-so-far-flooding-day-three",
       "source_id": "guardian_china",
       "source_name": "The Guardian (China)",
       "source_short": "Guardian",
@@ -11272,7 +11272,7 @@
       "id": "c8bd32c04ef42065",
       "title": "Timeline of how deadly Nepal and Tibet flash flood unfolded – explainer",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOE1vejdmbnYwWGljd21idDM0OTJwVkpoNk1ScG9iT3JiYmZnU1ZlTHBoUDBGTkVDMDN5WllZSE9DQkQzS1NfdDhHV2w0LS05S2c1V0xKUElWREdiQlhBaVVIaGdrM3AzZ29SSGlUbGV2bDczSV9VMWo2WGY3MkVJVHlWbGFGU1FPblZmbS1pN3BUUW1PdjRjd2hySUhQcWNjWmhYLWxadVhJcHdCSW4xYkhEaC1jTG1VZWx3WW5B?oc=5",
+      "url": "https://www.theguardian.com/world/video/2026/aug/27/timeline-of-how-deadly-nepal-and-tibet-flash-flood-unfolded-explainer",
       "source_id": "guardian_china",
       "source_name": "The Guardian (China)",
       "source_short": "Guardian",
@@ -11298,7 +11298,7 @@
       "id": "6210103c9e5bacb6",
       "title": "China-Nepal flash flood: death toll nears 500 amid fears of second disaster",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOaW1GZnJNVGw4anNyQ1RqS3pvcGFEMHlxTll1NnVhLXUxX05pS290N3pIRXNveDlrZUp2VnhiV3o5amlFVHVkLXpXbjNiU3N0cWUtTzhyOS1lOHN6UG9fc082X2VqenNDNEI5N2I5YjZTdXEyWjI1YjZHcEY0aEhMV0plN0RoM2p4RnZBbF9RMlQzUGRPck41S3paR2VTY0dXRmUwcTVYQlYzd3pBWmpxSDlRWVN4Zm9nb3RKNA?oc=5",
+      "url": "https://www.scmp.com/photos/today-photos/3365556/china-nepal-flash-flood-death-toll-nears-500-amid-fears-second-disaster",
       "source_id": "scmp_china",
       "source_name": "SCMP (China)",
       "source_short": "SCMP",
@@ -11325,7 +11325,7 @@
       "id": "bc6652d0651af3d6",
       "title": "李強下午抵達西藏泥石流受災區域 指導搶險救災工作",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB2bXBVcnJvOHQxYVdVaVNoNG94d3AtRThUTTJJbzBCdGJySmMxRTBiclRMSmtyb2RUUnp4b2R1NkNZOVE4eU1Cb0ZfdzdFVmd4NG5XTUJjS01sUFhJTXRObGEtcHk1c3RWalpsb3RmSQ?oc=5",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1867788-20260827.htm",
       "source_id": "rthk_zh",
       "source_name": "RTHK 大中華",
       "source_short": "RTHK",
@@ -11352,7 +11352,7 @@
       "id": "c867fb68635e12bb",
       "title": "西藏日喀則泥石流災害多人失聯 尼泊爾稱找到157具遺體",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5wQ2dBWU5wZ1M4ZjhQei1fOUt2Z293ZElTTlVzZTlhdGhtRGZ3N3Vjd2pmOWhXSVh5MXJ5cnpXdWlySlBnY2JGSUZLeF8wMEkyY2pNOTFrQjJxUXNZMVN0cGZVc0lQVHVJeUVuTWY2OA?oc=5",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1867708-20260827.htm",
       "source_id": "rthk_zh",
       "source_name": "RTHK 大中華",
       "source_short": "RTHK",
@@ -11378,7 +11378,7 @@
       "id": "d2154a3057268f13",
       "title": "央視︰西藏吉隆泥石流已造成3人遇難 逾550人失聯",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1xczV1MGVUbTZUaDItdW96R3BGZUpscjVzTVhidEw1MGNqSUdqa1RjbkFabHpGLXk0b3c5aXdWazRNTXJSaDNpUVI2WHJPVTZNS25saVBuTUR4NUNfQ2tkcHhCSlF5Mk1vOW5KRnZuWQ?oc=5",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1867749-20260827.htm",
       "source_id": "rthk_zh",
       "source_name": "RTHK 大中華",
       "source_short": "RTHK",
@@ -11403,7 +11403,7 @@
       "id": "63c4f79d62008d85",
       "title": "國有商業銀行全力做好日喀則市泥石流災害應急金融服務",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9sekJrR1pDSTZaTVhhY2k2anBMbEgyaW9IRjZEVWQ3WWtPVHlFVDd4X056V0RmSTNDTmZSem00Wm9LUUdZM1BpNy00X0ZTWUtEMGdjR2NFNVMzUDhkM3hrR01FdHgzZzRkVzM0cnFzTQ?oc=5",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1867678-20260827.htm",
       "source_id": "rthk_zh",
       "source_name": "RTHK 大中華",
       "source_short": "RTHK",
@@ -11428,7 +11428,7 @@
       "id": "62cea83f61421190",
       "title": "西藏泥石流｜水流突混濁伴轟鳴聲 泥石流來前有警訊？如何逃生？",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMisgNBVV95cUxQWHU1Q2hreWYycUR6Ym5oQ1ROdWdWU0tyUUFhdllqbFpSZC10OWY5aFk2a09BQ0dsYjJidEl6bmlCeVpCZ0RPT2lrODloVTR0SlFJd2lxM1lvQWFpLUR5NkFEVk1neWs3bmYzMjFkQS1vaGhBaV9ud3ZVNGg1NnpGTUFVR0QwVGxrX2t0T25hSmZRbGlKd3d0MzBDLTdodXdGMkVwcmZjOUJLT3dYeTlfSFNUeEFQamJodHZEb09HeVUtTVppT3lHVTZZbFVwT2RibXQ5Q2gwekpNUnlod0duLXktUERuX080Z3A4R3FLdVFNeEtidkVmcG11UDlIZkE3NjJhNGk4WVVxZUdzMi1NaWJCX0dvb2hQNGlreXpfaVVhYl9FYk1NZWxTbFhYb2pZMlBjeE13SktGRkxKNWtUenlsOTIwSzhObkxrakZZODBqY2NqcXlkWUo3S2pPWjc0NGZONW5tenVHcWpiSndCQjA5VFVCdy1lUTlya2pxdTM5OEV2S1ZNQWd3ZGQtTnlkTUE3R0hzU1p4Rm5fVGRCZ0JHdUl6WnlDQnZ2aEJDTV9LQQ?oc=5",
+      "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60384124/%E8%A5%BF%E8%97%8F%E6%B3%A5%E7%9F%B3%E6%B5%81-%E6%B0%B4%E6%B5%81%E7%AA%81%E6%B7%B7%E6%BF%81%E4%BC%B4%E8%BD%9F%E9%B3%B4%E8%81%B2-%E6%B3%A5%E7%9F%B3%E6%B5%81%E4%BE%86%E5%89%8D%E6%9C%89%E8%AD%A6%E8%A8%8A-%E5%A6%82%E4%BD%95%E9%80%83%E7%94%9F",
       "source_id": "hk01",
       "source_name": "香港01 HK01",
       "source_short": "HK01",
@@ -11453,7 +11453,7 @@
       "id": "e027f8d5a5f412eb",
       "title": "西藏泥石流│破壞力極大 受災面積達20平方公里 專家揭四大主因",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMitANBVV95cUxNdGJmWTZpdlp5UUt4QnhLUDRnenNYZGVrN1dINFhxaEVYbnJBWThQTE1URzZTUEF0UTdoY1prSzRlWVZlMVkzbFpOOEFkTEVYaHUwd2RPY3oxLUd6U1F1alNPeVZVSDI4bGZYR0NuWjZlOEVXbHFodkR0T3o5SmhmRnpyemJpY2lMVlZOeHpOQV9OYlJRRFJOS1dWYkF4dzEyakhTVXNneFJSUk81YmhITkZ2UWJ2NTZya0lETklILS1RVzR1YlhaUkh0SXU5WGcyeUdmVkhzaVh3NC1Qb3dZY2VVMTdtS09lZUlEQlV2TTRkSHdTdkh0aDVzWVlMMTY2dC1fYUNFdTQzcTJTSFAxZFhUZDQ2SXVRcGNkVjN6OXhndjFMQW01Vi1XSlM2WHdEbnQ4b2xaSWI5bEdJbjZiR3VjaDdpQVJfU0wyMDFJRTd5Z2tCNlNhZjk0d3VlZ1FpS3FYSzROMHFGbVZNaVpYWTBKdS11YWN0bzhFQk1nU0QyZElHM2VIdzNwV21lRl9YT2tBakpTbnJyd3h4OXB1TEcybFhrOGJNOERlNGNMajhDanRD?oc=5",
+      "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60384318/%E8%A5%BF%E8%97%8F%E6%B3%A5%E7%9F%B3%E6%B5%81-%E7%A0%B4%E5%A3%9E%E5%8A%9B%E6%A5%B5%E5%A4%A7-%E5%8F%97%E7%81%BD%E9%9D%A2%E7%A9%8D%E9%81%9420%E5%B9%B3%E6%96%B9%E5%85%AC%E9%87%8C-%E5%B0%88%E5%AE%B6%E6%8F%AD%E5%9B%9B%E5%A4%A7%E4%B8%BB%E5%9B%A0",
       "source_id": "hk01",
       "source_name": "香港01 HK01",
       "source_short": "HK01",
@@ -11478,7 +11478,7 @@
       "id": "8c599c51bf5aa29d",
       "title": "中尼邊境泥石流｜西藏日喀則3人遇難 失蹤人數增至558人",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5uNGRlSTVrQ2EzTjI0RWlNUGRvTkR0cVJCcHlDVkluV0x5X0ZwaklJblE1VTNXX0JlenN2ZTM0TmV1ZXUteEliRlFaWmxHbU50cU5TYjFmdnJZQ2wtWTZ0Q3VMUWVpYldKTkxueQ?oc=5",
+      "url": "https://news.now.com/home/international/player?newsId=660133",
       "source_id": "now_news",
       "source_name": "Now 新聞",
       "source_short": "Now",
@@ -11504,7 +11504,7 @@
       "id": "f91bfde431e7f87e",
       "title": "中國與尼泊爾泥石流增至最少160死 逾400人失蹤",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9NLTNSRkNqSTZCNFlib0dTN2tpN19wNjY5WEtNZktIWmM2bkZlWGtrSGdsVWItYVV3TDliTWRfbE0wRTl6V3dYWWtSWUszcElkaG1weExrQmRUenh0b1ZpbmRaU2FaSXU1QUh5eg?oc=5",
+      "url": "https://news.now.com/home/international/player?newsId=660098",
       "source_id": "now_news",
       "source_name": "Now 新聞",
       "source_short": "Now",
@@ -13014,7 +13014,8 @@
       "is_priority": false,
       "priority_ids": [],
       "priority_labels": [],
-      "published_at": "2026-08-18T07:00:00+00:00"
+      "published_at": "2026-08-18T07:00:00+00:00",
+      "region_checked": true
     },
     {
       "id": "f7bc45f1da9bffa5",
@@ -13040,7 +13041,8 @@
       "is_priority": false,
       "priority_ids": [],
       "priority_labels": [],
-      "published_at": "2026-08-17T07:00:00+00:00"
+      "published_at": "2026-08-17T07:00:00+00:00",
+      "region_checked": true
     },
     {
       "id": "b8b08b5a4ceea56f",
@@ -13067,7 +13069,8 @@
       "is_priority": false,
       "priority_ids": [],
       "priority_labels": [],
-      "published_at": "2026-08-14T07:00:00+00:00"
+      "published_at": "2026-08-14T07:00:00+00:00",
+      "region_checked": true
     },
     {
       "id": "60828328d154aa20",
@@ -13092,7 +13095,8 @@
       "is_priority": false,
       "priority_ids": [],
       "priority_labels": [],
-      "published_at": "2026-08-14T07:00:00+00:00"
+      "published_at": "2026-08-14T07:00:00+00:00",
+      "region_checked": true
     },
     {
       "id": "a28800104384532f",
@@ -13220,7 +13224,8 @@
       "is_priority": false,
       "priority_ids": [],
       "priority_labels": [],
-      "published_at": "2026-08-12T07:00:00+00:00"
+      "published_at": "2026-08-12T07:00:00+00:00",
+      "region_checked": true
     },
     {
       "id": "468114b87c055cda",
@@ -13321,7 +13326,8 @@
       "is_priority": false,
       "priority_ids": [],
       "priority_labels": [],
-      "published_at": "2026-08-11T07:00:00+00:00"
+      "published_at": "2026-08-11T07:00:00+00:00",
+      "region_checked": true
     },
     {
       "id": "1fc0ded73ee6ef06",
@@ -13403,7 +13409,8 @@
       "is_priority": false,
       "priority_ids": [],
       "priority_labels": [],
-      "published_at": "2026-08-10T07:00:00+00:00"
+      "published_at": "2026-08-10T07:00:00+00:00",
+      "region_checked": true
     },
     {
       "id": "f7e8a176a5512f61",
@@ -13428,7 +13435,8 @@
       "is_priority": false,
       "priority_ids": [],
       "priority_labels": [],
-      "published_at": "2026-08-10T07:00:00+00:00"
+      "published_at": "2026-08-10T07:00:00+00:00",
+      "region_checked": true
     },
     {
       "id": "84e7f49b7b950bba",
@@ -13504,7 +13512,8 @@
       "is_priority": false,
       "priority_ids": [],
       "priority_labels": [],
-      "published_at": "2026-08-10T07:00:00+00:00"
+      "published_at": "2026-08-10T07:00:00+00:00",
+      "region_checked": true
     },
     {
       "id": "50d5ab4d7b93c51c",
@@ -13530,7 +13539,8 @@
       "is_priority": false,
       "priority_ids": [],
       "priority_labels": [],
-      "published_at": "2026-08-10T07:00:00+00:00"
+      "published_at": "2026-08-10T07:00:00+00:00",
+      "region_checked": true
     },
     {
       "id": "774480cece3c12a1",
@@ -13612,7 +13622,8 @@
       "is_priority": false,
       "priority_ids": [],
       "priority_labels": [],
-      "published_at": "2026-08-10T07:00:00+00:00"
+      "published_at": "2026-08-10T07:00:00+00:00",
+      "region_checked": true
     },
     {
       "id": "68a11f9b41578cc4",
@@ -13639,7 +13650,8 @@
       "is_priority": false,
       "priority_ids": [],
       "priority_labels": [],
-      "published_at": "2026-08-10T07:00:00+00:00"
+      "published_at": "2026-08-10T07:00:00+00:00",
+      "region_checked": true
     },
     {
       "id": "858865961338aa98",
@@ -13666,7 +13678,8 @@
       "is_priority": false,
       "priority_ids": [],
       "priority_labels": [],
-      "published_at": "2026-08-10T07:00:00+00:00"
+      "published_at": "2026-08-10T07:00:00+00:00",
+      "region_checked": true
     },
     {
       "id": "a80af033f68c2798",
@@ -13691,7 +13704,8 @@
       "is_priority": false,
       "priority_ids": [],
       "priority_labels": [],
-      "published_at": "2026-08-10T07:00:00+00:00"
+      "published_at": "2026-08-10T07:00:00+00:00",
+      "region_checked": true
     },
     {
       "id": "f65a4e169a0a3b35",
@@ -13718,7 +13732,8 @@
       "is_priority": false,
       "priority_ids": [],
       "priority_labels": [],
-      "published_at": "2026-08-10T07:00:00+00:00"
+      "published_at": "2026-08-10T07:00:00+00:00",
+      "region_checked": true
     },
     {
       "id": "7c0c4334342ebacc",
@@ -13744,7 +13759,8 @@
       "is_priority": false,
       "priority_ids": [],
       "priority_labels": [],
-      "published_at": "2026-08-09T07:00:00+00:00"
+      "published_at": "2026-08-09T07:00:00+00:00",
+      "region_checked": true
     },
     {
       "id": "fb3089e973911221",
@@ -13769,7 +13785,8 @@
       "is_priority": false,
       "priority_ids": [],
       "priority_labels": [],
-      "published_at": "2026-08-09T07:00:00+00:00"
+      "published_at": "2026-08-09T07:00:00+00:00",
+      "region_checked": true
     },
     {
       "id": "17ddf2d8b08727a1",
@@ -13794,7 +13811,8 @@
       "is_priority": false,
       "priority_ids": [],
       "priority_labels": [],
-      "published_at": "2026-08-09T07:00:00+00:00"
+      "published_at": "2026-08-09T07:00:00+00:00",
+      "region_checked": true
     },
     {
       "id": "0f589f8c291807c1",
@@ -13845,7 +13863,8 @@
       "is_priority": false,
       "priority_ids": [],
       "priority_labels": [],
-      "published_at": "2026-08-09T07:00:00+00:00"
+      "published_at": "2026-08-09T07:00:00+00:00",
+      "region_checked": true
     },
     {
       "id": "1115e55b67e0e48f",
@@ -13924,7 +13943,8 @@
       "is_priority": false,
       "priority_ids": [],
       "priority_labels": [],
-      "published_at": "2026-08-08T07:00:00+00:00"
+      "published_at": "2026-08-08T07:00:00+00:00",
+      "region_checked": true
     },
     {
       "id": "fcdc2da9b9b12978",
@@ -13949,7 +13969,8 @@
       "is_priority": false,
       "priority_ids": [],
       "priority_labels": [],
-      "published_at": "2026-08-08T07:00:00+00:00"
+      "published_at": "2026-08-08T07:00:00+00:00",
+      "region_checked": true
     },
     {
       "id": "ac84e5caf3b82a05",
@@ -13974,7 +13995,8 @@
       "is_priority": false,
       "priority_ids": [],
       "priority_labels": [],
-      "published_at": "2026-08-08T07:00:00+00:00"
+      "published_at": "2026-08-08T07:00:00+00:00",
+      "region_checked": true
     },
     {
       "id": "3bd0fea2203d00f3",
@@ -14000,7 +14022,8 @@
       "is_priority": false,
       "priority_ids": [],
       "priority_labels": [],
-      "published_at": "2026-08-08T07:00:00+00:00"
+      "published_at": "2026-08-08T07:00:00+00:00",
+      "region_checked": true
     },
     {
       "id": "f9cceec177c5349f",
@@ -14026,7 +14049,8 @@
       "is_priority": false,
       "priority_ids": [],
       "priority_labels": [],
-      "published_at": "2026-08-08T07:00:00+00:00"
+      "published_at": "2026-08-08T07:00:00+00:00",
+      "region_checked": true
     },
     {
       "id": "fb34fc081f89bdf6",
@@ -14077,7 +14101,8 @@
       "is_priority": false,
       "priority_ids": [],
       "priority_labels": [],
-      "published_at": "2026-08-07T07:00:00+00:00"
+      "published_at": "2026-08-07T07:00:00+00:00",
+      "region_checked": true
     },
     {
       "id": "c70bf03598c2b4ba",
