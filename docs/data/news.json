@@ -1,11 +1,11 @@
 {
   "meta": {
-    "updated_at": "2026-12-30T07:40:41.257975+00:00",
-    "updated_hkt": "2026-12-30 15:40 HKT",
-    "lookback_window": "180d backfill",
-    "total_articles": 639,
-    "priority_articles": 22,
-    "new_in_run": 765,
+    "updated_at": "2026-12-30T08:59:52.707973+00:00",
+    "updated_hkt": "2026-12-30 16:59 HKT",
+    "lookback_window": "7d",
+    "total_articles": 662,
+    "priority_articles": 23,
+    "new_in_run": 23,
     "sources_total": 19,
     "sources_ok": 19
   },
@@ -83,7 +83,7 @@
       "fetched": 17,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-30T07:32:35.206561+00:00"
+      "checked_at": "2026-12-30T08:59:52.707973+00:00"
     },
     {
       "id": "bbc_zh",
@@ -96,7 +96,7 @@
       "fetched": 38,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-30T07:32:35.206561+00:00"
+      "checked_at": "2026-12-30T08:59:52.707973+00:00"
     },
     {
       "id": "guardian_china",
@@ -109,7 +109,7 @@
       "fetched": 20,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-30T07:32:35.206561+00:00"
+      "checked_at": "2026-12-30T08:59:52.707973+00:00"
     },
     {
       "id": "cnn",
@@ -120,9 +120,9 @@
       "note": "Google News RSS",
       "status": "ok",
       "fetched": 100,
-      "matched": 3,
+      "matched": 13,
       "error": "",
-      "checked_at": "2026-12-30T07:32:35.206561+00:00"
+      "checked_at": "2026-12-30T08:59:52.707973+00:00"
     },
     {
       "id": "ap",
@@ -133,9 +133,9 @@
       "note": "Google News RSS",
       "status": "ok",
       "fetched": 100,
-      "matched": 6,
+      "matched": 23,
       "error": "",
-      "checked_at": "2026-12-30T07:32:35.206561+00:00"
+      "checked_at": "2026-12-30T08:59:52.707973+00:00"
     },
     {
       "id": "reuters",
@@ -146,9 +146,9 @@
       "note": "Google News RSS",
       "status": "ok",
       "fetched": 100,
-      "matched": 2,
+      "matched": 5,
       "error": "",
-      "checked_at": "2026-12-30T07:32:35.206561+00:00"
+      "checked_at": "2026-12-30T08:59:52.707973+00:00"
     },
     {
       "id": "aljazeera",
@@ -159,9 +159,9 @@
       "note": "Google News RSS",
       "status": "ok",
       "fetched": 100,
-      "matched": 7,
+      "matched": 29,
       "error": "",
-      "checked_at": "2026-12-30T07:32:35.206561+00:00"
+      "checked_at": "2026-12-30T08:59:52.707973+00:00"
     },
     {
       "id": "bbc_search",
@@ -174,7 +174,7 @@
       "fetched": 100,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-30T07:32:35.206561+00:00"
+      "checked_at": "2026-12-30T08:59:52.707973+00:00"
     },
     {
       "id": "scmp_china",
@@ -187,7 +187,7 @@
       "fetched": 50,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-30T07:32:35.206561+00:00"
+      "checked_at": "2026-12-30T08:59:52.707973+00:00"
     },
     {
       "id": "rthk_zh",
@@ -200,7 +200,7 @@
       "fetched": 20,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-30T07:32:35.206561+00:00"
+      "checked_at": "2026-12-30T08:59:52.707973+00:00"
     },
     {
       "id": "rthk_en",
@@ -213,7 +213,7 @@
       "fetched": 20,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-30T07:32:35.206561+00:00"
+      "checked_at": "2026-12-30T08:59:52.707973+00:00"
     },
     {
       "id": "mingpao",
@@ -226,7 +226,7 @@
       "fetched": 100,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-30T07:32:35.206561+00:00"
+      "checked_at": "2026-12-30T08:59:52.707973+00:00"
     },
     {
       "id": "hk01",
@@ -239,7 +239,7 @@
       "fetched": 100,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-30T07:32:35.206561+00:00"
+      "checked_at": "2026-12-30T08:59:52.707973+00:00"
     },
     {
       "id": "now_news",
@@ -252,7 +252,7 @@
       "fetched": 33,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-30T07:32:35.206561+00:00"
+      "checked_at": "2026-12-30T08:59:52.707973+00:00"
     },
     {
       "id": "stheadline",
@@ -265,7 +265,7 @@
       "fetched": 100,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-30T07:32:35.206561+00:00"
+      "checked_at": "2026-12-30T08:59:52.707973+00:00"
     },
     {
       "id": "oncc",
@@ -278,7 +278,7 @@
       "fetched": 100,
       "matched": 3,
       "error": "",
-      "checked_at": "2026-12-30T07:32:35.206561+00:00"
+      "checked_at": "2026-12-30T08:59:52.707973+00:00"
     },
     {
       "id": "am730",
@@ -288,10 +288,10 @@
       "language": "ZH",
       "note": "Google News RSS",
       "status": "ok",
-      "fetched": 82,
+      "fetched": 81,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-30T07:32:35.206561+00:00"
+      "checked_at": "2026-12-30T08:59:52.707973+00:00"
     },
     {
       "id": "gdacs",
@@ -301,10 +301,10 @@
       "language": "EN",
       "note": "UN / EU Official Alert Feed",
       "status": "ok",
-      "fetched": 118,
-      "matched": 2,
+      "fetched": 120,
+      "matched": 3,
       "error": "",
-      "checked_at": "2026-12-30T07:32:35.206561+00:00"
+      "checked_at": "2026-12-30T08:59:52.707973+00:00"
     },
     {
       "id": "usgs_eq",
@@ -314,10 +314,10 @@
       "language": "EN",
       "note": "Official USGS M4.5+ Feed",
       "status": "ok",
-      "fetched": 471,
-      "matched": 5,
+      "fetched": 470,
+      "matched": 6,
       "error": "",
-      "checked_at": "2026-12-30T07:32:35.206561+00:00"
+      "checked_at": "2026-12-30T08:59:52.707973+00:00"
     }
   ],
   "articles": [
@@ -452,7 +452,7 @@
       "id": "6a457fac774bb662",
       "title": "甘肅地震︱政治局常委會部署抗災 確保民眾安全溫暖過冬",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxQb041Y0hnZTdyNjdXNzNBN0JOSkc1MHlmdUdZMVhVaWZjTkxHcldnZmRfNWU2TkFoVTFGbTJIT0VVT25Qb21EUTBSTGl3LW9OUTRhTm8wV1R3N2VhY2gyc1dEbEpVSXVfZDVPZkFzXzQ0VnZVZTlTbTFkRzNoR2FqUGxfd0h1cWpLeHNPYk5XYUotN19SMEdXdmtXZWR6LW5uTmFLdkMxNnpKWV9sZjNEanRYQ1FrT0k0YVlIZkV3OXpvVmdveDJNQ1dPVkl2a3dXNGNQSnM5S29YNUc5U2I0aU9MVVhNSzUtYndhNFJTckowa0s0TUhjdTRnRGxFaUZmRGZkRF8tRzFqXzdUM1ExVFJqOVFyZXFhbDNTbS05TmdwLTdGNEtvbHAzWXRyWTBpNXpua3lnaGxwLUdPVUo3LWZOVmZ2b3VHZGhINk1vdHFFQTlQZ0ZYRk4wWmk0anhUVXViTjhrV0p6QUVjYVdmdDRHdS16UEJpQ0pEbDlWZnM?oc=5",
+      "url": "https://www.stheadline.com/realtime-china/3651020/%E7%94%98%E8%82%85%E5%9C%B0%E9%9C%87%E6%94%BF%E6%B2%BB%E5%B1%80%E5%B8%B8%E5%A7%94%E6%9C%83%E9%83%A8%E7%BD%B2%E6%8A%97%E7%81%BD-%E7%A2%BA%E4%BF%9D%E6%B0%91%E7%9C%BE%E5%AE%89%E5%85%A8%E6%BA%AB%E6%9A%96%E9%81%8E%E5%86%AC",
       "source_id": "stheadline",
       "source_name": "星島頭條",
       "source_short": "星島",
@@ -1045,7 +1045,7 @@
       "id": "f86d0d0d58e1e2a1",
       "title": "甘肅地震｜鐵路人員臨危不亂緊急攔停在途列車 14日傍晚恢復通行",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMivwNBVV95cUxNU2JnbkpxemtYY0kzemdpRlhNMU00TlVETXRfeEszcVlUUmJ5bzBMdzNOWHdzUXdIc3R6dkx4Um5PX2N4ZkQ5MTNsdzBkZUVFUmRvTEV6d0RObnBJQlJ6ZGhRdWdXSXE3UllPazh3RUtpRkJDc3RwWklydWhqVi1NcmNScVFYajBqUjMybElicnFSUmpXaUIybmN5cEVzM1lKQVFOa0hnVDZjTUQzZmJhQTBpd1FNb0UzbEl1eDJCdTVNSVVuT3p4WmVWVkVIV2xQandtMUZmVER0YWp3eEx2VDZzLTZhTEl6Q1FiZHpHcW9LTTYwdnl1UHdFN2J3Z2RPMEdkSWQzeVJaR085dlB1cG5NZlVJeVMzLTFwOUY4blNIalpCSy1YZU5tTGNJaFRYMkI3aHRjOHIydk44WWFlSnZKM2JkN0wzejJZZ0tDODBxU3hvdTNjbUppeXBCa3ZqQkhpZ3VxeWtXUnd5SFNidUpja0k3VVJOV1A1U0VjNFRhOWxqcG9mYmZiX01UTEJLWnBKT2dCeXZLaTU0T1ZsVDN0V2tUUW1OQy1meU1IM3p1azUxTVFRMWs5aU94ZHM?oc=5",
+      "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60421998/%E7%94%98%E8%82%85%E5%9C%B0%E9%9C%87-%E9%90%B5%E8%B7%AF%E4%BA%BA%E5%93%A1%E8%87%A8%E5%8D%B1%E4%B8%8D%E4%BA%82%E7%B7%8A%E6%80%A5%E6%94%94%E5%81%9C%E5%9C%A8%E9%80%94%E5%88%97%E8%BB%8A-14%E6%97%A5%E5%82%8D%E6%99%9A%E6%81%A2%E5%BE%A9%E9%80%9A%E8%A1%8C",
       "source_id": "hk01",
       "source_name": "香港01 HK01",
       "source_short": "HK01",
@@ -2939,7 +2939,7 @@
       "id": "694a61adc969b25f",
       "title": "西藏地震後搜救中心派無人機赴災區 完成重災區災情核查等任務 (11:11) - 20261102 - 兩岸",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi4ANBVV95cUxQT2xUSFY4MFk2dnVadHVJU291Z2FnelZobkJEV0NsVVB2cnktTlFVQjNlRG5OZnYtRTREWVIyenV5R0NyUy1OS2VUUzZiWlVGQlpZMDJCVnFvWHU5ZGV5NWtKVnRVa0R6VTBOV2hKZkliaGRMQkljcXVpQzhBVGN6d21Fb3lQOVRKTDJZSlN2UWtLeVBjd3liamk4Mmw3bGlPeTF1VER3Tm42c25RSmRlcGRJYVRuUEtWMHpMb1pROVgzRVBxQ3RhR2M0YlQ1ajV6VjgzMVBiQnZBU2NKSjllSV9wQkdDS0hKUVZ6UnEtTkE3Q21sa185Y1BwOTFJQ0xHLW9WcGFYeFVxSDB5d0swdlZzcnNpRlYxbFNoU3lSMVlmMEw2ekVKNTY4NllLWjFPSm1TU3o3bDByUDJTRXZmSEpDRFZFT3pkLW1CZ3Z2N3Jick5mSzd6Z2pseWhnanAzeXdWMTRZWXAwVHM2ekE5ODNDSFVuOWJkcy1DNzJvUHpVQlFVZmlMTDhsN0dsRzZEX01VbTYyTER2cW4tdkJRWVlNYzFVdWRRUV9BTUQ1U01kaVRNcjJhNEpHSnpaaEpYbGJYOExUdFBBY1IzeHl6OV8wa1p2QWpBUUpfS3NpTDk?oc=5",
+      "url": "https://news.mingpao.com/ins/%E5%85%A9%E5%B2%B8/article/20261102/s00004/1793586874859/%E8%A5%BF%E8%97%8F%E5%9C%B0%E9%9C%87%E5%BE%8C%E6%90%9C%E6%95%91%E4%B8%AD%E5%BF%83%E6%B4%BE%E7%84%A1%E4%BA%BA%E6%A9%9F%E8%B5%B4%E7%81%BD%E5%8D%80-%E5%AE%8C%E6%88%90%E9%87%8D%E7%81%BD%E5%8D%80%E7%81%BD%E6%83%85%E6%A0%B8%E6%9F%A5%E7%AD%89%E4%BB%BB%E5%8B%99",
       "source_id": "mingpao",
       "source_name": "明報 Ming Pao",
       "source_short": "明報",
@@ -3091,7 +3091,7 @@
       "id": "63fdfaec8e9bde80",
       "title": "西藏巴青縣發生5.7級地震",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE16WU1YN1o3M2k1RGZPTUlONGdNdC1ISWYxaDhpZThJN25WM2c3ZWd2N0k5WWVjX3IxSEFZTHRjaDJ3cUdJUWFBX3NEYUNaZlhzN3NNQndkNEJ5RzNPM25qYWFBZnI1aGtIOWdsOTNFTQ?oc=5",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1875267-20261025.htm",
       "source_id": "rthk_zh",
       "source_name": "RTHK 大中華",
       "source_short": "RTHK",
@@ -3142,7 +3142,7 @@
       "id": "89da0b90f729f2f8",
       "title": "西藏地震震區恢復供電 暫未發現次生地質災害痕迹 (00:04) - 20261025 - 兩岸",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMimANBVV95cUxQMWcxdFBvLTdnN0IxQ1gyekFhb09EOUZTbVNTTl9sZVBqZzlaYnpBTnAtaWN1WkVJY2VHdjlVc2Q5eHpxVVBPbEVqWXRCWi1PdlZmQlhLbGxrY211NC1uMzB0LTVCc200SjdCSFN0bDlSdmN5ODZqOW9KWDRnbnlKaVZrSDk2UkxYRlBZVzZVYnBiQlNHQXBhQ2lJUGdPSkZqeVhtWF9uQ3JMdzRNTnZkMVRMZ2Q5YW56bW5MMHlFNlNHc1BSLWp6OWNCSUVXQ0pHM1U4MERWcFNXREpUbGFwc0dnOGRVcUoyVXJ1WnFYX0FtSHZOSUZJcDlqLW1mTEowRjB0VmlaOWQtSUZqOHFwcThGYlo4T01BRGVVeVk3b2tZZFF5cjQxVEYxOXRLWmFCZHRGTTNHVE9ZU01yb3Mzd2xnTUxIajVrNGQ2bnB5VjI2dVJjT1VVWXo4WFdWRW1tWkNNRC1xMGJZUW9leFlpWld2SkpxQTYtMEFSM096LWVXYnZGWHNfMEdTRWlYSzR5aFZqTHV3aWU?oc=5",
+      "url": "https://news.mingpao.com/ins/%E5%85%A9%E5%B2%B8/article/20261025/s00004/1792854263098/%E8%A5%BF%E8%97%8F%E5%9C%B0%E9%9C%87%E9%9C%87%E5%8D%80%E6%81%A2%E5%BE%A9%E4%BE%9B%E9%9B%BB-%E6%9A%AB%E6%9C%AA%E7%99%BC%E7%8F%BE%E6%AC%A1%E7%94%9F%E5%9C%B0%E8%B3%AA%E7%81%BD%E5%AE%B3%E7%97%95%E8%BF%B9",
       "source_id": "mingpao",
       "source_name": "明報 Ming Pao",
       "source_short": "明報",
@@ -3167,7 +3167,7 @@
       "id": "a0aac456385d61e7",
       "title": "西藏那曲7級地震︱餘震近900次 青海玉樹5.3級地震",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPUWkweWhuRFZmR1ZjZkMyS1NPTVZnWW1VOWJ0Q1hjUzdwc2RJWjBMUUd6QU9MaGFDRm9EdktOMnVxckFjV3hhSVNiVkI1Q2tYTFhDUHJwZnlDblUta3doZWNzS0g5WkFIdlY0aVROSXFwXzFEcEtoTG1EVmJheVVDTDFxVnBnWDBhQm9NT0htWXJiWkVhTVRrTWdUdXMyLTN5OFVwQkgxUVRrTVJiRmRZdlN4UkhKdFdGSnh5MzlQNktQSFM2bThfVldMX0Q1VEZEc1RZbTVRNURkYVZRMm5ERXdkVUo5eDlTR2p4YkVOLUNKXy05WDM3eW0tWHJoZjVRZi03YVB4YkpOazhoM2FJb0U3TkgzdV9XRHdQcW9KbWxIT3ZSRVNvZUU4RFFLS0YzU1BrYUFnYUFxOVlyQjB1QQ?oc=5",
+      "url": "https://www.stheadline.com/realtime-china/3629696/%E8%A5%BF%E8%97%8F%E9%82%A3%E6%9B%B27%E7%B4%9A%E5%9C%B0%E9%9C%87%E9%A4%98%E9%9C%87%E8%BF%91900%E6%AC%A1-%E9%9D%92%E6%B5%B7%E7%8E%89%E6%A8%B953%E7%B4%9A%E5%9C%B0%E9%9C%87",
       "source_id": "stheadline",
       "source_name": "星島頭條",
       "source_short": "星島",
@@ -3411,7 +3411,7 @@
       "id": "2ccdb2d3f2abd193",
       "title": "西藏7級地震｜今年中國最大地震致16死76傷 轉移受災群眾12489人",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxNaXRRTUtqa05GeTJBZ3NTOFpOQXZURHhTSk1IME5mcXkzMmlFbUJWNzBpaHZacWstNzhBODNxcWhXWjRzQXhKS3FvSVNJbFR5UUtSRHJTTi1SbktIOHAzNTFaLWVzN2FxZlBhbndYNVRaUzhjcmh6d19UUlhrYndtVWVKaUhVYzhRbFc4bnVZeTl5amR5RTV2SlI2QnBRUXRTTmtVNHc0aURxUzdpOWRoTjUwY3ZsV1Z1dDNDR1pJUWhaSVdHZFFNSVRVaHhPb3U2Qk51UG9XYVJBV1huS1pQdE9uUDF3ZkVEekhManVQVTRlejcwYnl1cGZzemdIdUFSRVg4eW00QW1ia0pVcnZYUHl5T0RkUXp5OExvLW84STAzdl9lSTZ3ZzlWY0FiTVFGVUZUYWZNVDZISVFoUGsyRjRqQVd3WW1VakFBalJkMzlBVlFPQmV2Vk9qdmR4VVJkbTBNNENIOXNVdFpHRXI1OEZQZElTRHJpMV9mNjFpeTBaTHdsbklPd0lzMnBtVTQ?oc=5",
+      "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60402709/%E8%A5%BF%E8%97%8F%E9%82%A3%E6%9B%B27%E7%B4%9A%E5%9C%B0%E9%9C%87-%E8%87%B416%E6%AD%BB76%E5%82%B7-%E8%BD%89%E7%A7%BB%E5%8F%97%E7%81%BD%E7%BE%A4%E7%9C%BE1%E8%90%AC2489%E4%BA%BA-%E6%9C%80%E6%96%B0%E6%B6%88%E6%81%AF",
       "source_id": "hk01",
       "source_name": "香港01 HK01",
       "source_short": "HK01",
@@ -5488,7 +5488,7 @@
       "id": "2b1aae552d34583a",
       "title": "曼谷暴雨成災全市進入災害狀態 逾8.4萬人受影響 中國駐泰使館籲防洪",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiwANBVV95cUxOV2FrVkwyakpkQkNRNExMUGV0LXNEa2FqU2lnR29acDIyTnFPR2ctS3R3TFI4TTJUdGZZV3E4VjhsWlNLYUl5Ry1nZm1YR3gtcHgxWEtDbGs0NkRXZ2FDRlBieHJNQkdhbXV1cHh4azVjY05FYWJuSEVfeTlzZWZBQ0ZmN1k4UEJrR2V2R0xPLVhOeUZZYUY4X01zQUZoUzJMbVVCbHpLN0FYQldNMVg5d0Y5T0FOUEs4TXFVbXdDS0R5OG5xdnY0bFUtcklGQ1hRQXJzSVRrYzdiQjhhR0QySHBhbmV4LWh0RUVJbTl3X1JKeE01ajd1eUlKWDZoNDRrazAwUnNiOXhuZXNOeWsybmZYbjhhMV9oZ2JPOXYwQ2dwTXhvWTZCYWF5Q0FXeGU0aWs1cVVxQmZyc3FLbElOcFZrcFdFcXB4Ym5kRTItc2JBR295XzNKZHEwZHdaVWI3Mkhxam9ENGtUS3hrdEFiaHdhQlQzNXVqY1VXa1RYc3FXdlVxMVRiRkt6S25FQzBEbklvc01KT0hsQlh3Q1k3WDJ0OFdMZDJjc25sek9kdk52TlFIT2NZa2l3VE5nd1c5?oc=5",
+      "url": "https://www.stheadline.com/realtime-world/3619718/%E6%9B%BC%E8%B0%B7%E6%9A%B4%E9%9B%A8%E6%88%90%E7%81%BD%E5%85%A8%E5%B8%82%E9%80%B2%E5%85%A5%E7%81%BD%E5%AE%B3%E7%8B%80%E6%85%8B-%E9%80%BE84%E8%90%AC%E4%BA%BA%E5%8F%97%E5%BD%B1%E9%9F%BF-%E4%B8%AD%E5%9C%8B%E9%A7%90%E6%B3%B0%E4%BD%BF%E9%A4%A8%E7%B1%B2%E9%98%B2%E6%B4%AA",
       "source_id": "stheadline",
       "source_name": "星島頭條",
       "source_short": "星島",
@@ -5514,7 +5514,7 @@
       "id": "dd0c8fefa7d0eae6",
       "title": "四川宜賓三小時內兩度地震 4級以上重慶及成都有震感",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE04Y3l2VnpCX3VuVnY5SjhyTzAwU2o0ZDcxNWlIcEkxT1J2ZUVpUkdCcFMzR1pGNkw3NHFBTjFyQ3Jja0NnU0dyeUhueUdJZmRVT0E?oc=5",
+      "url": "https://www.am730.com.hk/article/1055305",
       "source_id": "am730",
       "source_name": "AM730",
       "source_short": "AM730",
@@ -5542,7 +5542,7 @@
       "id": "482be990dcd35380",
       "title": "西藏泥石流｜極端天災還是規劃失守？當｢發展通道｣撞上｢災害通道｣",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMitANBVV95cUxOcWdLcVMtS3IxcHRxZUREM1RzSVJLeGs5UDlUb0pZSmZ4c0NHT01WaDJZeFlVbTVnZzYzLUVsc0gwZ2dSM0d2SmFaNEwwZFM3dU5uZWlQc21yaDdLOWVDNDhLYWRsNU9vN2JROVZlUU52WXpLZXhQRlloSlQ2aUliVXVFM2FqMTNQQ29pTEFyQTZzT0xnVDY2V0NyN3c2Um51eUtFVDlhWVgzd3IzbFBpVGVJVWprZjl0cjdHS2pKZ1dmOVZ3ZmIwZDZYMkVIdHpIZUhtUGxMaFZsb2F5VU9zWUxiSzFKM3A2c2NiOXVTVDhZU19JRkYzRklXcUtBTVdsOG5ISEFQejVxNW1MWUltS1kxN0pndFNlWkdMSVBlOHZaUWVQNW1CTVBCdjVDMUFXYll5a0tqSUw5b2l1c3BqOFpqdFBqaXNvMTI1ZWZtb0x0YmducU4zcUd4WS1zT0JqQ2VQcjB6ZTJEYnlVTXN2MWJuWWRXOWNIZm1lWEJHQ1FLcmxMN2hMTDJZbjFPYlJaM1licDJwcmFrMS1jMk5VNkdpTWJObjhHVEw2WHNuenU3TDE4?oc=5",
+      "url": "https://www.hk01.com/%E4%B8%AD%E5%9C%8B%E8%A7%80%E5%AF%9F/60393361/%E8%A5%BF%E8%97%8F%E6%B3%A5%E7%9F%B3%E6%B5%81-%E6%A5%B5%E7%AB%AF%E5%A4%A9%E7%81%BD%E9%82%84%E6%98%AF%E8%A6%8F%E5%8A%83%E5%A4%B1%E5%AE%88-%E7%95%B6-%E7%99%BC%E5%B1%95%E9%80%9A%E9%81%93-%E6%92%9E%E4%B8%8A-%E7%81%BD%E5%AE%B3%E9%80%9A%E9%81%93",
       "source_id": "hk01",
       "source_name": "香港01 HK01",
       "source_short": "HK01",
@@ -5568,7 +5568,7 @@
       "id": "ba0a54f05cfa9850",
       "title": "四川鹽邊縣泥石流增至最少2死 當局續搜尋失聯人員",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1qQ1RQZWtYMzFZUVE3ODN0Y0d3TkM2bmdxRFZrdjdmNXhPR3lhLUctU21rSzVJdTl4NGJpWXhvRWFXWngzdGM2RjFKNEdHN29fbjM3MzhMT09CRWRLd0gyczNYMjdsNjZrdTlELVdFYw?oc=5",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1870774-20260920.htm",
       "source_id": "rthk_zh",
       "source_name": "RTHK 大中華",
       "source_short": "RTHK",
@@ -5593,7 +5593,7 @@
       "id": "332f5ba438bad5ae",
       "title": "四川山區突發泥石流 波及隧道地盤5人失聯 - 20260920 - 中國",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxQLUJORXE1bDlmWFpFeFE3eGgzUnlYMEtyWUx4QjBkOUx2US1lRVV5ek5IT3NQOVVYdWlMTmVUN05Vb2FsWWJUVklub0g0WXhoeVNRXzdpQ1I4RTJ2MndqUjN3OGVEUjVTdXRvUEQ1eGtlNVpTYXNHVkdXSnV5VzRmSWNSRVFSQnJDTE0wWl9YUUJBUEMzMGdIY0FRa0ljcjlJclVHRHUySFBGcjhSUklDcGNVRXR1eGlycUphMFJ5VEItMGM1S3RwQlNFRWlfVFAxRXd2b1ZfamNQYUVwVHNDdGplM3ROMlZRV3p3aGMwV2NEV2N1RnkzbUwxNkZ6czVpbE9pT0Q3UThRNWJEb0lqdER0endfNWtib0dxMmdtMXExdjQzYU9ycUZrV3RpMHdaYllWTl9EZEJJVy1HeWhadjd0QmpRcHQyREZlTlVXcmxySUpET1BCbVpaYW5LUnJadkxua0hEa0pxdw?oc=5",
+      "url": "https://news.mingpao.com/pns/%E4%B8%AD%E5%9C%8B/article/20260920/s00013/1789837626738/%E5%9B%9B%E5%B7%9D%E5%B1%B1%E5%8D%80%E7%AA%81%E7%99%BC%E6%B3%A5%E7%9F%B3%E6%B5%81-%E6%B3%A2%E5%8F%8A%E9%9A%A7%E9%81%93%E5%9C%B0%E7%9B%A45%E4%BA%BA%E5%A4%B1%E8%81%AF",
       "source_id": "mingpao",
       "source_name": "明報 Ming Pao",
       "source_short": "明報",
@@ -5618,7 +5618,7 @@
       "id": "9bfa1b0f8ba97847",
       "title": "西藏泥石流｜應急管理部：死亡失踪592人，災情正進一步核查",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMikgNBVV95cUxQNWxLY0tFdEhLWm14b1JucGdLQXNNX3Fhd1NKWXpQcldGbnlSX3JKUW1pWUZ1OFZOUGI3bDFKMU5ORjYtUUxpaDBocTRGVThlV3BmZkVxV3BibmRIalN1STRXcVZzOTM2RjBYNFJPTW5lUzZ2RnZ4Q1ZxWWswSXdqMUJwSzNWUUlHMnNFai1wRFBtR0tMTnFheFdVd3Q3RGdJMjRXVlRRX1c1T0RsWENLS0ljY0hkbHl3RmlueXMxeEtiU050bUhuUDVoZkpWTy1xR0g4TjEtTHNIRDZLeTBoN013UDNRWF9Jems3OU5tRFlRYlE0bzJlak5MM05GN0J6ZWxZeVZnZUF5NTFuU1EyMkZFZVBSeDVFRWhxc0dlc3AyaURVZ19wNEMtdWFLWkd2ZnRSYjJ4QUhIRmZqRkRLb0t6QUpvb050dGluTDl0aUhwdTlEN0tJUVkwczhVeC14VTd4RENSd1h3QmNGQW9iRGVuMWJYTi1UdDBfT1IyRlRqeWtPMmFOb0hGMXFydzlqQ0E?oc=5",
+      "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60391657/%E8%A5%BF%E8%97%8F%E6%B3%A5%E7%9F%B3%E6%B5%81-%E6%87%89%E6%80%A5%E7%AE%A1%E7%90%86%E9%83%A8-%E6%AD%BB%E4%BA%A1%E5%A4%B1%E8%B8%AA592%E4%BA%BA-%E7%81%BD%E6%83%85%E6%AD%A3%E9%80%B2%E4%B8%80%E6%AD%A5%E6%A0%B8%E6%9F%A5",
       "source_id": "hk01",
       "source_name": "香港01 HK01",
       "source_short": "HK01",
@@ -5644,7 +5644,7 @@
       "id": "35d2140304d6f92e",
       "title": "四川攀枝花市泥石流5人失蹤 當局啟動地質災害三級應急響應",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1HNWpqRXVCcjZkXzFWWUxtNy1jYzVBelJmREFsS3NkQzR3MXpQd19OSlVZTjRHbkY1OUYwWEUyMzY1ZmJ5WWNEek02UzNzTUZYNUd5MzlobGxMMFVQTGRzWVNUcDZKYXRSTjA4N2hmSQ?oc=5",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1870726-20260919.htm",
       "source_id": "rthk_zh",
       "source_name": "RTHK 大中華",
       "source_short": "RTHK",
@@ -5669,7 +5669,7 @@
       "id": "4e632b465727599c",
       "title": "四川攀枝花市鹽邊縣凌晨泥石流5人失蹤",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5GVnNMZldTeTNncUxEUFBhbGxEZFYwc0RPY3BtSU9MMW94Q0N1WUZTc1VuaGNneTBEblQzdjhWUnctdDU3TDhBbDYyVTU1UWdkUksyNWlUeWlOMWs1Sm5vVmptSE84OW9JV2RvRVNzcw?oc=5",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1870717-20260919.htm",
       "source_id": "rthk_zh",
       "source_name": "RTHK 大中華",
       "source_short": "RTHK",
@@ -5694,7 +5694,7 @@
       "id": "c13721cae49cad47",
       "title": "中尼邊境泥石流｜尼泊爾官員肯定中國隧道救援專家工作",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1GZUJCX2pyQlI1TVoxcGNURDRtUlg0UzdHZ0dkMDl6WUFzMllKMlI2blBpdmVDb2t6U0dFWmw1ZkRFbDRfLThkVWt2MnBZMmQ1clRFMXVKamxKN1BnWlhXNXN1VVU5SDE4OENHaw?oc=5",
+      "url": "https://news.now.com/home/international/player?newsId=662903",
       "source_id": "now_news",
       "source_name": "Now 新聞",
       "source_short": "Now",
@@ -5713,13 +5713,14 @@
       "is_priority": false,
       "priority_ids": [],
       "priority_labels": [],
-      "published_at": "2026-09-19T07:00:00+00:00"
+      "published_at": "2026-09-19T07:00:00+00:00",
+      "region_checked": true
     },
     {
       "id": "cf05895d667e5ff9",
       "title": "四川鹽邊縣泥石流 已有5人失蹤 (11:52) - 20260919 - 兩岸",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxOcjh4UGxKYzl4a3dzZHR3NWFEdkY5UGxCN3YyMWw5ekprZ01LbGduZ3NNSzlJS3Q3YUZjWjJONlBwR1hCRF9NNHRWRkpIZGFzYWxSVFZzS1NZb3Y2RzNIUXVxRjItSzFEOGJfb2Jmb2gydDlHNHBqZkNSOGdDT0NQVEhNcE4ySEl6QnJzOEdUTzhsLUQwd0lnS2Zwb2FXbFNqbS0xZnBUZHNOYnBxdzV2Vlg1eFZTQkxEdFhwQ25yVHpuWlN0YktmSTZOMk1vTVZYT3RTelJkdjRTSUZQcmdwZEgzSjNoZmpUYWFfeVpyQUlWZE5kdXlzZ21HZnZGMjd0eUl0RnRXaGJRdExjNXpnRWFzZzJNMTlmWGE3VGItTnFlQ0cyN3dQMTZ0dzRqZw?oc=5",
+      "url": "https://news.mingpao.com/ins/%E5%85%A9%E5%B2%B8/article/20260919/s00004/1789789574831/%E5%9B%9B%E5%B7%9D%E9%B9%BD%E9%82%8A%E7%B8%A3%E6%B3%A5%E7%9F%B3%E6%B5%81-%E5%B7%B2%E6%9C%895%E4%BA%BA%E5%A4%B1%E8%B9%A4",
       "source_id": "mingpao",
       "source_name": "明報 Ming Pao",
       "source_short": "明報",
@@ -5744,7 +5745,7 @@
       "id": "cede2d8daf06704d",
       "title": "China says Typhoon Dolphin leads August's $5.38 billion losses from natural disasters",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNd2lSemtqcGtSZkdaZnRaS2YzWE56bm8wZEdORWx4WEEyc3o4NzF5V3ByOU01SGFCMzBfWHQ0QmljdmJhVVg4TmFjRTIwSUJNMEJ0a1Bvb3EyVVA5c2hQR0Zsd3JLYkdUY0pPclRNWTh5aGVXUHBIM2oyd0kzRzF0cjA1N012QmJoS1ZRanNuUlRqUlpQRTVmZFlmUGhWbkgzUjc5MVU3VlJPN29ibHNtMTVOeW95cW9kazVSVzIxSTVQb0F0TWhnMzd5dVRQWUU?oc=5",
+      "url": "https://www.reuters.com/business/environment/china-says-typhoon-dolphin-leads-augusts-538-billion-losses-natural-disasters-2026-09-18/",
       "source_id": "reuters",
       "source_name": "Reuters",
       "source_short": "Reuters",
@@ -5763,13 +5764,14 @@
       "is_priority": false,
       "priority_ids": [],
       "priority_labels": [],
-      "published_at": "2026-09-17T07:00:00+00:00"
+      "published_at": "2026-09-17T07:00:00+00:00",
+      "region_checked": true
     },
     {
       "id": "98ba0238353f789e",
       "title": "Early evacuation heads off casualties from huge landslide in China’s Sichuan province",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOF9XOUt4Z0F3c1pFSXZiUU9xTzZiQTFrN0pnSkJMZWVrWmxXUEd1d0JxUlVhUk5QTEttR19LM3hfeWVzdXJFMlE4b2xHcGdOYno5U2FCZV9DYl9lZmgydU55dDE1andfUUtPOExWQ25NMkM4SUluMm4waUVxNmNTelUzaFZjaDE1clA1OVpJSmV1b3hNYzNNOWo4WmQ1VGhQaHhFMkg4VjRyQnNOYXN1RFhqbw?oc=5",
+      "url": "https://www.scmp.com/video/china/3367842/early-evacuation-heads-casualties-huge-landslide-chinas-sichuan-province",
       "source_id": "scmp_china",
       "source_name": "SCMP (China)",
       "source_short": "SCMP",
@@ -5794,7 +5796,7 @@
       "id": "33a60a5456c7072e",
       "title": "四川茂縣爆發山泥傾瀉岷江國道受阻 161人提前撤離「零傷亡」",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxOZXFFTFdoZm5UX0RrRmdQbl96d3lzOW5NZE9XeHMyOUl2XzFUTm8yODIweUUwSGdTY1BiWUxORkN0VFE1eC0zMXhHeVpqNnFCYmFyUkc1SUdMXzVUQ3dVNmdsTFEweTJVM0FHdGpmLW5qLTBMSkVMZHdCbnNHaEo5RF9SS0FPT3FPRl9VX2s3YUxMSm5NaTEzZVUyVzh1NkhoMHJNd3pqaWFUTGNOVXBFeGViRFd6SkVUVW9ULWUxTzFVLTRMM0dMclQ4ekNyX3dDUDdKcnBwTVJsTDE3SDI4MFRKc0YySWY0RXFNM1ZkRGxkR3kxN1N3akZDVHJUUmtYMDJmcDl6cWRVUzJyMFl5ejdoTEg5WE5YYTFFYWgxZVJmMGJQelU2anR2OXRQMW44cWgtenJ3WDN0QjNNRUN1ZzlFM3NnTjJsN3NvaWV5TnpVSjhwZnRsSUZ4V3B2QVNhQXBCbzQ0QVZHZXUzVlVYOWVXa0l6dmxodFlYa0Z0NDd0MzNm?oc=5",
+      "url": "https://www.stheadline.com/realtime-china/3616119/%E5%9B%9B%E5%B7%9D%E8%8C%82%E7%B8%A3%E7%88%86%E7%99%BC%E5%B1%B1%E6%B3%A5%E5%82%BE%E7%80%89%E5%B2%B7%E6%B1%9F%E5%9C%8B%E9%81%93%E5%8F%97%E9%98%BB-161%E4%BA%BA%E6%8F%90%E5%89%8D%E6%92%A4%E9%9B%A2%E9%9B%B6%E5%82%B7%E4%BA%A1",
       "source_id": "stheadline",
       "source_name": "星島頭條",
       "source_short": "星島",
@@ -5819,7 +5821,7 @@
       "id": "7eff17d12ef7e563",
       "title": "短片：四川茂縣山泥傾瀉 161人提前轉移無傷亡 - 20260916 - 即時新聞 影片",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQeE9vV0NLTndtbWJmVGZGSF9OYmhjU1JEdDg2bDRVbTZKWnFJdzZoTUxWdGNkQTIwM25NVFJwMjdna0xxZ1prbTNVMUxSajQ5UkJCV3ZHYk9tYm1ZVm55c09YWlBrNkNWVlNwSzFvV09EMGU3QXNSWGY0YWtZbFhwRjBaeXdBLWZVcnZxb0NNOXpaVUItT05kd2pkSV8xQQ?oc=5",
+      "url": "https://news.mingpao.com/ins/%E5%85%A9%E5%B2%B8/video/20260916/s00004/1789554475130/1789555222196",
       "source_id": "mingpao",
       "source_name": "明報 Ming Pao",
       "source_short": "明報",
@@ -5844,7 +5846,7 @@
       "id": "28cd88385ab279fe",
       "title": "曾安業 - 西藏泥石流警號 | 安業興邦",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNeHdFeVh5SEd4TnIteS12clhPMlJxYWRjOUlGVGRJNG9qQWFBQk5wLVBsZHoyLWYzSFFqVmozUWhzclBwWG9wS1p1UzZUQklhT0lZZFZrcGFGZEpQZld5OFFtdzdQbkFqUWh3U05NZldVYmkwT05wR21KSUZMT09XOXdYWkJRckpYOEVmdklDaEpGMVY2Y2V0SXFzeVU3bFphTXJLQm5XTnhXNm5HOTlkMGRlNnM5aUN1NHpwal9JOWpmRkRsb2JUU0lJbWVJTTJsd204cmNuek1kTHAtclNzTW5DbTNrc1hWZ1RQRHlYRTlBWWJ2ajJGdjhDam9nMHlF?oc=5",
+      "url": "https://www.stheadline.com/opinion/3615326/%E6%9B%BE%E5%AE%89%E6%A5%AD-%E8%A5%BF%E8%97%8F%E6%B3%A5%E7%9F%B3%E6%B5%81%E8%AD%A6%E8%99%9F-%E5%AE%89%E6%A5%AD%E8%88%88%E9%82%A6",
       "source_id": "stheadline",
       "source_name": "星島頭條",
       "source_short": "星島",
@@ -5869,7 +5871,7 @@
       "id": "620b6005ffb7e16f",
       "title": "西藏泥石流｜王毅：拉脫維亞失聯人數為歐洲國家中最多",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMijANBVV95cUxQSDBBOE1qZ1o1YzcwNDBqT1BRckJUZlZ6WE05Sk9VM21mMjFyMllEbWFUVGhKNlBqRUZGVS1ORG5JU3RadDJ0Tmw0V1NkVHlydHk2MTlLeDVXSUF3NFJiWTBlck93b1h3d1dEWW1HMHFIUUcyQlFvTWhDS0lLSlJ6NklKWkdrNWx0OVBlZGoxMTUxYm51cTI5ZTJ6NFpyQkxUWkhZeUxlRDE4eFFGWEZYYVNhbHJ6S3ZWTVJkMEtENVh1NzVidVZTNjY1eFlRaTZSSS03NVdUYjBQWkhoZTlBU1lXeUVJSGdCVnROdHVDYVdOZi1CcE5hRlRWOTJNVEtlOVljVnR1VzdJMElVbUlja2xIbWlJSVJjR1F0OTl1ZE9POXBBRTBoY3lkZ3YtVDNIaE5xY0h6ejNJLThabnVhR29ZQXJ6aVBMa1ViY184ZjM4Y0ZfRkhzVkt5U2EtN1ptdU8yTnkyR1Q3enh1OEFTbW1QODBDcnVHS2NCaGo5N3VGak1qN1Y0a2VMWXA?oc=5",
+      "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60389957/%E8%A5%BF%E8%97%8F%E6%B3%A5%E7%9F%B3%E6%B5%81-%E7%8E%8B%E6%AF%85-%E6%8B%89%E8%84%AB%E7%B6%AD%E4%BA%9E%E5%A4%B1%E8%81%AF%E4%BA%BA%E6%95%B8%E7%82%BA%E6%AD%90%E6%B4%B2%E5%9C%8B%E5%AE%B6%E4%B8%AD%E6%9C%80%E5%A4%9A",
       "source_id": "hk01",
       "source_name": "香港01 HK01",
       "source_short": "HK01",
@@ -5893,33 +5895,35 @@
     {
       "id": "a8a934fadd1bd070",
       "title": "中國地震局與蘋果公司磋商 推進地震預警接入iOS系統",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMigwNBVV95cUxNbWptZV9wZERCQi1acG11LU9OSnZrRXdpVUxxYlNJMFRScXh1Ukk5VThKcHB4aDZfODVFb0R1MnY5Z2p3Nlg1NHBvOEFfdzRQdjBLcGZpV1NwN2kxVi05aTRzdXhVdjdib3FOdl8xYjBNaTh3MXlqdDFjMm54MWRKX3RfdVhHNF91eENvZGp0N3ZfZTNKZ2VZbmNGNHlVMmFkc082WU54TVZJWHJTeTQtSDgzSnppM2xEbFBoMmZGem1FOVlLdWFFRkd3WjZTTGZwMmE5RHJOVnVxbmRzTmlPVHRXMjkxdURTM1MwY2dxN1ltNU9McHVEUWFIaW1mQzlhS21JTDJsRjJMVFBhWS1iZTVhaHNjbm44Z1paRURrSG5tRVZSaWFsc1BLNGFsUmxKUTc2VHZ1SVpCYThUSmktUHFkUlR6RGRwaFVWR1FqSWU2RDFINWtWa25Ucy1TdzBPNUtrVHBFeVdrY0wxOWJfS3BrQWtYWWlRb1B3R1JnSVllTjA?oc=5",
+      "summary": "中國地震局9月14日在官網「公眾留言」欄目回覆網民建議時表示，中國地震台網中心正在與蘋果公司溝通，爭取盡早實現地震預警信息接入iOS系統。這已",
+      "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60389699/%E4%B8%AD%E5%9C%8B%E5%9C%B0%E9%9C%87%E5%B1%80%E8%88%87%E8%98%8B%E6%9E%9C%E5%85%AC%E5%8F%B8%E7%A3%8B%E5%95%86-%E6%8E%A8%E9%80%B2%E5%9C%B0%E9%9C%87%E9%A0%90%E8%AD%A6%E6%8E%A5%E5%85%A5ios%E7%B3%BB%E7%B5%B1",
       "source_id": "hk01",
       "source_name": "香港01 HK01",
       "source_short": "HK01",
       "group": "hk",
       "language": "ZH",
       "category": "earthquake",
-      "region": "中國內地 Mainland China",
+      "region": "甘肅 Gansu",
       "regions": [
-        "中國內地 Mainland China"
+        "甘肅 Gansu"
       ],
       "keywords": [
         "地震",
-        "中國"
+        "中國",
+        "甘肅"
       ],
       "severity": "normal",
       "is_priority": false,
       "priority_ids": [],
       "priority_labels": [],
-      "published_at": "2026-09-14T07:00:00+00:00"
+      "published_at": "2026-09-14T07:00:00+00:00",
+      "region_checked": true
     },
     {
       "id": "ed1ad74359f8e557",
       "title": "西藏尼泊爾泥石流｜尼男被困九天 靠飲泥水及唸真言支撐",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9qWkMtMmM4TXZVakswOERhNE9mNG1oTXJrdm81TWNfZ2hOczVQdnZYb2ZtZlFkZFZYNTQzUjVWeGQ0cnBmb1hWZ3lmOWJxaFp4a2c?oc=5",
+      "url": "https://www.am730.com.hk/article/1052845",
       "source_id": "am730",
       "source_name": "AM730",
       "source_short": "AM730",
@@ -5943,33 +5947,35 @@
     {
       "id": "f7029489ee3f1a91",
       "title": "China influencer exposed over fake US$150,000 flood gift; Red Cross finds only 15 cents",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPN2FRQ2JCbDZzVzB3RXh4amVMbTJ1VG5BNEpXc1ZBZG1ZN1JTal9lTU0zUGtFQmRJbWJfbTNLdVlzeXUtS1hHdnBYNTNMWkU0UEFQRTZXN1dDcWNaQ0d2YldWdkJoaENmR0pYWFJqU0NURVZiVXdWUUVyLS1NbHFvQ19yT1J1MExVam91Q3BNY19PNmJvNGRERklrZkZyQ09MMHpoLWdqN1pfakZvc1IzTE5CMTZJU2xjcGd5dHFsbENFekk1alNsMXlMRDk0U1YtNDZudnBZelF6Z29yNm90cUNNdU1IWTl0UVNsOG9wWXBTdmc00gH0AUFVX3lxTE9ZdXJKSjUxN2ZwNW1CSnRXQnpVQU5SZ3NqQURVWDFERHhCU1dCWWZWRjFqbDN2a3pDQ3N0Y3poRjE0Z0E3RENxUXU5TXBUMkhoRUpRaGlWM1lwOEtFek5Ja3hlRWdLSUljYWhudU40WUVySjNoRkZNVTlUTHBFOUZLdE1tSDIzeDZzUzFDLUE5dlZLUVNKbTFUazN3N3RmS0tKYlEyeDNwX040clZ3WlBmdHoxZERRMG5OdS1wSElncnBfYktCQ3ZoenpOU0E5NGxKWmdFWGVscFNzUTJRZVhYdnZNME1jVWtKbDV2NTA3YThudGI?oc=5",
+      "summary": "If proven to have exploited a public welfare event for self-promotion or falsified donation documents, influencer could face legal consequences.",
+      "url": "https://www.scmp.com/news/people-culture/trending-china/article/3367330/china-influencer-exposed-over-fake-us150000-flood-gift-red-cross-finds-only-15-cent-offers",
       "source_id": "scmp_china",
       "source_name": "SCMP (China)",
       "source_short": "SCMP",
       "group": "hk",
       "language": "EN",
       "category": "flood",
-      "region": "中國內地 Mainland China",
+      "region": "廣西 Guangxi",
       "regions": [
-        "中國內地 Mainland China"
+        "廣西 Guangxi"
       ],
       "keywords": [
         "flood",
-        "china"
+        "china",
+        "guangxi"
       ],
       "severity": "normal",
       "is_priority": false,
       "priority_ids": [],
       "priority_labels": [],
-      "published_at": "2026-09-13T07:00:00+00:00"
+      "published_at": "2026-09-13T07:00:00+00:00",
+      "region_checked": true
     },
     {
       "id": "9101356abbeb0127",
       "title": "豬堅強2.0｜陝西泥石流埋36天 瘦40KG戰勝死神求生記︱有片",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxNdlgzVlhIRi1zM3FoVWc0bmNVNG1LbVpzcWU1Q2p3enRud2FjblNrX1RRb181a2RibGt1aHlXVDFDaGNud09HSUhMNGVlUnEzX0xDcVlBRUc3TjgxVGoxdTJNeHFld19qcTVCeGRWd0oxWHpzQWRjckI2YzNaZ2JiOEF3amVPSjVMOFZvbTA4VWpmVGJINmhHUTBNTkt4OFBxUjdrcVZoR2Z1MUo4azh3VFBOUkQ3SHZvZmJSRl9zeVBEMHA0UlVqMlk2TUdtRWFFUTJ2MXlRaUs5Wm42RkhOM3dhUWlMYkFyYUtCel9rYzJNNjB0U1dBQ0F1RFFQdUl3NjRLSnllOEw2M0U4QXhLWnlEa1NRemxhXy05MlBVc3VfRFJwYzdvQnFsVmxqcEJ1SFVWWG5RZXJjV192MzJsMFNXV0JkT1JhRXQ4bW44RzYweW5XaEF1cmVKMA?oc=5",
+      "url": "https://www.stheadline.com/realtime-china/3613815/%E8%B1%AC%E5%A0%85%E5%BC%B720%E9%99%9D%E8%A5%BF%E6%B3%A5%E7%9F%B3%E6%B5%81%E5%9F%8B36%E5%A4%A9-%E7%98%A640KG%E6%88%B0%E5%8B%9D%E6%AD%BB%E7%A5%9E%E6%B1%82%E7%94%9F%E8%A8%98%E6%9C%89%E7%89%87",
       "source_id": "stheadline",
       "source_name": "星島頭條",
       "source_short": "星島",
@@ -5998,7 +6004,7 @@
       "id": "6be02607507dd051",
       "title": "江西遂川縣泥石流災害13人遇難 官方轉移逾18000人",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxQaGg0U2l4akpLTURIWHEyRUpkczNyTF9aNTBqZzNmVU1uMktYc2xPMk5yOTJVaERRWUJSenQ3NUFqYUYyNGFEaUNSbl92akdhTURTZHlZTFg0TXJING1tZ2RuaWdiRGF0RVJBbXk4WlRuNGtkSjFwSS1oMURtMzFWYUlxT3ZBVEI2ZUFrbE9oVDNiVFo2OFFzR21kWkZhdGhreExtVFNtdWNNX0E1T19EUWhWLXRmb1p4SDljSUszS1RFLXVvckl6VWo2SDhmQ1pXOE4zcUt4WTZUMmIwbDhiS2tvNE9NQ0M0Y3UyZk5tMWtVZmdUQzJLcjhhQ0w1RDltYmd1RG1aN25sdTJjN1VOM2RUQ1hyMng4N0tSdWJjQWNuNFUtNUdoVFhFVTFzNkZCOFRBOE92T0VmNjZOcUVobWE5VHo2TTRDWXFmY2ZLaG1HXzBVV3FVMUtCY1lqYkFENGlKUw?oc=5",
+      "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60388582/%E6%B1%9F%E8%A5%BF%E9%81%82%E5%B7%9D%E7%B8%A3%E6%B3%A5%E7%9F%B3%E6%B5%81%E7%81%BD%E5%AE%B313%E4%BA%BA%E9%81%87%E9%9B%A3-%E5%AE%98%E6%96%B9%E8%BD%89%E7%A7%BB%E9%80%BE18000%E4%BA%BA",
       "source_id": "hk01",
       "source_name": "香港01 HK01",
       "source_short": "HK01",
@@ -6027,7 +6033,7 @@
       "id": "d490e5584196812e",
       "title": "江西遂川山泥傾瀉 共造成13人遇難",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOLWk2WVpZYkpULWRVMkx3QTVIYk90THF2cjdnbHdVS3c3UkV2TkJFd2JLMjNETUMxU0hELW5XX0pZNWV3SnZicFhyVC1XcVdpdWpCbjExM0ttWW9GSlpkcUR1X21GTEhaTDQ4TGY2ME43eW9Mbk8xVEdUTE1uM3o4bFpmOVVsNTJYaDk1VnNjVnlFN3dNVi1iSmlVUHdWT2tLMkxTUlZxZGdCM3N3TS1MbF9HWEdSMEh3cHBWTjQxX3ptclBlTUVZaUVKZllKU1dRWDZoSXgzTUJ3bTN1S0t2NlMxSVVyT1NndVJ5LTFYcnZoWV8waFJ4Skdub2lMSUJ0cUR4YzlIeWpXTWs?oc=5",
+      "url": "https://www.stheadline.com/realtime-china/3611943/%E6%B1%9F%E8%A5%BF%E9%81%82%E5%B7%9D%E5%B1%B1%E6%B3%A5%E5%82%BE%E7%80%89-%E5%85%B1%E9%80%A0%E6%88%9013%E4%BA%BA%E9%81%87%E9%9B%A3",
       "source_id": "stheadline",
       "source_name": "星島頭條",
       "source_short": "星島",
@@ -6056,7 +6062,7 @@
       "id": "abcc32c05697f4e9",
       "title": "西藏泥石流｜失聯女警父母搜救現場帶走一罐土：遺憾沒能帶妳回家",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiyANBVV95cUxOV2pIN2Z4SVFJNUotSlRsSjJCOTMxeUFQcVdXalA5aGdnRTJiekp2Ql9ueGxUMGlaY2Q2Qi1ldG53dWhxTkZnRWRsOXJ6emtqUTlxX0taOU1uU2xGN1p4a0JKTTVfT0ZNdUdBb24wUUQ0SnktS29uRHBSaFQ3WHhmNHladWtKTEV3SnpsUVdXZGZlWVJzQmhDMndrOEluSEhSRFhiZDFHRG4xd1o1S294aHJOUFlUZnVsQnJ4ODFuZndsblN1cmVldzdUNHVEWnNodnptS2QyWnpIMmFJTi1aZkFyTDVhSkZmQ1NtTURmUF9tY2poYzRfcHJadzBGY2R2R25BbzU1Mm1QVlI4R1FCUmtfbjFFbE1RWV92WllNV1M3NDV5cUlfSlVVUmtBVlVfUlFTQU9OOGlYRWVkTVNwTFF2SUlxSVJmOG1rSm1HdUszdjJwZHNBYm9JOEVIeHhhYmplTUoxLW53R2RYOEZkSk5PWmR4UkVySXRkb0Vqc3pvZk5jQm5rMXhqMU84SDljUmhTNWlwdVdiSnpWNlo1ZnY0V3lhbWlhMl9fUThDcFZEQzgwSEoyU3BXbUU0QXhJUmJZbEluZHU?oc=5",
+      "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60387806/%E8%A5%BF%E8%97%8F%E6%B3%A5%E7%9F%B3%E6%B5%81-%E5%A4%B1%E8%81%AF%E5%A5%B3%E8%AD%A6%E7%88%B6%E6%AF%8D%E6%90%9C%E6%95%91%E7%8F%BE%E5%A0%B4%E5%B8%B6%E8%B5%B0%E4%B8%80%E7%BD%90%E5%9C%9F-%E9%81%BA%E6%86%BE%E6%B2%92%E8%83%BD%E5%B8%B6%E5%A6%B3%E5%9B%9E%E5%AE%B6",
       "source_id": "hk01",
       "source_name": "香港01 HK01",
       "source_short": "HK01",
@@ -6081,7 +6087,7 @@
       "id": "73d7add204e19f94",
       "title": "江西遂川泥石流災害已致12人遇難 仍有1人失聯",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxNc19rQXVuT19Da0JZN2xUSlpSN1VucUlzYlBPUDBpdU4yeVdyemxQUEJZd0M4c2RaWXU3YWdINUNiU2g1NEdEVU9fZVBieUlROGY4YXJyeENNQ0pYOEZhZjJ2X1RMUTRpZENkaWlUQWFsZlVMYnBtRXpocFRfNVNrdlp1RC1WbUR3UWJtU1kyN1ptQTg2Z2RfMnZVcldwTVF3VS1lZ2htYUpPWVdDNHBWRnN4U042Vm5wLWVyN1JPM3I0Y1RTQWxHTGI5WDhZeWowZ3UxOW10ZkFyZmxIUmJ5LXpYSzZsNTBraEc5Q1VKMG50OGNnQnctWXduT2UtenVoZWxJS1JZYm1xa05TZTFTOTF5M3dYUFBvZWQ1VzJQZ25xemZvVy1xVDJUREl0Z19SMThvUkMxSl9xNURsSGdKckZjQm9vSzNrQmg0czAxQUFBLVhXdVcweXdqbUlKUEE?oc=5",
+      "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60388092/%E6%B1%9F%E8%A5%BF%E9%81%82%E5%B7%9D%E6%B3%A5%E7%9F%B3%E6%B5%81%E7%81%BD%E5%AE%B3%E5%B7%B2%E8%87%B412%E4%BA%BA%E9%81%87%E9%9B%A3-%E4%BB%8D%E6%9C%891%E4%BA%BA%E5%A4%B1%E8%81%AF",
       "source_id": "hk01",
       "source_name": "香港01 HK01",
       "source_short": "HK01",
@@ -6110,7 +6116,7 @@
       "id": "0c176de666981f7b",
       "title": "江西遂川泥石流增至5人遇難 救援指揮部已初步定位失聯人員位置",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBjaEhXdUtDWHU5S19YOHh4Y0ljX0Zjc2FuQ2pZcWo2WDdXNHNuUFJDcElNOVNYMGRWUXRvTG0xOGFwSE1qT1ZVUllaMHFET1VQcXMtdGh4V2k3bENmazh6UjA2SDJ1LWlVclM2dkp2cw?oc=5",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1869256-20260908.htm",
       "source_id": "rthk_zh",
       "source_name": "RTHK 大中華",
       "source_short": "RTHK",
@@ -6139,7 +6145,7 @@
       "id": "b304798717b21d3a",
       "title": "中尼邊境泥石流｜中國第四批物資運抵加德滿都 尼泊爾遇難人數升至1357 (17:27) - 20260908 - 兩岸",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi8wNBVV95cUxOZFpyRk11WTRUY0lxMGZmVTJ3M0hPcmFBOFllZjJXUVJ1amlVS01NUXpUTmlOY2dON0hhQVY3MXZ2ZlhySmVPamctWXdsbU8zT0dZbWFfUE42ZG9icy1McE5vRmxNNzQxX1ZSSUNZMkF5SndpbVBzWFltWElyUGFXYlBjcGlJSHpfdlNmZGhzNWpXYWRpd19ickx4V1FGSzJLMWZqeUE2djZEN0d1cTVOMHNSMHU5aERRMmFaN2l4dGplQUNEdWVkdmJ1eGJaYXFHajNQaWhqWHdMUzhzVEZZZ3pqOXdSbHVDTjZ4bm5adWRXOWxhdlpSakZWSFZDSTZ2Y2JiVWNsYjNseU1uaXhPSmUwUm02VWc1U1JkenUyXzB2LU9Lck5CTktLSDZRbFp2Wm12cERNSFRDOEpVUTRPbVVmNnBHaDRLRmhZM1M3SHdMWExuTHN1OXpzdjlTcDU2dWJQUzNRbFpTY2V1dExmQU9YS21RVkhMUlJ6cnlYaUdWdWpXWjhaUDlQX2lfWTY1c3R6N3M4YmlKZHVaeFB0S3Nvb1ZYaHB1NjhCeF9rU0JPS2xZZ2lFYTBjQTN1LS13bHlFN3dLTFpOZE1FQk1pSHpoUy1SMXg2RmY3VnpON0gtU1dQTXM1TnNMb29fUXg4SWxV?oc=5",
+      "url": "https://news.mingpao.com/ins/%E5%85%A9%E5%B2%B8/article/20260908/s00004/1788858518203/%E4%B8%AD%E5%B0%BC%E9%82%8A%E5%A2%83%E6%B3%A5%E7%9F%B3%E6%B5%81-%E4%B8%AD%E5%9C%8B%E7%AC%AC%E5%9B%9B%E6%89%B9%E7%89%A9%E8%B3%87%E9%81%8B%E6%8A%B5%E5%8A%A0%E5%BE%B7%E6%BB%BF%E9%83%BD-%E5%B0%BC%E6%B3%8A%E7%88%BE%E9%81%87%E9%9B%A3%E4%BA%BA%E6%95%B8%E5%8D%87%E8%87%B31357",
       "source_id": "mingpao",
       "source_name": "明報 Ming Pao",
       "source_short": "明報",
@@ -6158,38 +6164,47 @@
       "is_priority": false,
       "priority_ids": [],
       "priority_labels": [],
-      "published_at": "2026-09-08T07:00:00+00:00"
+      "published_at": "2026-09-08T07:00:00+00:00",
+      "region_checked": true
     },
     {
       "id": "a1d3165a24155596",
       "title": "Weather tracker: Typhoon Saudel causes mass evacuations in south-east China",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNV0VfcFBSVFY1cTNnVGJRdWNsRExCNW1COXlLanFnVEtUUXRUS2E5aE1sUG5vU05QM2UzTzJlR2dHRklHeVZqMXd6eFZUNFNpQmx1aE12UXdzS3VDd0N3cXYxMUtMajNmYkpoU010OWdyaHFKQXNaVjVnQlA5NlJ4Z1JEQ20yY1pkZUZmMzllRDFCY2daNFgxQzFUYjdkc0ZEbFFXTDRrSUc3Nk90T0Zn?oc=5",
+      "summary": "Torrential rain causes widespread damage; while north-west South Africa hit by thunderstorms and central-southern US faces oppressive heat",
+      "url": "https://www.theguardian.com/world/2026/sep/07/typhoon-saudel-mass-evacuations-south-east-china-weather-tracker",
       "source_id": "guardian_china",
       "source_name": "The Guardian (China)",
       "source_short": "Guardian",
       "group": "international",
       "language": "EN",
       "category": "typhoon",
-      "region": "中國內地 Mainland China",
+      "region": "福建 Fujian",
       "regions": [
-        "中國內地 Mainland China"
+        "福建 Fujian",
+        "浙江 Zhejiang"
       ],
       "keywords": [
         "typhoon",
-        "china"
+        "china",
+        "fujian",
+        "zhejiang"
       ],
       "severity": "normal",
-      "is_priority": false,
-      "priority_ids": [],
-      "priority_labels": [],
-      "published_at": "2026-09-07T07:00:00+00:00"
+      "is_priority": true,
+      "priority_ids": [
+        "jiangxi"
+      ],
+      "priority_labels": [
+        "江西"
+      ],
+      "published_at": "2026-09-07T07:00:00+00:00",
+      "region_checked": true
     },
     {
       "id": "52a64ca64e21cf42",
       "title": "沙德爾環流襲福建 莆田百年「八卦村」難擋洪水 古建築成片倒塌",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiswNBVV95cUxQdW1XX1JMVUhOLUNOOG96b19uY1ZYTFM1aDV6RUVGcERFcTNWTnRkaFdiTnlTWEdBeTFWLWotc2ZFNERlekhYelBiYTVxSzFjVDBWV1YwM1RyRTRqb0JDMkxUUXdqMmd0MUF4Y0hXS1pMZkdHM2RpREpSdHd4aGpld2VVVjNWMW9EM1hFZEl5ZjZWUlVzUkN6TmFEaWFVSkZ4VmEyYm5zNllPY1RBZ1VaeUFWdGZ1em5RZjJzR3BPcjZ4V2JnQ2FjSmhPeUhRb09ndS1FRmRPeEprWi0yR2ZpN3N3T1RWRGJBQ1IwUmttUmZxUEFxcGZyOTRsY0E4RVFmUTVQdUtJbnU4WEl5M3g1d2dxSTFsRXVtYW1PQl9GeTFSRjRXOXFneHBwd2FhMFNieHZHSlBQU3haTlkwRTlTMV8xcFNvVE5oSldBSGVUTGE4SmRMLVdrRjloa2RtZDF3c2g3MGRtRl84Vml6WE9VWDhXWUVaVXdwVy1xeW5nY2gzSlNIN1B2bnY5bWlDSVA3cG1nVktxV2xmYVlYSTc3SGhxRXhoUnNoalZMZUdoZElEcGM?oc=5",
+      "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60387485/%E6%B2%99%E5%BE%B7%E7%88%BE%E7%92%B0%E6%B5%81%E8%A5%B2%E7%A6%8F%E5%BB%BA-%E8%8E%86%E7%94%B0%E7%99%BE%E5%B9%B4-%E5%85%AB%E5%8D%A6%E6%9D%91-%E9%9B%A3%E6%93%8B%E6%B4%AA%E6%B0%B4-%E5%8F%A4%E5%BB%BA%E7%AF%89%E6%88%90%E7%89%87%E5%80%92%E5%A1%8C",
       "source_id": "hk01",
       "source_name": "香港01 HK01",
       "source_short": "HK01",
@@ -6214,7 +6229,7 @@
       "id": "5babf9979a14efbf",
       "title": "福建「白茶第一鎮」水災 茶商庫存泡湯忍痛放火銷毀",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5zU0F3bW9GWDdQNkl1bFduR1FHMVcwRE5Bb1p4a3JDM2M3NTVvNTFmQzJiZVFmWm1BbTVHZjdnQmhMQ2NiQ0R2UkphN0RNTzJtaVhhU2dLQlA3YkxNYnNkWEFSbUdESWc5a3dVVQ?oc=5",
+      "url": "https://news.now.com/home/international/player?newsId=661479",
       "source_id": "now_news",
       "source_name": "Now 新聞",
       "source_short": "Now",
@@ -6239,7 +6254,7 @@
       "id": "a6e02c67a41d855a",
       "title": "西藏泥石流｜外交部：邀請CNN、路透等8家境外媒體進入受災核心區",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiqwNBVV95cUxNbG1yU2xOVWswZVN2Vk9nRVpFbTZlR3RSdWZmVnE2dHZmYy1kNUhIMlNJUHBBYUtud01YdG5WOTlqQThvV05IU0J1TjF3bURWUHF3VTNDMGg3Z2lhejBhM0dLQy03bmpucHBPVGlYekxmMFp3VElhREhKRk1nc3dNaVk5Mmc0ZlBmUm4ya0FqRWU2aktjNXNSc211bHkxSUhqSWljUVdEU3ZKLW13eU5uUWVUUWR1NlJEN0VfMFVOeWdWUDRRVkJweDVucWY2TEpKY3BFTXQyc1lkdzdlZFNLc3R1V1BKcU9STFJ4WWJWc3RlNjdGME1XcDFzd0RQaXZxcXQ4UjA1WFFhVm5WSE8zVF9GbkNrdndDSzVHOVNuUzNvQVdIVWdqUlM0RktkZjVCdGlRYmctU2xNWUdWay1sVWRRWDYyS1JfZ25xQTl2eGF5MkIxS201d1duZnU4N0x6U2U0NnhSNkR2eTBCUGtUUlVVRExHdmtIaG5oczgwZ1Y5Q1ppbTNoU1Q0Tl9UamRNMkFaaWt6M3BzTEVOaXRxbHgtdFR0V2x2akw0?oc=5",
+      "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60387624/%E8%A5%BF%E8%97%8F%E6%B3%A5%E7%9F%B3%E6%B5%81-%E5%A4%96%E4%BA%A4%E9%83%A8-%E9%82%80%E8%AB%8Bcnn-%E8%B7%AF%E9%80%8F%E7%AD%898%E5%AE%B6%E5%A2%83%E5%A4%96%E5%AA%92%E9%AB%94%E9%80%B2%E5%85%A5%E5%8F%97%E7%81%BD%E6%A0%B8%E5%BF%83%E5%8D%80",
       "source_id": "hk01",
       "source_name": "香港01 HK01",
       "source_short": "HK01",
@@ -6264,7 +6279,7 @@
       "id": "4f2d742839b0ba3d",
       "title": "西藏泥石流｜官方開展遇難者身份識別工作 研口岸功能恢復等事宜",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiyANBVV95cUxPeTNFWng2N2g5cEF2ZG51cURESjJaaWluV1FETzNnelJwRTBCQWg0RGdERnBfTEJDY1A5TEVyX3ljTkhfQkp2NGxURVdVRWZJOWNWUVp0ZXVkVThBX29zaHRaVnFxUVA1N1FSR1BjcGRvd3VvOGM5ZDZ1OXlMSFVMTWVnVHVoUHRTU2lqaThSNVZ0S1NSVndyWWIzcVpHSmdhNGVLcm43aUtXZGdXYUR3QW5QN3lrTDV0WHpNdFl6Vm5PSnFzaVVsd2hvNkpYQ1hxZ2hVeVNuSTlEWmtLelFWd2swU3lhU0xOcEY4b04tME5uZUYyaG53SjRyTzF5djFDRzd4ZWNYVTZ2aU9yemZkUzdUcFd0VTBEY2tXT1otUVo2YkRNd0Jodl9IcTRESFZMY1lNSFVhcEhYTzlnWXJBNFBnaExIZml4dDhaYnlydHAxREhwdmRHM2lBVU92b2RhdmFvRFlBODRaWGYxeW5GOTN6LWpMMmxUVlhpSTM3aWZpSEdGWG9GVF9aS1lONnp4bW1QT1hTOE9YdmxEY2pnZmlNSV9qem1kZEpSdTF4eDFyVkdrMk5vODFOOVp5QlRqQzNJd1FRSkQ?oc=5",
+      "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60387443/%E8%A5%BF%E8%97%8F%E6%B3%A5%E7%9F%B3%E6%B5%81-%E5%AE%98%E6%96%B9%E9%96%8B%E5%B1%95%E9%81%87%E9%9B%A3%E8%80%85%E8%BA%AB%E4%BB%BD%E8%AD%98%E5%88%A5%E5%B7%A5%E4%BD%9C-%E7%A0%94%E5%8F%A3%E5%B2%B8%E5%8A%9F%E8%83%BD%E6%81%A2%E5%BE%A9%E7%AD%89%E4%BA%8B%E5%AE%9C",
       "source_id": "hk01",
       "source_name": "香港01 HK01",
       "source_short": "HK01",
@@ -6289,7 +6304,7 @@
       "id": "eacbfcdcf0def57f",
       "title": "西藏泥石流｜中方率境外記者赴災區 已就261外籍失蹤者通報各國",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMitANBVV95cUxPQkEwdF9ncHhvYThMZjhUSHl1WU13VVhxVEx5TWpPdGpCS2ZicjJ6c1IzRzVqWUZNazBreVlLN3FIUUJLWl9iMmRxNVh1Y3ZOODQ4R0dGRklBLVMxakZFUmxjb21uYWpjSUI3REpkZzFQbml0aDl2Ri1vSTlGanVscmRCQ05Ed1IwLUZEaEJrLTVGMTdxWU9aUHZ1ZDBLdzJvMVEtdXIzX2ZLUWs3N2JqNFBHNEVNZUNDVWZ3WjZhY1Z3QlJ2blU5VlBIemRERnNMcUdMWVZNQU1FQjJYeVp5eWRGVmU0NFc4ampGNG5TcmliNWxXLUhSdVYwYnhYRjBnaUptQ3lVQ3RjOU5Ic01aQWR2U0tUT1dwLTZ0TVdBRWd1NW5tZFBZS2FyTzZLX1p4M0cySW5Fd3NzOFJKU0JiSGtjTUgxbDVrT0xtT0g5YkdNXzZTUXc1amRCT3dYd2JtSWNId05Nd1JJOGx3LXZyRzIwYnhhSVVoRUVOZUhrNkk4X1RlTjNCblMtZ3NPc3dwTk9DSUVXSmFWM1d2UFlBcnBpbkFtSzhTRm9LS3MzbDBWb1Zw?oc=5",
+      "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60387406/%E8%A5%BF%E8%97%8F%E6%B3%A5%E7%9F%B3%E6%B5%81-%E4%B8%AD%E6%96%B9%E7%8E%87%E5%A2%83%E5%A4%96%E8%A8%98%E8%80%85%E8%B5%B4%E7%81%BD%E5%8D%80-%E5%B7%B2%E5%B0%B1261%E5%A4%96%E7%B1%8D%E5%A4%B1%E8%B9%A4%E8%80%85%E9%80%9A%E5%A0%B1%E5%90%84%E5%9C%8B",
       "source_id": "hk01",
       "source_name": "香港01 HK01",
       "source_short": "HK01",
@@ -6315,7 +6330,7 @@
       "id": "5647e265a7282d54",
       "title": "西藏吉隆泥石流261名外籍失聯者 中方及時通報相關國駐華使館",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBkZHJfSGFRby0zOTFBQ1plaVJPQVpmYWpXVFhpcEFuX3ZwQUNSYWg0ZG41MmkzSjlwNjBIQjJna3ZjY2d6dE1sRHhSQ2s3WGhYYWVqOG5sVDFhM0MwdFlXRl9Id0Q5aHdsRXVUb3ZQWQ?oc=5",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1869047-20260907.htm",
       "source_id": "rthk_zh",
       "source_name": "RTHK 大中華",
       "source_short": "RTHK",
@@ -6340,7 +6355,7 @@
       "id": "c49be3bbd33d9d62",
       "title": "西藏吉隆泥石流災害目前已確認部分遇難人員身份",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBkOG8zNmxmdnVuR1k3dWRjaUg4TlAycDBacGl2QjdkLTVWWDVZY2w4Yjl0Nl9oM1ZtOU96c25nY24yTkNOSkxLbTQzZVdBc0d2Q3lrdHBPVzJVR3EtUGQ3and2bTRSaDJHNldaZ2FKVQ?oc=5",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1869107-20260907.htm",
       "source_id": "rthk_zh",
       "source_name": "RTHK 大中華",
       "source_short": "RTHK",
@@ -6365,7 +6380,7 @@
       "id": "960fdbb9f48a4ffe",
       "title": "江西山泥傾瀉增至4死9失蹤 當局疏散169人 (10:20) - 20260907 - 兩岸",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxOaVNlOWRqRjdkNEtUcXRNVk1iVTVNMEhUZGp3cnZZOHcwQ3hHVEo2VmNEYnRqOHFfdGZCSHp3N1JlSVJFakFpQXg1X1lzMlQ2b1RTZ1hlcWdFMi1uS21MX1BuQjVvaU5ydmhvWEJSbHdnQUhmd1JsaDN3QVFpNFhPdnVzZ1hOSTlnbHdRci1VYnpMamhLUXprSUhHSmdYS2RoaUhVU3UxMlZZRy14cjRCWWhOYWdBZHIzSW5rRFZfZ195SHlsQW9ONXk3YklpdUlNa1QtRUtXZldiejdWdDNJaHFpazZOa1BFME5ybW1xdVNob1RFdGZLV2FyczcyNW9uWVhMZ0YwSHVsV0lvVTRmU2RXNkFTQnBuOHU1OVNQdDVPdmxwU1F3NVlqanR0S2VVWk4weFBVNkxibXVDWEdBRUU0bDRqc0Q2SHZDQ3NyTXRPc1RrTC0w?oc=5",
+      "url": "https://news.mingpao.com/ins/%E5%85%A9%E5%B2%B8/article/20260907/s00004/1788746625252/%E6%B1%9F%E8%A5%BF%E5%B1%B1%E6%B3%A5%E5%82%BE%E7%80%89%E5%A2%9E%E8%87%B34%E6%AD%BB9%E5%A4%B1%E8%B9%A4-%E7%95%B6%E5%B1%80%E7%96%8F%E6%95%A3169%E4%BA%BA",
       "source_id": "mingpao",
       "source_name": "明報 Ming Pao",
       "source_short": "明報",
@@ -6394,7 +6409,7 @@
       "id": "85c8e7e572215e55",
       "title": "西藏尼泊爾泥石流｜西藏增至43人遇難519人失聯 將研吉隆口岸功能恢復等事宜",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8xdDVKNjZfd000enAzazZRVW1FNzJ3YXVMTWlZVm12S3hHVGJOOXFkeXFRb2RLSFBLaEh3cW5CZDJROXdkbzlNZDl3ZURNN01nLXc?oc=5",
+      "url": "https://www.am730.com.hk/article/1051635",
       "source_id": "am730",
       "source_name": "AM730",
       "source_short": "AM730",
@@ -6419,7 +6434,7 @@
       "id": "08678516d4d588ad",
       "title": "At flood-destroyed border, China teams scour ruins of once-busy port",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbndid2VJNko4cVpiOGlLdFlhX0JEN0trbG1oWjh0cTlsdml4SVF1TWNtTFY0Vlp2ckhTb2JOR3NaZ0hoTThOeG9JRWlTVVd3djNKRFpwWnk3eGxEYTM5bkVKSmloRm4wQnptWUlyTGE3a1FpOEpyQ1pRbFFSX2V2VE5iN2ZTN2EyRzdwaUh0R0d4cFI3NFMyWjhSNTJWOGQ2RnVsM2FZcmtIZmNzQXpCUk9vblhPOUw4WXNBd1V5LTI?oc=5",
+      "url": "https://www.reuters.com/world/china/flood-destroyed-china-nepal-border-no-sign-once-busy-port-reuters-witnesses-2026-09-06/",
       "source_id": "reuters",
       "source_name": "Reuters",
       "source_short": "Reuters",
@@ -6438,13 +6453,14 @@
       "is_priority": false,
       "priority_ids": [],
       "priority_labels": [],
-      "published_at": "2026-09-06T07:00:00+00:00"
+      "published_at": "2026-09-06T07:00:00+00:00",
+      "region_checked": true
     },
     {
       "id": "c4cde21810fada8d",
       "title": "Reuters sees first-hand the flood devastated China-Nepal border",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0zX0ZyWGRRVVA1NnBvUkRxc0dBZ1IxMy1HLVhmWjE3SDctcGxYRW9fdWY4b0Vvb002ZG1hb3l0N0tlU2FfMGExM2JlM2NMZWFid0psQjhBNThTVC1CNjVyQmtFMjNucjA?oc=5",
+      "url": "https://www.reuters.com/video/watch/idRW064106092026RP1/",
       "source_id": "reuters",
       "source_name": "Reuters",
       "source_short": "Reuters",
@@ -6463,38 +6479,41 @@
       "is_priority": false,
       "priority_ids": [],
       "priority_labels": [],
-      "published_at": "2026-09-06T07:00:00+00:00"
+      "published_at": "2026-09-06T07:00:00+00:00",
+      "region_checked": true
     },
     {
       "id": "2b95896591058022",
       "title": "World’s most powerful lightning-chasing satellite joins China-Nepal flood relief",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQWHZOVmQyRzlmNGh2QkZ4TDF1T0pwNlVzWjQ4d2x4eFJnT3ZOODc1NDNaQVRZOHJTbU5YUlZwWVk1VHl1LTdvV1o3SmVGRFJfMWxvZ3FreFZXR2QxUjV3SVV1dmFvb3N1dDA4aW5LR3pjQVpMTlk1UlRMNEx5QnBsckNzM2g1cTMyeE5zMzQ0MWdYZVY2eFcwZDBHX0VOYjQ1QVkwLVQ2WS1ac09wWWtCbG9pREtLdXlEYmtVVmtMQWdwWlBlRE53MzB3Q0NhUlUwd09VSXNlTm1nc2PSAdsBQVVfeXFMUHRvZktkSDVmVzNBTC1yblUyQUhoWF9DS3dWelhyY2dGVTBJaGlPZkxMNWhYT0FTZlJSUnBPRTBtcDkteGgyZERlOUJlTFpsdGVEQkxSdFNEUW9GLUFydFNQb3I1SUJvaVVLWTZya1VDcFVmYWdoQnNzdjl0cDBNZTF0NnF2YkRHQTBOZ3RIckl4bkdoX0w2S1R1U3BQVHhmcFY4blZCa3o0OFlSbFA0Rl9kcDRkRmhJY3d5QjFpVHpTUUNqNkJPR2tBUFZQQVlZWHlWZEVvQlVxT1Fr?oc=5",
+      "summary": "The Fengyun-4C’s storm-tracking abilities could provide vital early warnings about extreme weather events during the rescue operation.",
+      "url": "https://www.scmp.com/news/china/science/article/3366535/worlds-most-powerful-lightning-chasing-satellite-joins-china-nepal-flood-relief-efforts",
       "source_id": "scmp_china",
       "source_name": "SCMP (China)",
       "source_short": "SCMP",
       "group": "hk",
       "language": "EN",
       "category": "flood",
-      "region": "中國內地 Mainland China",
+      "region": "北京 Beijing",
       "regions": [
-        "中國內地 Mainland China"
+        "北京 Beijing"
       ],
       "keywords": [
         "flood",
-        "china"
+        "china",
+        "beijing"
       ],
       "severity": "normal",
       "is_priority": false,
       "priority_ids": [],
       "priority_labels": [],
-      "published_at": "2026-09-06T07:00:00+00:00"
+      "published_at": "2026-09-06T07:00:00+00:00",
+      "region_checked": true
     },
     {
       "id": "4e438b1f41d92662",
       "title": "01觀點｜西藏泥石流敲生死警鐘 氣候變暖亟需治理反思",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxPUVQ4YXE0VktrNmRfVnk3Z1lwOGRCeWotaFdMN193STVMdjBlYnpwQ29YTTNFbXRNMTZfLWZONDJwVjREY19KanpGQWFTZGU1aDdyMFh3VDI0aUVjaGctTGV0SmRCdW9BM3hxbjdGVHhYWl9NMUR0Vmx6dV82NFFfSkVZUHBvQXE5WnpxSkhyWkVZSmUxLV9IVVNJZjkxOWllQmlaOUdhZVZONXNydGJVSDV0dVJyN05wWnJPYlZOT0pkSU9MeHZpUFRBSTNLeERuc0VfdnAzekJzOEgyUFpQWTBHRzZJN2VlZnA5SkRicTlsLWhUUFNDWXZsUFBqOEViZlhiSGNGY2gyZ0Y1OXVrZHc0WGwwOURoUnRuVGxiMUJuMXBhc0k4Wm1nVEk3QXMxRkhiejR1RUVGSFozQU9KeWxqd094X1NLRkhPZk9ibW9SSXctTUx6eHV1eHpxemtoUUxFZlZNaUR5X0ctc1ZNTFd4U1BKUQ?oc=5",
+      "url": "https://www.hk01.com/01%E8%A7%80%E9%BB%9E/60385387/%E8%A5%BF%E8%97%8F%E6%B3%A5%E7%9F%B3%E6%B5%81%E7%81%BD%E9%9B%A3%E5%86%8D%E6%95%B2%E8%AD%A6%E9%90%98-%E6%B0%A3%E5%80%99%E8%AE%8A%E6%9A%96%E4%BA%9F%E9%9C%80%E5%85%A8%E7%90%83%E6%B2%BB%E7%90%86%E5%8F%8D%E6%80%9D",
       "source_id": "hk01",
       "source_name": "香港01 HK01",
       "source_short": "HK01",
@@ -6519,7 +6538,7 @@
       "id": "2032eeb66dad14fa",
       "title": "西藏泥石流｜事發逾10日已致43人遇難 仍有519人失聯 2人獲救",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMijANBVV95cUxNaEpZVEJlMTdaWnFhVVZ3cDljY0ppcE5EVWg1bmVCVDhyUW1hYmJEc2pER2pQTFI0QVBYc2ozVkNGQVA2eWtBZFBrTmRVUGNsS0w3czFFN1RBVW03MGxQRURHejVYeEJlTFpXVjZsOVVCVVEtNU1kcUg0MkM3c2JTZ19YcFZVMVk3endaV1ZudGlmcThaaTMwdmFCTWlyYV9pOFp3RDFiblJ2T2NDbzJBNndVaTYyTFdNUGZxVzJxcUdtSUVlV1pCb05oY0I1elhBMkdxQzhMQ0Njd0dQd1M5V0lNbnlUUHpkcjZyYUFTV0RPZi1WbWpFakZjWGFhZjlyNTdwaXpON2p4NTFiTFBWLTFlY2d5UGRQbk1Uc1U4VEJUQ0x4Njd2Q3lPQkVHVk9VbnByYWg0WUVaLWQxaV96V2t1aWdhTE5Ia3VwV2xrN0ZUSWQ2WVdhZDB4TldfR08yNG0zdXkyS1VBaU11SGlhaDBfYUkzSjVJekRLWXEwQ040Q1hvcHExdno0Qm8?oc=5",
+      "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60387333/%E8%A5%BF%E8%97%8F%E6%B3%A5%E7%9F%B3%E6%B5%81-%E4%BA%8B%E7%99%BC%E9%80%BE10%E6%97%A5%E5%B7%B2%E8%87%B443%E4%BA%BA%E9%81%87%E9%9B%A3-%E4%BB%8D%E6%9C%89519%E4%BA%BA%E5%A4%B1%E8%81%AF-2%E4%BA%BA%E7%8D%B2%E6%95%91",
       "source_id": "hk01",
       "source_name": "香港01 HK01",
       "source_short": "HK01",
@@ -6544,7 +6563,7 @@
       "id": "425e8f2d12b81101",
       "title": "江西遂川泥石流災害已致3死9失聯 當地村民：今年天氣太反常",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMipwNBVV95cUxPTHpZRFRuWEEzWnRUZU0wcTdKQ3pUclZrV1ZFX01WVDhmeUtNZ1VTbFFCcDNCYU93OFdOLWNoYUxzNlFqY3BHVUtvdG1LcFJuMmpBRHU1dlVBbWh0R0lDRXRiWWplcGhlUWg3d3otcjhxalU0bUw4VDV3YjVvTjZPUGl4VFg0SlpDSDQwYWNfQ240b3A2b0VqTkZCX2JFNDNTTkRqdkFzZ1BuLVM2SGFGNzJwbmNTTkRKek1EUjMyMUxZTlJRTlFWRlRhUW1xNEhmRy1NVjlabmdFZzZPOUJva1FDY3M2TTVMWm5WSnhiTlZ5cXp5bE16d2c3bG0wTF9pY05DT01BNkhxVnZ3WGV4MFZlbHktNnZkbkxhSDJGVGYyR1FtdEdua1FHTHBLODdibkpWYXpQY2h5Tm9OOFZWRFh5aXA5cjB6d2NnYURzV1djMWxiVXVLbV9xckhsZHJhU1JrdGFJYzdhMkZ6aEN6WDJ2R2FkdGlLVmhYM0xXYkJqY1ZpaTR1MlNMMFJ6ME4wN204Q1M4SUQ3enFKQ2FRbjZHbGV0Z2c?oc=5",
+      "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60387250/%E6%B1%9F%E8%A5%BF%E9%81%82%E5%B7%9D%E6%B3%A5%E7%9F%B3%E6%B5%81%E7%81%BD%E5%AE%B3%E5%B7%B2%E8%87%B43%E6%AD%BB9%E5%A4%B1%E8%81%AF-%E7%95%B6%E5%9C%B0%E6%9D%91%E6%B0%91-%E4%BB%8A%E5%B9%B4%E5%A4%A9%E6%B0%A3%E5%A4%AA%E5%8F%8D%E5%B8%B8",
       "source_id": "hk01",
       "source_name": "香港01 HK01",
       "source_short": "HK01",
@@ -6573,7 +6592,7 @@
       "id": "a43f6a05452a50ef",
       "title": "江西泥石流災害安全轉移39人 村內道路基本恢復及通信已搶通",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5pWWY4REl1YWRSUmQ3dERRY0RKOEY0LWx0WW5hVGRIeXl3a0JWbG12MTFscjR2bDlWZ1lkVWw4ajc3czdtcWdLS052NFJ6UGFSMnhVbXNFWkQ4OTlYVzAwQzB4bm1ISUl4ekhyQ1Rjbw?oc=5",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1868970-20260906.htm",
       "source_id": "rthk_zh",
       "source_name": "RTHK 大中華",
       "source_short": "RTHK",
@@ -6602,7 +6621,7 @@
       "id": "b9cf91172dd32d1d",
       "title": "中尼邊境泥石流｜西藏日喀則：將深入研究恢復吉隆口岸 (22:12) - 20260906 - 兩岸",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxNejhkLTFheUt6eDJvSTd6d0U4dC05YnNVeDUtbUE0NkRKYVdDWHQtdXMzTW85c1RzeWU3WWJqTXJRbEQ1cjlxMHhBOVlFNWxTLW5CUzVNeDNzZ3lDYUpFZVJPWE5ac3hPbWIyMklDRV9la3NBSzBtVl9TWGo0LUhVZlNUTXV4WTlJN01vRjYtN1JIUGFhdUgtODJGRmc2UmVBbDVEZ085S0c4ODlVN2lScm9LV3c2c0VrSjNNOE56Yng0LXBnTkdtdXpTanBrQmxob1ZSX1BGbF9VTmVvN21yR1ViX0hlZlhsWWZLalZ0a3VQcjdrdnZjclhXX0ZwQ1hubjZfSm5mdjRyYm5pbzJ3ZUdoLWtPd0JtZ1Ewb1FyaU1zR010ZVNFZVlzZU9KOU9QRVprQmUzRWRQX015M0NQVFVJWUE2cXVxYWpHckwtNWk4Z3RtSlZfUS11VFZCZDYxWFRaa2tSQW5SZWd0SnlPR2JPaE1XeEd0QnJiT0djY05oRElKSW5DRlBQNjJEZ0FFcHdxNE1hbXNTSWlncGZJMEUwZ2VvZw?oc=5",
+      "url": "https://news.mingpao.com/ins/%E5%85%A9%E5%B2%B8/article/20260906/s00004/1788704233317/%E4%B8%AD%E5%B0%BC%E9%82%8A%E5%A2%83%E6%B3%A5%E7%9F%B3%E6%B5%81-%E8%A5%BF%E8%97%8F%E6%97%A5%E5%96%80%E5%89%87-%E5%B0%87%E6%B7%B1%E5%85%A5%E7%A0%94%E7%A9%B6%E6%81%A2%E5%BE%A9%E5%90%89%E9%9A%86%E5%8F%A3%E5%B2%B8",
       "source_id": "mingpao",
       "source_name": "明報 Ming Pao",
       "source_short": "明報",
@@ -6628,7 +6647,7 @@
       "id": "2e26d14de049d895",
       "title": "江西省遂川縣泥石流增至2死10人失聯",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9uLThrenoxZjVneThBT0RqNXNKY25fVl9XY3FmT1ZGNnRaVnRKNkdKSHg0VkpXc3IyY0xhRkNYbWw1LWtKU2xwMjF1Y1daa3NGbWpfU01CU3p1N25mOEJUVkdwQUtBWDgySzlZLTNORQ?oc=5",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1868992-20260906.htm",
       "source_id": "rthk_zh",
       "source_name": "RTHK 大中華",
       "source_short": "RTHK",
@@ -6657,7 +6676,7 @@
       "id": "ffd3a51d0110a0aa",
       "title": "西藏泥石流｜吉隆縣增至43死 519人失聯",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOTFB2TTlTRkl6d2o4Y2EyWGMtQVFiSjlfUnpfeU84Zk9tR0JOU0hxdTF2cF9YaU1wb3NLM0ZtcEN2QWRfRkFWWmtBSDlUQnJMbzNIOHVhOGtxcGtzazI3V1l3YU9BRUtad09oSU9pNF9oc2FJam5IS3NrMzRFdGRWaGFxTGMtWEZ4SHNVQkd2TnQwSTBJY3E4aThobUs2M0ZhRWlpeVctX3N0djhTN3dINU1BVWNCNWNmV2V6RHNyel9kSzZ0bnppQkZtRTBQZUtyLXBmLV9GbnF1NVNtUnltSHh0MERyVEN2emtOM09mdlBwV1FrS3BiRGlJdmxUVzBQOXJZaWdGVTllN1FtOC1B?oc=5",
+      "url": "https://www.stheadline.com/realtime-china/3612256/%E8%A5%BF%E8%97%8F%E6%B3%A5%E7%9F%B3%E6%B5%81%E5%90%89%E9%9A%86%E7%B8%A3%E5%A2%9E%E8%87%B343%E6%AD%BB-519%E4%BA%BA%E5%A4%B1%E8%81%AF",
       "source_id": "stheadline",
       "source_name": "星島頭條",
       "source_short": "星島",
@@ -6682,7 +6701,7 @@
       "id": "6971cb035a97cc26",
       "title": "Mudslide death toll in China rises to 3 after heavy rain from Typhoon Saudel",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOVpyaDNfV19hU2RZQmFybGg2TjRaVjJHUll1b1F6bkdRZzhvOHczcHBfOFowbjFEcWo1aWw1aVhHVDQ4bGpUeGFSZ28wTk45NTVmbl9QQnBPUnMzSEMtdC1XSjZHNHY0R1llaDNhS2RtbU1MZXp5NnZyc0dGNUtkU0JPR0hFZ0NIU3ZmS043OWVEdjd4N3FLZ2F4ckItMkF0bXF6VFFIaGE?oc=5",
+      "url": "https://apnews.com/article/china-mudslide-jiang-xi-deaths-saudel-typhoon-8e302d3fae97f3b0c2f74dca908039ec",
       "source_id": "ap",
       "source_name": "AP News",
       "source_short": "AP",
@@ -6703,13 +6722,14 @@
       "is_priority": false,
       "priority_ids": [],
       "priority_labels": [],
-      "published_at": "2026-09-06T07:00:00+00:00"
+      "published_at": "2026-09-06T07:00:00+00:00",
+      "region_checked": true
     },
     {
       "id": "fd79e260da8470d1",
       "title": "Nepal flood survivor’s family in China relieved after days of anxious waiting",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbjlaLXBxbVRNZVJ3dFRxZWxMSk9BbGdDQ0VRVEJGd1g4U1Z0aW1QQjhXVEUtMjFCVDNHQWJ4T1NEa0FjWHMxWU1ndXkwNTkwd1dLZzBoaE5NT0V5WnEzNFR4ZmN1aDlzdlhsZ1NXRlRTaWFxdDVsUFlRTndKNWJnaTZBYWZLMzV2eUFXbTRUZHV1SHdSblhQV0hWSmU0Y19MYnFFVg?oc=5",
+      "url": "https://apnews.com/article/nepal-floods-chinese-man-lu-rescued-family-7096a95447c25b9f49655acd7ac673e4",
       "source_id": "ap",
       "source_name": "AP News",
       "source_short": "AP",
@@ -6728,13 +6748,14 @@
       "is_priority": false,
       "priority_ids": [],
       "priority_labels": [],
-      "published_at": "2026-09-06T07:00:00+00:00"
+      "published_at": "2026-09-06T07:00:00+00:00",
+      "region_checked": true
     },
     {
       "id": "c58f99b457925b0e",
       "title": "Chinese national rescued from Nepal tunnel 10 days after flash flood",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaG1aeTdsTDc5NHp0U0J2UFV0eGtnY1k4TjBqT3FzS3hmM3o1Um1hRW1Xa0UtcmV3YlRFZTVROFVVRVBYY2t5MF9WekJzLXZMdWJLa1ZYeWpIZmpjcC1Vamt3bzJvd21WeWFnTjB2QWJqXzA5bWM5dHJhLTNwLXRDMnJ0SVNqUmo4cjBQYXNjWi15aURhVTE4NXhtVHJFcVJxeUlVZVRERUlXa1dZY01PVGpmclFnMkpldFZGQkdXdw?oc=5",
+      "url": "https://www.reuters.com/world/china/chinese-national-rescued-nepal-tunnel-day-after-2-nepalis-pulled-out-alive-2026-09-05/",
       "source_id": "reuters",
       "source_name": "Reuters",
       "source_short": "Reuters",
@@ -6754,13 +6775,14 @@
       "is_priority": false,
       "priority_ids": [],
       "priority_labels": [],
-      "published_at": "2026-09-06T07:00:00+00:00"
+      "published_at": "2026-09-06T07:00:00+00:00",
+      "region_checked": true
     },
     {
       "id": "f871a8b7dbb95444",
       "title": "Chinese rescuers scour border crossing for Nepal flood victims",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9LbnUzYXlnTm0xQ1dNU0lEdVJBQnN2X3BoZldmbDRlVWVuWjBKMXpFTnU1VmJxM0dRQW5GRWl2WXlmbmhzMFZJTndTUGwwUUtTNHJILTFMczZEcS0wMUU0ZGxwZXR0elU?oc=5",
+      "url": "https://www.reuters.com/video/watch/idRW076507092026RP1/",
       "source_id": "reuters",
       "source_name": "Reuters",
       "source_short": "Reuters",
@@ -6779,39 +6801,42 @@
       "is_priority": false,
       "priority_ids": [],
       "priority_labels": [],
-      "published_at": "2026-09-06T07:00:00+00:00"
+      "published_at": "2026-09-06T07:00:00+00:00",
+      "region_checked": true
     },
     {
       "id": "2f60a4cdd7e4973c",
       "title": "Junior Chinese customs officer killed in mudslide 4 days into job deeply moves public",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOczR0NW5TMkNtYW41NGNJTm1qaW15REd4akFySDdzaEVmcmk5a2N2eTM2RDVaT2NXa0xJazRBYXN3TXFnN0tRN1Y2Nk5Gc3dPTndUNmVjN0JqN0VQR2dVcjVZd2s2VHl5REZUMk5zNFptQUdyVERqMDFvU3AyaUV4dF9IUWxaWGdJVzlHeHl5bUxoa3N3Z3B4MDBfd3RVS1ZSN3JXMFljT1hsZ0hwRnFmX2NPWi11SXRiV25VRGMzYV9iM0hhYmxDLWkxenVjVVQ3ZUs5VU1rbnV4UEtnQU4yVDMtZ01sd9IB5gFBVV95cUxNaHAzUFAydWNfQ0N3aFRJY0pmSHpGWmRxNzBYdi1MUzFCejBKZWdPVlBySlJLWEdBWXF4TTJ3VnE5WFdUOVJHN2o4NG9WZU96OWlXVmYzWlQ4aUZ4NDlFRjhTR3BSYnZOMXpwTFZHbXgxYkxjMkNFdXpoZnhDb3NnSFhvVzFrSU93cVAtZjYtSE55a3lmMkxhODc0M1FjNjNGemhQRUMxcENUQ1BmQWFobG1HOGZwN1BoTnl0N2NMRUt2SmtZd05TWm12WDZjazhTQ3RIMFhwWEZQTlYyYjRIMHQ4ZjUzUQ?oc=5",
+      "summary": "Her younger sister shares a touching memory online, recalling Li’s promise to take parents to Beijing during next Spring Festival holiday.",
+      "url": "https://www.scmp.com/news/people-culture/environment/article/3366513/junior-chinese-customs-officer-killed-mudslide-just-4-days-job-deeply-moves-public",
       "source_id": "scmp_china",
       "source_name": "SCMP (China)",
       "source_short": "SCMP",
       "group": "hk",
       "language": "EN",
       "category": "landslide",
-      "region": "中國內地 Mainland China",
+      "region": "北京 Beijing",
       "regions": [
-        "中國內地 Mainland China"
+        "北京 Beijing"
       ],
       "keywords": [
         "mudslide",
         "china",
-        "chinese"
+        "chinese",
+        "beijing"
       ],
       "severity": "normal",
       "is_priority": false,
       "priority_ids": [],
       "priority_labels": [],
-      "published_at": "2026-09-06T07:00:00+00:00"
+      "published_at": "2026-09-06T07:00:00+00:00",
+      "region_checked": true
     },
     {
       "id": "c406fb29e910056b",
       "title": "西藏吉隆泥石流增至43死519人失蹤 發現逾990件遺物",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9JUkRMbkNHYnliTU04OTFBSWozcUxTelFMbGFLdW04R1NmMm1uelZjejg4dkI0QmR1LUNMUXM3eVhVd1dVZE1rYkZxS1ZNbmFRQkU4Rk9qaTBaS3BaRi04c1FaSFVDMG9nVlRfNlBiMA?oc=5",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1869021-20260906.htm",
       "source_id": "rthk_zh",
       "source_name": "RTHK 大中華",
       "source_short": "RTHK",
@@ -6836,7 +6861,7 @@
       "id": "db66a982c90737c9",
       "title": "西藏泥石流．01觀點｜面對跨國風險 人類別無他選",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxNRDdiT2JaVGNBNVliRDZQR1dnN2NzN3B5VkNiMFVwblV6S0tXR09lM2tZWmZCYWF6VExuaDhhTkZKVnd2b0tMb3Mzek82QkFNbU1Mb19rVHd6cV9LaVYzM0dwUE11QkJRRHg4cmw0Rkx3cG84UjhlUmk3YURuRVBESmZubkFBWVlOQ1ZTVjlieFh1NFp4aGVfM1FEVnl1RzkxMkExY21nOFVNcnkxRGlrQWZsSTFuQ0xxU1lYTnlTVzNPZVNhTXA3N183WFUxTk9FVDdvUTZ6RTN6RGpQVVVJVEFveEdGc3o0X25WSmtSZXEwSHlINFEydjcwZTA3QXI5cEVzUEhxMVJpY2xfTG1iaWNFVWtENUtlM2NvS3h0UWxORURVUlFzMFUxdEhRT3hSZTFpbV9DVkYyYlNRbHlnV29UdlVZR09adWc3bWVUcDVwRkdLUDNHN3JpTVh5TXoyY3h5RVU0dzFoZ3M?oc=5",
+      "url": "https://www.hk01.com/01%E8%A7%80%E9%BB%9E/60384268/%E8%A5%BF%E8%97%8F%E6%B3%A5%E7%9F%B3%E6%B5%81%E7%81%BD%E9%9B%A3%E6%AA%A2%E9%A9%97%E4%BA%86-%E4%BA%BA%E9%A1%9E%E5%91%BD%E9%81%8B%E5%85%B1%E5%90%8C%E9%AB%94-%E7%9A%84%E7%8F%BE%E5%AF%A6%E9%82%8F%E8%BC%AF",
       "source_id": "hk01",
       "source_name": "香港01 HK01",
       "source_short": "HK01",
@@ -6939,7 +6964,8 @@
       "is_priority": false,
       "priority_ids": [],
       "priority_labels": [],
-      "published_at": "2026-09-05T07:00:00+00:00"
+      "published_at": "2026-09-05T07:00:00+00:00",
+      "region_checked": true
     },
     {
       "id": "263da4ac6d76aa05",
@@ -6966,7 +6992,8 @@
       "is_priority": false,
       "priority_ids": [],
       "priority_labels": [],
-      "published_at": "2026-09-05T07:00:00+00:00"
+      "published_at": "2026-09-05T07:00:00+00:00",
+      "region_checked": true
     },
     {
       "id": "61193c29550823ad",
@@ -6991,7 +7018,8 @@
       "is_priority": false,
       "priority_ids": [],
       "priority_labels": [],
-      "published_at": "2026-09-05T07:00:00+00:00"
+      "published_at": "2026-09-05T07:00:00+00:00",
+      "region_checked": true
     },
     {
       "id": "19c967e3ca55b10d",
@@ -7313,7 +7341,8 @@
       "is_priority": false,
       "priority_ids": [],
       "priority_labels": [],
-      "published_at": "2026-09-05T07:00:00+00:00"
+      "published_at": "2026-09-05T07:00:00+00:00",
+      "region_checked": true
     },
     {
       "id": "d2ed3af6b3f2db0d",
@@ -7338,7 +7367,8 @@
       "is_priority": false,
       "priority_ids": [],
       "priority_labels": [],
-      "published_at": "2026-09-05T07:00:00+00:00"
+      "published_at": "2026-09-05T07:00:00+00:00",
+      "region_checked": true
     },
     {
       "id": "c246ce06454a04a5",
@@ -7388,7 +7418,8 @@
       "is_priority": false,
       "priority_ids": [],
       "priority_labels": [],
-      "published_at": "2026-09-04T07:00:00+00:00"
+      "published_at": "2026-09-04T07:00:00+00:00",
+      "region_checked": true
     },
     {
       "id": "34806d796efe53dc",
@@ -7768,7 +7799,8 @@
       "is_priority": false,
       "priority_ids": [],
       "priority_labels": [],
-      "published_at": "2026-09-04T07:00:00+00:00"
+      "published_at": "2026-09-04T07:00:00+00:00",
+      "region_checked": true
     },
     {
       "id": "c568a6e0dadecd61",
@@ -7843,7 +7875,8 @@
       "is_priority": false,
       "priority_ids": [],
       "priority_labels": [],
-      "published_at": "2026-09-03T07:00:00+00:00"
+      "published_at": "2026-09-03T07:00:00+00:00",
+      "region_checked": true
     },
     {
       "id": "e6e37fae45fcf413",
@@ -7870,7 +7903,8 @@
       "is_priority": false,
       "priority_ids": [],
       "priority_labels": [],
-      "published_at": "2026-09-03T07:00:00+00:00"
+      "published_at": "2026-09-03T07:00:00+00:00",
+      "region_checked": true
     },
     {
       "id": "6151ae2769382e2e",
@@ -8149,7 +8183,8 @@
       "is_priority": false,
       "priority_ids": [],
       "priority_labels": [],
-      "published_at": "2026-09-03T07:00:00+00:00"
+      "published_at": "2026-09-03T07:00:00+00:00",
+      "region_checked": true
     },
     {
       "id": "f9393abe754284a0",
@@ -8352,7 +8387,8 @@
       "is_priority": false,
       "priority_ids": [],
       "priority_labels": [],
-      "published_at": "2026-09-02T07:00:00+00:00"
+      "published_at": "2026-09-02T07:00:00+00:00",
+      "region_checked": true
     },
     {
       "id": "944cb547964209a0",
@@ -8473,6 +8509,31 @@
       "keywords": [
         "泥石流",
         "西藏"
+      ],
+      "severity": "normal",
+      "is_priority": false,
+      "priority_ids": [],
+      "priority_labels": [],
+      "published_at": "2026-09-02T07:00:00+00:00"
+    },
+    {
+      "id": "c88757a3294a0b4e",
+      "title": "Bodies excavated from worst flood-hit district near Nepal-China border",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNOEs2SjNZZXJKLVRhUThwVUhjQ29NOF9HRnJ1cU5Tb3BpVmE5ZUpTdkJQb0gxNXE2em90UGlUSzNObzZPalN3MGJ2dWxCMUl0XzBHSVg5RTFhdXJBWTdQZ3AwbWhaUEtuNzFVQXBuZVRYUlVCTUhIODJPTnJJblpYZVVhOWtBLTlVbGlrZUlZUElCOFZ5alRkSzhjamRyTXVRRDZ2VkFUS1MwbTR1LVhrSG1VVTJJSHZwZnJuQdIBwgFBVV95cUxOV0ZzcHNybDNWYjBKNmxBQnJoc0FvQUU3bE1rX3NKbzJWYVZBYzNxZHVZUzJKZFh0SmY1OFVOR2J1ZUdfbk9OZWlxMTRhcEF1QWd4amhmdWdxb3poeDZWM21EZkhBOVZyY0RoQms1UF9qb3hidU9NSnZqNi0zMUdXeWNtdmVfUklrcUlYOU9zUEZvTnhQcHRxRHdaNFB2MVNJX3BfMXYzSjJ6TlcwQXJMQzBoTndQcmloTExuNGF6RHJXdw?oc=5",
+      "source_id": "aljazeera",
+      "source_name": "Al Jazeera",
+      "source_short": "AJ",
+      "group": "international",
+      "language": "EN",
+      "category": "flood",
+      "region": "中國內地 Mainland China",
+      "regions": [
+        "中國內地 Mainland China"
+      ],
+      "keywords": [
+        "flood",
+        "china"
       ],
       "severity": "normal",
       "is_priority": false,
@@ -9125,6 +9186,31 @@
       "keywords": [
         "泥石流",
         "西藏"
+      ],
+      "severity": "normal",
+      "is_priority": false,
+      "priority_ids": [],
+      "priority_labels": [],
+      "published_at": "2026-08-31T07:00:00+00:00"
+    },
+    {
+      "id": "085d7a777f8ea929",
+      "title": "Hundreds feared stuck in hydropower tunnels as flood deaths surpass 950 in Nepal and Tibet",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeF9fY0FGcDNINmhyYlJPWWM3LTJESnQ3dUZLVXVBSjJtQmR1V0l0aDdvN0J5aF9uOGxldDIwZy1TYlpWVnlFTUVYaGJmeW80dVR6MUYzZU5JSHFCTWJwZXhOaTBuN3EwS3pqeklVQzd4Q2xybXRmbjNWRnZVSjl4Zm52dFB4NDgwM0pvZ0I5cHI1Z3dM?oc=5",
+      "source_id": "ap",
+      "source_name": "AP News",
+      "source_short": "AP",
+      "group": "international",
+      "language": "EN",
+      "category": "flood",
+      "region": "西藏 Tibet",
+      "regions": [
+        "西藏 Tibet"
+      ],
+      "keywords": [
+        "flood",
+        "tibet"
       ],
       "severity": "normal",
       "is_priority": false,
@@ -9899,6 +9985,81 @@
       "published_at": "2026-08-29T07:00:00+00:00"
     },
     {
+      "id": "b6ba5bae9c3a5d68",
+      "title": "570+ Dead, 2,500 Missing in Nepal-China Flood - The Lead with Jake Tapper - Podcast on CNN Podcasts",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMlU0VFZ5TWR6VG5jQmJMMGFwUS1BMUt0WnZ2a0dSVk9TTEd3LVhCVThhODc1dEtZNG4xN0RxVzJoT1hpOGcwRE4xOWk3Zjl4UGEwSjhzWHdldHdWb1FVYTlBYVFiSDYwQkNWZlRTNkhMTGlzVFRZZnAzcXNOcFFkYVJQVTVCaVZEdTBNb2RySkxhZzF1ZHZtLUs1enNHRTFYSVhpcy05TlFkdw?oc=5",
+      "source_id": "cnn",
+      "source_name": "CNN",
+      "source_short": "CNN",
+      "group": "international",
+      "language": "EN",
+      "category": "flood",
+      "region": "中國內地 Mainland China",
+      "regions": [
+        "中國內地 Mainland China"
+      ],
+      "keywords": [
+        "flood",
+        "china"
+      ],
+      "severity": "normal",
+      "is_priority": false,
+      "priority_ids": [],
+      "priority_labels": [],
+      "published_at": "2026-08-29T07:00:00+00:00"
+    },
+    {
+      "id": "a25264e6873bc163",
+      "title": "Nepal-China flood survivors reach safe areas as families await news of nearly 3,000 missing",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaGxpdW44Q2I3WGtJczYyMF9nS1Q2RHpQeWxySF9ZYW5yU3pDSHB3dC1DeTJUSU1fWDdlUjBqTXlXQVE1d0VPVlhCOXZ1RHVSb2hBRDg3SVJpVXZRZVp3S1ItcmpaNEFzRHp2X1dvVGd3TW90VjF5VXE5WmJlYmhtSzIyX1d6YkRfVzlKUQ?oc=5",
+      "source_id": "ap",
+      "source_name": "AP News",
+      "source_short": "AP",
+      "group": "international",
+      "language": "EN",
+      "category": "flood",
+      "region": "中國內地 Mainland China",
+      "regions": [
+        "中國內地 Mainland China"
+      ],
+      "keywords": [
+        "flood",
+        "china"
+      ],
+      "severity": "normal",
+      "is_priority": false,
+      "priority_ids": [],
+      "priority_labels": [],
+      "published_at": "2026-08-29T07:00:00+00:00"
+    },
+    {
+      "id": "446cca8fae88d4c2",
+      "title": "Nepal and China resume flood rescue as death toll surpasses 600",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeFpCbVNKQmk1RXRwMzdtQ0lnSUVEVGQ1SVQwaTZ2N2MtRlpVTGRfRVh2ZENJM0Z4cXZSbUMwM0NGd3JnOVlhdGtaM1VZSUtsQ25Pa1owY19VLWljekVrOXVfbjg1MkN5cDZjalVrcURQdWo5MFhDaFdUS3JrWFY2aDJEVDczTHJEaDVBd1dhYnNRWk5WR2NjQlhDTVA0V2FXdUHSAacBQVVfeXFMT2pidHFmRXFDSGEwczQxQnpTcEg3a2ZJZ3RHUlFyUlBENmpnZkZQeDlZUEN4ZWVJSzRqNWYyenhvellWZWlwZjlNU2FXVXNqZWNaSWViSzhHVGM0R3VkX2J2Zkc2NEdocEthQWg4VG1yREtsS2tZMWVCSHE3TjVBdkppdE5NZVlhQnZkdV9FcTlUUzFzUkNLVFI4U0ZKenowZld6a1hvSDQ?oc=5",
+      "source_id": "aljazeera",
+      "source_name": "Al Jazeera",
+      "source_short": "AJ",
+      "group": "international",
+      "language": "EN",
+      "category": "flood",
+      "region": "中國內地 Mainland China",
+      "regions": [
+        "中國內地 Mainland China"
+      ],
+      "keywords": [
+        "flood",
+        "china"
+      ],
+      "severity": "normal",
+      "is_priority": false,
+      "priority_ids": [],
+      "priority_labels": [],
+      "published_at": "2026-08-29T07:00:00+00:00"
+    },
+    {
       "id": "14cce05488b53cc5",
       "title": "Chinese control of information hampers assessment of Tibet flood damage",
       "summary": "",
@@ -10651,6 +10812,81 @@
       "keywords": [
         "泥石流",
         "西藏"
+      ],
+      "severity": "normal",
+      "is_priority": false,
+      "priority_ids": [],
+      "priority_labels": [],
+      "published_at": "2026-08-28T07:00:00+00:00"
+    },
+    {
+      "id": "b4195d18676011b6",
+      "title": "Follow the river down the path of devastation in Nepal and China after landslide",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNclJJQ0VfRGgycGdSMlYyYW0xeHUwbUVCb2xrX3hXVWhhcEUwdEg4eU9FZHEzTWxMR3Y5RzFtRExxajBYckwydC1lMHIzaVFjakpxTkRCUWpBV2ROQWh6ZWtCRjlYMjNDeHBVYVl2d1ZlbVV2U0pVTFo2WHBGT0ZraVYzRk8?oc=5",
+      "source_id": "cnn",
+      "source_name": "CNN",
+      "source_short": "CNN",
+      "group": "international",
+      "language": "EN",
+      "category": "landslide",
+      "region": "中國內地 Mainland China",
+      "regions": [
+        "中國內地 Mainland China"
+      ],
+      "keywords": [
+        "landslide",
+        "china"
+      ],
+      "severity": "normal",
+      "is_priority": false,
+      "priority_ids": [],
+      "priority_labels": [],
+      "published_at": "2026-08-28T07:00:00+00:00"
+    },
+    {
+      "id": "bcbaa25ecddce647",
+      "title": "What lessons can be learned from the Nepal-Tibet flood disaster?",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVVNvRXNrdU5aUHowNXd3U20wQVYzcktDU0hwWWlHT2JxUHp6TFFwcDhodHpRRjdFa3JIY1JaZnpZZ2pIZkFNY1RkYnV1MElRS0NWaC1FTU1SY0Q1TXZmMDFaZ0YwS2k4Mmd6SXlrMUtHTllhQjhVSkZab1RTWUFDa0REdlgwYVZCbWhYcnh1ZWZNaFNpN243QTRtUk9xYXo1Mi1nNWttT293SDJBa1HSAbMBQVVfeXFMTk1DSHJETWRMdnZhWTkzelZkdFZsRzhJUFhkVVZZazFHZDVTekFWZnFPR19fQk5Lb2QydlRod18zQUJJUGZ4LV9FV1ZoMERIcEd6VzhWNUU1N3ltNWRBeC1KTHlsOUpmWUZrb193cERfbHljX21ETzFob2pYc3EzQ3ZUeGFUWWFpMWsyR21sd3IwVzJQTlp5a05sc3ZuOGRRX2dWeHRuSi1MMFhWSFZiWjZWbVU?oc=5",
+      "source_id": "aljazeera",
+      "source_name": "Al Jazeera",
+      "source_short": "AJ",
+      "group": "international",
+      "language": "EN",
+      "category": "flood",
+      "region": "西藏 Tibet",
+      "regions": [
+        "西藏 Tibet"
+      ],
+      "keywords": [
+        "flood",
+        "tibet"
+      ],
+      "severity": "normal",
+      "is_priority": false,
+      "priority_ids": [],
+      "priority_labels": [],
+      "published_at": "2026-08-28T07:00:00+00:00"
+    },
+    {
+      "id": "966d64c426898a2d",
+      "title": "Nepal-Tibet flood: Families of missing people endure agonising wait",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUmFNcWYzS0JPODJOdUlSaU10N2ozYnNvZ3VrMW5adWRvS2hwNHlWUUJVY3lRNkQ3MGw4RmVFdkU4aTlyeFFfTDQ0Z3Qtck1udG9QaTFmWU9lbWxRZkRvU3ZjZ3lRY0VuYTQxOXV4eGd4cjNQTFdxakJtT01YbzI4NkRBNm1hTi00V1JuakFSdG9TWDk0RVFNcEdIVFlUMTBHSVlFOUcwcG5sQlM4UU12ZlJjUVhDckVU0gG-AUFVX3lxTFAyblI0TGx0Ull2U3ZTZDllUHFtRGlHcFdFM20wcGpWMk05TEZEakdIYmFYMkVHaGN5eHJaVmJSZ1A2ZkFrS0poYndFVVBTMTc2ZjFWYlJMZnFWbHpXVDluVXFCRElhTGlQWUxDZDRUbmFIaGFNcGMyTVRVeklnU3FfMkRJdW45UXBkbEk3Z0VzSW9zLVAzVjlzOTZuN3JRSFg1Uk1YRnhjMWRwQ0RNeVVBdmFIV3Bkc0JkWTdJVUE?oc=5",
+      "source_id": "aljazeera",
+      "source_name": "Al Jazeera",
+      "source_short": "AJ",
+      "group": "international",
+      "language": "EN",
+      "category": "flood",
+      "region": "西藏 Tibet",
+      "regions": [
+        "西藏 Tibet"
+      ],
+      "keywords": [
+        "flood",
+        "tibet"
       ],
       "severity": "normal",
       "is_priority": false,
@@ -12018,6 +12254,57 @@
       "published_at": "2026-08-26T07:00:00+00:00"
     },
     {
+      "id": "89cd5dffff3f4b43",
+      "title": "Harrowing details after devastating flood hits Nepal-China border",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQam5rLXBTMUs1X0tpRU83S0Z5YXo2a0YwSkg1U3F5TUxZRGNGZlVmRlNLYXdkbEF2amlla2xMaHo3VjJjdE12aEpUcU12dzdQSnJUYjhEWTFHbi1CTVBTWUZhcmxIQThkOEU3a2lDb1RUVk5EN0s0QmxnS0VUSzB2TE5EbVZsUQ?oc=5",
+      "source_id": "cnn",
+      "source_name": "CNN",
+      "source_short": "CNN",
+      "group": "international",
+      "language": "EN",
+      "category": "flood",
+      "region": "中國內地 Mainland China",
+      "regions": [
+        "中國內地 Mainland China"
+      ],
+      "keywords": [
+        "flood",
+        "china"
+      ],
+      "severity": "normal",
+      "is_priority": false,
+      "priority_ids": [],
+      "priority_labels": [],
+      "published_at": "2026-08-26T07:00:00+00:00"
+    },
+    {
+      "id": "c1ac24df147935e2",
+      "title": "Flash flood kills many on Nepal-China border",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQ1RFWXhPVnVnVmZDT0RydnFBOERzX1FIUExuOUM5UU55TWRJblZfRDRxNFVwSEhOSkVrRmY5dldQUkhTbjZZUVdpazMwMFpvbXJwd081aDNad3M1cXh1b3NGbkRGUUtmM3hfbHo5bWthZVQ1clozbUxJczlIZzJhREVHcm1jUQ?oc=5",
+      "source_id": "cnn",
+      "source_name": "CNN",
+      "source_short": "CNN",
+      "group": "international",
+      "language": "EN",
+      "category": "flood",
+      "region": "中國內地 Mainland China",
+      "regions": [
+        "中國內地 Mainland China"
+      ],
+      "keywords": [
+        "flood",
+        "flash flood",
+        "china"
+      ],
+      "severity": "normal",
+      "is_priority": false,
+      "priority_ids": [],
+      "priority_labels": [],
+      "published_at": "2026-08-26T07:00:00+00:00"
+    },
+    {
       "id": "acf05285a22f8cf3",
       "title": "Homes submerged, tens of thousands relocated in China's south as flooding intensifies",
       "summary": "",
@@ -12313,6 +12600,32 @@
       "keywords": [
         "地震",
         "四川"
+      ],
+      "severity": "normal",
+      "is_priority": false,
+      "priority_ids": [],
+      "priority_labels": [],
+      "published_at": "2026-08-24T07:00:00+00:00"
+    },
+    {
+      "id": "7477c1756a9257fd",
+      "title": "Rain and flooding from Typhoon Narra hits China and Vietnam",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZGF6cUUxNGlQbjRqZ2FieGxPTGkwa0JnSUFpeHdQUU1McnU0RzlRSHltMzZwdUVkZEs0ZU9RbkhHb0pPbFBHM3VsdmVYcExialBJSUlxTWVjSktpZ1Z4STZ6TUpSRF9hcDFpRkRXXzAwdmU5V1hEb2VkZFZ4cldmeFJCN055RWw2Tm10MDBtamlOSDRfRmd5b0FING9EQWVxYTBJWnU3OGU1czhDOXdV0gG0AUFVX3lxTFBxS0ljRWNueDJ4bTdZQ3FoaGREWEVUSXBFdUcySjhiRFJzNjR4ZHV6VG9tTTJURkRQWTJWQjdoa1lyTWFQUm5jTU9LT0RmcGFfQ3g0VDNhb2NtMnhua1JYR0k2Z0RmcHdDZHdESmZtMk5CUTlNXzdnYWhjc2RtOXlrWmlXUFp1eEhsbVdOUFBlOUJzdDFkOWE3SFFmT1lZYjNWU0l0LWQ0YnhmcXVoam1FVUxsMQ?oc=5",
+      "source_id": "aljazeera",
+      "source_name": "Al Jazeera",
+      "source_short": "AJ",
+      "group": "international",
+      "language": "EN",
+      "category": "flood",
+      "region": "中國內地 Mainland China",
+      "regions": [
+        "中國內地 Mainland China"
+      ],
+      "keywords": [
+        "flooding",
+        "typhoon",
+        "china"
       ],
       "severity": "normal",
       "is_priority": false,
@@ -13169,6 +13482,138 @@
       "keywords": [
         "颱風",
         "浙江"
+      ],
+      "severity": "normal",
+      "is_priority": false,
+      "priority_ids": [],
+      "priority_labels": [],
+      "published_at": "2026-08-10T07:00:00+00:00"
+    },
+    {
+      "id": "1cb5e87eb56865d6",
+      "title": "9 year-old boy swept into sea as Typhoon Dolphin slams Eastern China",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRXYwNFVfUXc1QmhOaFB1OVZHNTVvQ1hZWDdUVjh6WmRTWkNlbzE2d1B1dXpsY3lzQ3oxb1dfOWFuZlhTd2FFdlV4SVBSbXZNbUlkQVVGN0tlWks0MjlmTXo0ZEtLQWFXWS1aRnBDX0FKaU1aSlR1SEZOYmRFcnRXa2pkcUQxdUp0UHJJemlJcHdXMHh6YXRfTU9xTkQ2UktseUpYNlhfVENqZlFmMEVodDR0cjJCX1BhUUc4VHlxVVJrM0ZVNHlVSDZJVVpTWlZr?oc=5",
+      "source_id": "cnn",
+      "source_name": "CNN",
+      "source_short": "CNN",
+      "group": "international",
+      "language": "EN",
+      "category": "typhoon",
+      "region": "中國內地 Mainland China",
+      "regions": [
+        "中國內地 Mainland China"
+      ],
+      "keywords": [
+        "typhoon",
+        "china",
+        "eastern china"
+      ],
+      "severity": "normal",
+      "is_priority": false,
+      "priority_ids": [],
+      "priority_labels": [],
+      "published_at": "2026-08-10T07:00:00+00:00"
+    },
+    {
+      "id": "68a11f9b41578cc4",
+      "title": "Hundreds more flights are canceled as Tropical Storm Dolphin causes flooding in eastern China",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWlhwTk85MEdiQ3UzOWRkSFpQYTh3a29HT2I2U1dmMVRoY0dVczZWenAxblplYXBrTVdMOThNcVMtUFlwWVVobUV6SlVCT01fUVVUQ3ZlS1FWUXNYQks0LTk3VS1UZDF6aklFTFZTUl9vRHVzMFQzOTd4YlJibmZadnp1MHpyNTdLVWs4UTVUVzNWWlpOYTNLZ043MTRVRm1qMlR1aF9FMEhMbUU?oc=5",
+      "source_id": "ap",
+      "source_name": "AP News",
+      "source_short": "AP",
+      "group": "international",
+      "language": "EN",
+      "category": "flood",
+      "region": "中國內地 Mainland China",
+      "regions": [
+        "中國內地 Mainland China"
+      ],
+      "keywords": [
+        "flooding",
+        "tropical storm",
+        "china",
+        "eastern china"
+      ],
+      "severity": "normal",
+      "is_priority": false,
+      "priority_ids": [],
+      "priority_labels": [],
+      "published_at": "2026-08-10T07:00:00+00:00"
+    },
+    {
+      "id": "858865961338aa98",
+      "title": "Powerful Typhoon Dolphin hits China, prompting flood and landslide warnings",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPalNDekt2WjZ0QXdEMlhNRF9LWXhPc3NMamRNajVwZlhveUdlZFZTc25GVHFUaE10NDJEMjVjQjRqTkY1a3hhaGJhX2tpSXczTmRISUU5MkhjQ2ttX1lnOHg2dGo1ckJWVGdjNmdoWWNsbklzVWJ0cjMtUzVrWXFZNjVZRDJCbzY4aW1QazJ3N2FJOUVyc20xQWRUekJPSEs4eFhxZGNNQjFCUWZOQ3I4MUMwUEJ6ZUxpUGfSAb8BQVVfeXFMTndZMy1jNFpyWFFLUjVCM0MzNFNvRVd5dGZmbVFJdkk1VmJBNmdqVUNmWThocllSbUZuSzNFNmEtRk1OM3JhN3JiWEQyRnRKWV9VZE9iQnlUc3ZBR2hwY1VGZndxQ1pzNmlSZURmOEN4bXNncC1MckZqaGpFTEpwTVgxZHprQjVvWVdkWXNMV0VuaWlVcnZSbGJselVBeGN6SUllRjZwcVJ3QzlORXpMSXJSVDRESnFVcU9ISVJoU1E?oc=5",
+      "source_id": "aljazeera",
+      "source_name": "Al Jazeera",
+      "source_short": "AJ",
+      "group": "international",
+      "language": "EN",
+      "category": "flood",
+      "region": "中國內地 Mainland China",
+      "regions": [
+        "中國內地 Mainland China"
+      ],
+      "keywords": [
+        "flood",
+        "typhoon",
+        "landslide",
+        "china"
+      ],
+      "severity": "normal",
+      "is_priority": false,
+      "priority_ids": [],
+      "priority_labels": [],
+      "published_at": "2026-08-10T07:00:00+00:00"
+    },
+    {
+      "id": "a80af033f68c2798",
+      "title": "China evacuates a million from homes as Typhoon Dolphin arrives",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTFBlcDBjdHpIWWJ4V21pbVF4RFFCTHhQeER4Z1o2YnJhbVdSNXF0VlBSMUFXMUd3Vld0ZG5uODJXV3pDTndkSjl1X2VNTTBZQjNCOXY4dG54QkcxMmRibExiYXVybmJVMzYxQ2hlc1p6ZDRaWURRcS1fdHBVa3pDdVphdGZKSUVobWJYZnRMMXBWd0ZXTzltbWhmZDVVVVVJZ3RTVG85eXN3a2VRekJ6UEVpZmXSAboBQVVfeXFMTnlMeTFCX2FrMTVyd0NSOE1YSVk1eC1MZkRKM3NMWF9NaTZVckxtNTBROEpYaXA2LXp4OEkyaXg3RW9UWUxoc1FVbWc2RF8zcDJxeDlQc3h6TkN6R0VaNTJFOGFJeFNkTmpXQWlpQlhNeF9ZbmJTWGdXMmNDVkNEZENYRkxVY2N3NmNYWUFFLUVraXlFWTZxLXh0c0NsXzd3MXpWaUtyS0xtbkNQb1Zvbk9NVGhkZFMzYmpB?oc=5",
+      "source_id": "aljazeera",
+      "source_name": "Al Jazeera",
+      "source_short": "AJ",
+      "group": "international",
+      "language": "EN",
+      "category": "typhoon",
+      "region": "中國內地 Mainland China",
+      "regions": [
+        "中國內地 Mainland China"
+      ],
+      "keywords": [
+        "typhoon",
+        "china"
+      ],
+      "severity": "normal",
+      "is_priority": false,
+      "priority_ids": [],
+      "priority_labels": [],
+      "published_at": "2026-08-10T07:00:00+00:00"
+    },
+    {
+      "id": "f65a4e169a0a3b35",
+      "title": "Tropical Storm Dolphin batters eastern China with heavy rain, strong winds",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQUFUMlFNMlhxck0zaExWRS00RUhQVUk5U0dxYmJkZEZsUTNWQ2JiRzVkU3FVX1F5cGUxcnN2dWppM0ZSeGRXOVAzcm4yMURWY2RPRHd5NFU5RHF2WmhPelp5ZjZ6eFlqQ2JJUVQ3MkREdEtxbFlVYjJnNlFyYTNNbi1Eck1fZGxGQlpzN3BoMHVpRVBCTlFIZlBjXzlGVmsyYXdUajR4dnVXRmw0S0l2cnlIZVXSAboBQVVfeXFMUDNvY3ZtZ1RqUXJRbVdGeWpFLXFDcHJXTmNiMFMxdFZMXzlBV2VoZUUyV0ZqUC1XS25JTWVoRzJaRnNURjc2WFBLRk43dXllTHVKS1RlektSU2F2LWtjalliRkJVcDJETUpxczNjTTkwVHZfekVpd3pZUlIySDJpc3FULXJSRmc3WmM0OHFFMTYzUnJfOWVIdGxodjNmZjdPZk9EV09wMG9FbEh0SjJpMU1pSk10b1Y4VjlR?oc=5",
+      "source_id": "aljazeera",
+      "source_name": "Al Jazeera",
+      "source_short": "AJ",
+      "group": "international",
+      "language": "EN",
+      "category": "flood",
+      "region": "中國內地 Mainland China",
+      "regions": [
+        "中國內地 Mainland China"
+      ],
+      "keywords": [
+        "heavy rain",
+        "tropical storm",
+        "china",
+        "eastern china"
       ],
       "severity": "normal",
       "is_priority": false,
@@ -14505,6 +14950,31 @@
       "published_at": "2026-07-26T07:00:00+00:00"
     },
     {
+      "id": "9a1fb7b4dac0c3fd",
+      "title": "Typhoon Noul batters Southeast China",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYXNvUUdNck9SUWNYNXc3RWt3cGd5aW9Qb3FKQUpWcjg5SmpNQnpobGR0NkhRWktCRC13Q0YwNVlLamxmU2lVYnVVOUVlanpfaG1Ra2hZenVkbXRHSk80VTVDcnFKSDdubmFtb0U5RWF6YXRYRFloeTZMWlJMUHdQS2pRbmFDbVFuRkNNanFFckPSAZYBQVVfeXFMUHRTdmc2X0kwd3BKeE9reTFUYjlsanRlaVhVb0V2dGdPTWw2VUE5bzN6Um9IRGY0aDNHQVZ2V3hLaFh1YndibExucVNhbVBnWTJIWDcxaWFqN2xxYzZuWkdLeXg4cXlKYURqZDl4WjRaSTJCSHJ6cDZ4Z1YxR3ZoNVJmZ2FXNjdpelBIRWZyaTlXR1RXLXFn?oc=5",
+      "source_id": "aljazeera",
+      "source_name": "Al Jazeera",
+      "source_short": "AJ",
+      "group": "international",
+      "language": "EN",
+      "category": "typhoon",
+      "region": "中國內地 Mainland China",
+      "regions": [
+        "中國內地 Mainland China"
+      ],
+      "keywords": [
+        "typhoon",
+        "china"
+      ],
+      "severity": "normal",
+      "is_priority": false,
+      "priority_ids": [],
+      "priority_labels": [],
+      "published_at": "2026-07-26T07:00:00+00:00"
+    },
+    {
       "id": "636bd47c29f538e3",
       "title": "Typhoon Noul makes landfall in southern China, with over 700,000 evacuated and flights canceled",
       "summary": "",
@@ -15231,6 +15701,31 @@
       "published_at": "2026-07-15T07:00:00+00:00"
     },
     {
+      "id": "33dd672c45c098ed",
+      "title": "Drought is on going in China, Kazakhstan, Mongolia",
+      "summary": "The Drought notification level is Green.",
+      "url": "http://www.gdacs.org/report.aspx?eventtype=DR&eventid=1027491",
+      "source_id": "gdacs",
+      "source_name": "GDACS 災害警報",
+      "source_short": "GDACS",
+      "group": "official",
+      "language": "EN",
+      "category": "extreme_weather",
+      "region": "中國內地 Mainland China",
+      "regions": [
+        "中國內地 Mainland China"
+      ],
+      "keywords": [
+        "drought",
+        "china"
+      ],
+      "severity": "normal",
+      "is_priority": false,
+      "priority_ids": [],
+      "priority_labels": [],
+      "published_at": "2026-07-14T14:07:56+00:00"
+    },
+    {
       "id": "730410e5edadd036",
       "title": "People kayak on street floods after Typhoon Bavi brings record rains to northern China",
       "summary": "",
@@ -15751,6 +16246,31 @@
       "published_at": "2026-07-11T07:00:00+00:00"
     },
     {
+      "id": "88f2665d345c5181",
+      "title": "China prepares as Typhoon Bavi leaves Taiwan",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNckZ1dnY4TDdVLXNTbGo2MHUzZFRwend1TTNiVnhhM0llRWxXa0MtaWFkc1U5MDR3amtEV0gwUW9QcVZGZHluOXV0SzlULWg0eDZzY0picUM4LURRX1pNMEtwMm5tT2VKQ0hkdGp3RDRuNWJXelJvRDNCc2VFS2dJWi05YTU0RHJpdzdjTExkaC1qUE9PaUdZZXpUZ9IBoAFBVV95cUxOXzhueHpoUjgzejQ3ekg4cnN4S0tNZ0syQUpwYWZiWHREb0ZRelhldVdnMVJBY3h0QmhnaUo2emJlTXYyb3hMZWtZbW9rUUNTaDVPOFpUTGZpSFpJdVJvWW8zSmlnQ0hUc2VEVjBPeFotNWUxM04wMktsM2VEWWdBUE5ESmloQzBQSDU1TEZYQUk2d3AtNGVsamE2cGJhVDNr?oc=5",
+      "source_id": "aljazeera",
+      "source_name": "Al Jazeera",
+      "source_short": "AJ",
+      "group": "international",
+      "language": "EN",
+      "category": "typhoon",
+      "region": "中國內地 Mainland China",
+      "regions": [
+        "中國內地 Mainland China"
+      ],
+      "keywords": [
+        "typhoon",
+        "china"
+      ],
+      "severity": "normal",
+      "is_priority": false,
+      "priority_ids": [],
+      "priority_labels": [],
+      "published_at": "2026-07-11T07:00:00+00:00"
+    },
+    {
       "id": "ed6f0756bd88464a",
       "title": "Typhoon Bavi takes aim at China as Taiwan’s capital shuts schools",
       "summary": "",
@@ -16098,6 +16618,58 @@
         "暴雨",
         "颱風",
         "廣西"
+      ],
+      "severity": "normal",
+      "is_priority": false,
+      "priority_ids": [],
+      "priority_labels": [],
+      "published_at": "2026-07-09T07:00:00+00:00"
+    },
+    {
+      "id": "b103b96a9ee354cf",
+      "title": "Drones help save people trapped by deadly flooding in China",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYlU1N0FxSmVrYVM3QWxjUGZZYkhlR0dfbUZGUWI4Mmd2NXdHRW9acVBpc2hiZjZqTWZ0SDNPQXJQNTRUWER4TTFXTXpuZ3VEbk1oaGNwOTJQTG41QzFsQ09TUHYweFJGTzdocXNxXzgxUzZVUUJ0OWJrLTdTQWg4Vm1FaWxxYlpVbkNueG5ZWTh5VjM0Nnp5SXRWc3MwbURFZ0xCZ2RyWTE4VzlpVV9Sa0VoT2RKRUlS?oc=5",
+      "source_id": "cnn",
+      "source_name": "CNN",
+      "source_short": "CNN",
+      "group": "international",
+      "language": "EN",
+      "category": "flood",
+      "region": "中國內地 Mainland China",
+      "regions": [
+        "中國內地 Mainland China"
+      ],
+      "keywords": [
+        "flooding",
+        "china"
+      ],
+      "severity": "normal",
+      "is_priority": false,
+      "priority_ids": [],
+      "priority_labels": [],
+      "published_at": "2026-07-09T07:00:00+00:00"
+    },
+    {
+      "id": "5b0e241103e4bcc0",
+      "title": "Flooding from days of heavy rain in southern China has killed 39 people",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSXp1X091MHRxeUJlZzNTNzNxQkZHRnNrQmxpRUVTc25mdVdlSjhsdTB6M0Z4blFJNmFPaGkzMnVmTGg3cFVZNHQweUdSZGtod0VuQ19lVmE2LXNqZVZMY25LbGRDcGs4X0loemZMenF4bWJfVVRpYkpLd0wzWFlsMnFoemxJLUZ4cEJaNXliVXZGWk9LcWFvVlN5NENDZmlqZXNR?oc=5",
+      "source_id": "ap",
+      "source_name": "AP News",
+      "source_short": "AP",
+      "group": "international",
+      "language": "EN",
+      "category": "flood",
+      "region": "中國內地 Mainland China",
+      "regions": [
+        "中國內地 Mainland China"
+      ],
+      "keywords": [
+        "flooding",
+        "heavy rain",
+        "china",
+        "southern china"
       ],
       "severity": "normal",
       "is_priority": false,
@@ -16724,6 +17296,31 @@
       "published_at": "2026-07-06T07:00:00+00:00"
     },
     {
+      "id": "33dae73c80a3f746",
+      "title": "Tropical Storm Maysak killed 2 in China’s south and heavy rains leave 5 dead in north",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPU2FBYmoxYWYybkdvaE56VnNaV1lJYk5fZW0wblpHNk0wOEw3dHd3RE1LZ2ZCeGxMdkhHRy1zWndDWk81NE9FWjNsVFNUcDVmODduWDVRVlFoc2lCTVZKcFlRWURqQ0pOeGpXTXMza090ZkZENVNFejczZjRPQzVfSUozRXlqbzVjeWh5UXJ0NnZrYjNNYnNKdGhhUEpPQk5OVzRLUw?oc=5",
+      "source_id": "ap",
+      "source_name": "AP News",
+      "source_short": "AP",
+      "group": "international",
+      "language": "EN",
+      "category": "typhoon",
+      "region": "中國內地 Mainland China",
+      "regions": [
+        "中國內地 Mainland China"
+      ],
+      "keywords": [
+        "tropical storm",
+        "china"
+      ],
+      "severity": "normal",
+      "is_priority": false,
+      "priority_ids": [],
+      "priority_labels": [],
+      "published_at": "2026-07-06T07:00:00+00:00"
+    },
+    {
       "id": "0218265df4175436",
       "title": "M 5.0 - 30 km NNW of Mianzhu, Deyang, Sichuan, China",
       "summary": "USGS official event: 30 km NNW of Mianzhu, Deyang, Sichuan, China (M5.0)",
@@ -16772,6 +17369,32 @@
       "priority_ids": [],
       "priority_labels": [],
       "published_at": "2026-07-03T07:00:00+00:00"
+    },
+    {
+      "id": "574e6a8cfd47e8f1",
+      "title": "Earthquake jolts southwest China",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUmR4RHJPYmxtNzh3dHFKN2dwQjg4S05pWFNRczZobDlPSjJOV0RFclpjZHRKRk9RMWV4bHZYTGtvLWJLMER3QU5sUEhuek01WFA4ZTlfSlQ2bnRSRE9VT2RjNmpQczRXRW4yM0RaMmJTQV9ZdGRYTVdxM3Qya0dxYmJDVnd1THkwZk5n0gGQAUFVX3lxTE1YNUlVQWJHd0lJTzB0d2NtX0NoQTFoN3B1bkhIdEJudzk1Z18zQ2xjVUpTOVFCYUxNRlpWblpPZ1c2WDFQN3EtUGR3RDBFc3p6S3pXV0pRTU1JUDdTTVdJUGpROGQ0OUFjREdieTc3c1dSREpEMUE4d2M1OWdzRXk0X3hRSzBoM2hacktuTGh2aw?oc=5",
+      "source_id": "aljazeera",
+      "source_name": "Al Jazeera",
+      "source_short": "AJ",
+      "group": "international",
+      "language": "EN",
+      "category": "earthquake",
+      "region": "中國內地 Mainland China",
+      "regions": [
+        "中國內地 Mainland China"
+      ],
+      "keywords": [
+        "earthquake",
+        "china",
+        "southwest china"
+      ],
+      "severity": "normal",
+      "is_priority": false,
+      "priority_ids": [],
+      "priority_labels": [],
+      "published_at": "2026-06-29T07:00:00+00:00"
     }
   ]
 }
