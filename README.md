@@ -16,6 +16,7 @@
 - **一鍵匯出 CSV**：UTF-8 with BOM，Excel / Microsoft Lists 直接打開唔會亂碼
 - **一鍵產生日報摘要**：選擇目前篩選 / 過去 24 小時 / 過去 7 日 / 已標記 ★，直接貼入 Outlook / Teams
 - **來源健康狀態面板**：一目了然邊個傳媒 RSS 正常、抓回同命中幾多則
+- **可選：重點省份即時 Email 警報**：每次每小時掃描一偵測到 **江西／廣州／雲南／貴州／陝西／天津** 有新報導，即刻獨立發送緊急通知 Email（以 `scripts/alert_state.json` 去重，唔會重複寄）
 - **可選：每日 09:00 HKT 自動寄 Email 日報**（設定 SMTP Secrets 先會啟用，冇設定會安全跳過）
 
 ## 部署到 GitHub（約 3 分鐘）
@@ -43,14 +44,19 @@
 - **加減傳媒**：喺 `sources` 改 `"enabled": false` 或加新項目。
 - **加減關鍵字 / 省份**：編輯 `categories`、`regions` 或 `exclude_phrases`。
 
-## （可選）啟用每日 09:00 HKT Email 日報
+## （可選）啟用即時重點警報 ＋ 每日 09:00 HKT Email 日報
 Repo → **Settings** → **Secrets and variables** → **Actions** → **New repository secret** 新增：
-- `SMTP_HOST`（例如 `smtp.gmail.com`）
-- `SMTP_PORT`（例如 `587`）
+- `SMTP_HOST`（例如 Gmail：`smtp.gmail.com`；Outlook / Microsoft 365：`smtp.office365.com`）
+- `SMTP_PORT`（`587` 使用 STARTTLS；`465` 使用 SSL）
 - `SMTP_USER`（寄件帳號）
-- `SMTP_PASS`（SMTP App Password）
+- `SMTP_PASS`（SMTP App Password，**唔好**用一般登入密碼）
 - `DIGEST_TO`（收件人，多個用逗號分隔）
-- `DASHBOARD_URL`（你個 GitHub Pages 網址）
+- `ALERT_TO`（**可選**：如果想重點省份即時警報寄俾另一組人，可獨立填寫；留空會自動用返 `DIGEST_TO`）
+- `DASHBOARD_URL`（例如 `https://samanthahsk.github.io/china-disaster-dashboard/`）
+
+設定完成後會同時自動啟用：
+- **重點省份即時警報**（`monitor.yml` 每次每小時抓數後檢查，只針對新出現且 72 小時內發布嘅報導發信）
+- **每日 09:00 HKT 日報**（`daily-digest.yml`）
 
 ## 合規提示
 - BBC、The Guardian、SCMP、RTHK、GDACS、USGS 為官方公開 RSS/Atom；CNN、AP、Reuters、明報、HK01、Now、星島、東網、AM730 因無公開活躍 RSS，透過 Google News RSS 搜尋補位（僅供公開資訊監察與個人／研究參考，如需商業再發佈請改用官方授權新聞 API）。
