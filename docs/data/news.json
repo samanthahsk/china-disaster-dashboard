@@ -1,0 +1,1355 @@
+{
+  "meta": {
+    "updated_at": "2026-12-30T02:19:02.043003+00:00",
+    "updated_hkt": "2026-12-30 10:19 HKT",
+    "lookback_window": "30d",
+    "total_articles": 47,
+    "new_in_run": 47,
+    "sources_total": 19,
+    "sources_ok": 19
+  },
+  "categories": {
+    "earthquake": {
+      "label_zh": "地震",
+      "label_en": "Earthquake"
+    },
+    "flood": {
+      "label_zh": "水災・暴雨",
+      "label_en": "Flood & Rain"
+    },
+    "typhoon": {
+      "label_zh": "颱風・風暴",
+      "label_en": "Typhoon & Storm"
+    },
+    "landslide": {
+      "label_zh": "山泥傾瀉・泥石流",
+      "label_en": "Landslide"
+    },
+    "extreme_weather": {
+      "label_zh": "極端天氣・旱雪",
+      "label_en": "Extreme Weather"
+    },
+    "fire": {
+      "label_zh": "山火・林火",
+      "label_en": "Wildfire"
+    },
+    "other": {
+      "label_zh": "其他災害・救災",
+      "label_en": "Other Disaster"
+    }
+  },
+  "sources": [
+    {
+      "id": "bbc_asia",
+      "name": "BBC News (Asia)",
+      "short": "BBC",
+      "group": "international",
+      "language": "EN",
+      "note": "Official RSS",
+      "status": "ok",
+      "fetched": 17,
+      "matched": 0,
+      "error": "",
+      "checked_at": "2026-12-30T02:19:02.043003+00:00"
+    },
+    {
+      "id": "bbc_zh",
+      "name": "BBC 中文 (繁體)",
+      "short": "BBC中",
+      "group": "international",
+      "language": "ZH",
+      "note": "Official RSS",
+      "status": "ok",
+      "fetched": 38,
+      "matched": 0,
+      "error": "",
+      "checked_at": "2026-12-30T02:19:02.043003+00:00"
+    },
+    {
+      "id": "guardian_china",
+      "name": "The Guardian (China)",
+      "short": "Guardian",
+      "group": "international",
+      "language": "EN",
+      "note": "Official RSS",
+      "status": "ok",
+      "fetched": 20,
+      "matched": 0,
+      "error": "",
+      "checked_at": "2026-12-30T02:19:02.043003+00:00"
+    },
+    {
+      "id": "cnn",
+      "name": "CNN",
+      "short": "CNN",
+      "group": "international",
+      "language": "EN",
+      "note": "Google News RSS",
+      "status": "ok",
+      "fetched": 100,
+      "matched": 3,
+      "error": "",
+      "checked_at": "2026-12-30T02:19:02.043003+00:00"
+    },
+    {
+      "id": "ap",
+      "name": "AP News",
+      "short": "AP",
+      "group": "international",
+      "language": "EN",
+      "note": "Google News RSS",
+      "status": "ok",
+      "fetched": 100,
+      "matched": 6,
+      "error": "",
+      "checked_at": "2026-12-30T02:19:02.043003+00:00"
+    },
+    {
+      "id": "reuters",
+      "name": "Reuters",
+      "short": "Reuters",
+      "group": "international",
+      "language": "EN",
+      "note": "Google News RSS",
+      "status": "ok",
+      "fetched": 100,
+      "matched": 3,
+      "error": "",
+      "checked_at": "2026-12-30T02:19:02.043003+00:00"
+    },
+    {
+      "id": "aljazeera",
+      "name": "Al Jazeera",
+      "short": "AJ",
+      "group": "international",
+      "language": "EN",
+      "note": "Google News RSS",
+      "status": "ok",
+      "fetched": 100,
+      "matched": 9,
+      "error": "",
+      "checked_at": "2026-12-30T02:19:02.043003+00:00"
+    },
+    {
+      "id": "bbc_search",
+      "name": "BBC News (Archive)",
+      "short": "BBC",
+      "group": "international",
+      "language": "EN",
+      "note": "Google News RSS",
+      "status": "ok",
+      "fetched": 100,
+      "matched": 0,
+      "error": "",
+      "checked_at": "2026-12-30T02:19:02.043003+00:00"
+    },
+    {
+      "id": "scmp_china",
+      "name": "SCMP (China)",
+      "short": "SCMP",
+      "group": "hk",
+      "language": "EN",
+      "note": "Official RSS",
+      "status": "ok",
+      "fetched": 50,
+      "matched": 0,
+      "error": "",
+      "checked_at": "2026-12-30T02:19:02.043003+00:00"
+    },
+    {
+      "id": "rthk_zh",
+      "name": "RTHK 大中華",
+      "short": "RTHK",
+      "group": "hk",
+      "language": "ZH",
+      "note": "Official RSS",
+      "status": "ok",
+      "fetched": 20,
+      "matched": 0,
+      "error": "",
+      "checked_at": "2026-12-30T02:19:02.043003+00:00"
+    },
+    {
+      "id": "rthk_en",
+      "name": "RTHK Greater China",
+      "short": "RTHK EN",
+      "group": "hk",
+      "language": "EN",
+      "note": "Official RSS",
+      "status": "ok",
+      "fetched": 20,
+      "matched": 0,
+      "error": "",
+      "checked_at": "2026-12-30T02:19:02.043003+00:00"
+    },
+    {
+      "id": "mingpao",
+      "name": "明報 Ming Pao",
+      "short": "明報",
+      "group": "hk",
+      "language": "ZH",
+      "note": "Google News RSS",
+      "status": "ok",
+      "fetched": 100,
+      "matched": 0,
+      "error": "",
+      "checked_at": "2026-12-30T02:19:02.043003+00:00"
+    },
+    {
+      "id": "hk01",
+      "name": "香港01 HK01",
+      "short": "HK01",
+      "group": "hk",
+      "language": "ZH",
+      "note": "Google News RSS",
+      "status": "ok",
+      "fetched": 100,
+      "matched": 0,
+      "error": "",
+      "checked_at": "2026-12-30T02:19:02.043003+00:00"
+    },
+    {
+      "id": "now_news",
+      "name": "Now 新聞",
+      "short": "Now",
+      "group": "hk",
+      "language": "ZH",
+      "note": "Google News RSS",
+      "status": "ok",
+      "fetched": 100,
+      "matched": 13,
+      "error": "",
+      "checked_at": "2026-12-30T02:19:02.043003+00:00"
+    },
+    {
+      "id": "stheadline",
+      "name": "星島頭條",
+      "short": "星島",
+      "group": "hk",
+      "language": "ZH",
+      "note": "Google News RSS",
+      "status": "ok",
+      "fetched": 100,
+      "matched": 0,
+      "error": "",
+      "checked_at": "2026-12-30T02:19:02.043003+00:00"
+    },
+    {
+      "id": "oncc",
+      "name": "東網 on.cc",
+      "short": "東網",
+      "group": "hk",
+      "language": "ZH",
+      "note": "Google News RSS",
+      "status": "ok",
+      "fetched": 100,
+      "matched": 3,
+      "error": "",
+      "checked_at": "2026-12-30T02:19:02.043003+00:00"
+    },
+    {
+      "id": "am730",
+      "name": "AM730",
+      "short": "AM730",
+      "group": "hk",
+      "language": "ZH",
+      "note": "Google News RSS",
+      "status": "ok",
+      "fetched": 100,
+      "matched": 5,
+      "error": "",
+      "checked_at": "2026-12-30T02:19:02.043003+00:00"
+    },
+    {
+      "id": "gdacs",
+      "name": "GDACS 災害警報",
+      "short": "GDACS",
+      "group": "official",
+      "language": "EN",
+      "note": "UN / EU Official Alert Feed",
+      "status": "ok",
+      "fetched": 118,
+      "matched": 2,
+      "error": "",
+      "checked_at": "2026-12-30T02:19:02.043003+00:00"
+    },
+    {
+      "id": "usgs_eq",
+      "name": "USGS Earthquakes",
+      "short": "USGS",
+      "group": "official",
+      "language": "EN",
+      "note": "Official USGS M4.5+ Feed",
+      "status": "ok",
+      "fetched": 494,
+      "matched": 5,
+      "error": "",
+      "checked_at": "2026-12-30T02:19:02.043003+00:00"
+    }
+  ],
+  "articles": [
+    {
+      "id": "faf39a9b990a8dd7",
+      "title": "四川瀘縣4.5級地震",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOY3pzRkc2aWVHLVNHSDNPcnYwNGFJVHhmTHZ5S2FramIzRmJ6Q0g1VHdsVlVqTFZTTzZOOHNGTVllZG9ybUhNY29pSFFpNVhtMWpQenJBYnpEOFpDSFVhUlN3M1FsVEtKdjRfRmZCcTBrTXkyNnoxbmNPdmxUTlFsdTgzWnVRUGtocmhvUm1KMGtXaTFPZXU5eUZYWnBBaVBqNjZNZzh3Ym5hdndXUDFJeWQ4cFVPYUd3SklGZk15d19VZlcweG42ek5hd1NsTUpvNzlxZk9YanNiNWhpRVFxWFpLRHpxQ1hYQWxMOHNkSWRDcUs1THFoWGY0UQ?oc=5",
+      "source_id": "oncc",
+      "source_name": "東網 on.cc",
+      "source_short": "東網",
+      "group": "hk",
+      "language": "ZH",
+      "category": "earthquake",
+      "region": "四川 Sichuan",
+      "regions": [
+        "四川 Sichuan"
+      ],
+      "keywords": [
+        "地震",
+        "四川",
+        "瀘縣"
+      ],
+      "severity": "normal",
+      "published_at": "2026-12-26T19:51:12+00:00"
+    },
+    {
+      "id": "3dfb3bdbcf5fc1b1",
+      "title": "M 5.1 - 0 km WNW of Yunjin, China",
+      "summary": "DYFI? - II Time 2026-12-26 08:58:07 UTC 2026-12-26 08:58:07 UTC at epicenter Location 29.084°N 105.637°E Depth 10.00 km (6.21 mi)",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8mq",
+      "source_id": "usgs_eq",
+      "source_name": "USGS Earthquakes",
+      "source_short": "USGS",
+      "group": "official",
+      "language": "EN",
+      "category": "earthquake",
+      "region": "四川 Sichuan",
+      "regions": [
+        "四川 Sichuan"
+      ],
+      "keywords": [
+        "USGS M4.5+",
+        "yunjin"
+      ],
+      "severity": "normal",
+      "published_at": "2026-12-26T13:34:22.047000+00:00"
+    },
+    {
+      "id": "b3875e48e925663d",
+      "title": "瀘縣4.5級地震 震源深度10公里",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQeC0tS1E1djdKTVM5ZEE3T3RjM2h1aGEwRzdQZDgxNkpqWkVoRzZsMFlqZ05MWmxKZ3VBeXQwRjFYZlFpb2JKRm5ab0hLbTVLR1BqZmQxblZiV2F3d0Vud1BJYXduUnVTNzRoQ1A3Z3FkWnF4UUZwOUF0TzhFOFZqbkIxV2szWktwdVliVTdpNVN3R3dUdE5iZHptMTRjdw?oc=5",
+      "source_id": "oncc",
+      "source_name": "東網 on.cc",
+      "source_short": "東網",
+      "group": "hk",
+      "language": "ZH",
+      "category": "earthquake",
+      "region": "四川 Sichuan",
+      "regions": [
+        "四川 Sichuan"
+      ],
+      "keywords": [
+        "地震",
+        "瀘縣"
+      ],
+      "severity": "normal",
+      "published_at": "2026-12-26T11:29:38+00:00"
+    },
+    {
+      "id": "48007303f023d689",
+      "title": "Orange earthquake (Magnitude 5.1M, Depth:10km) in China 26/12/2026 08:58 UTC, 20 million in 100km.",
+      "summary": "On 12/26/2026 8:58:07 AM, an earthquake occurred in China potentially affecting 20 million in 100km. The earthquake had Magnitude 5.1M, Depth:10km.",
+      "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584449",
+      "source_id": "gdacs",
+      "source_name": "GDACS 災害警報",
+      "source_short": "GDACS",
+      "group": "official",
+      "language": "EN",
+      "category": "earthquake",
+      "region": "中國內地 Mainland China",
+      "regions": [
+        "中國內地 Mainland China"
+      ],
+      "keywords": [
+        "earthquake",
+        "magnitude",
+        "china"
+      ],
+      "severity": "medium",
+      "published_at": "2026-12-26T09:18:16+00:00"
+    },
+    {
+      "id": "163bad98724a676f",
+      "title": "M 4.7 - 298 km S of Aqqan, China",
+      "summary": "Time 2026-12-10 18:01:12 UTC 2026-12-10 18:01:12 UTC at epicenter Location 33.804°N 82.466°E Depth 10.00 km (6.21 mi)",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhj2",
+      "source_id": "usgs_eq",
+      "source_name": "USGS Earthquakes",
+      "source_short": "USGS",
+      "group": "official",
+      "language": "EN",
+      "category": "earthquake",
+      "region": "新疆 Xinjiang",
+      "regions": [
+        "新疆 Xinjiang"
+      ],
+      "keywords": [
+        "USGS M4.5+",
+        "aqqan"
+      ],
+      "severity": "normal",
+      "published_at": "2026-12-24T15:50:03.040000+00:00"
+    },
+    {
+      "id": "bb403fbdca0ae90d",
+      "title": "M 4.5 - 178 km NE of Nagqu, China",
+      "summary": "Time 2026-12-22 00:13:16 UTC 2026-12-22 00:13:16 UTC at epicenter Location 32.385°N 93.610°E Depth 10.00 km (6.21 mi)",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7t6",
+      "source_id": "usgs_eq",
+      "source_name": "USGS Earthquakes",
+      "source_short": "USGS",
+      "group": "official",
+      "language": "EN",
+      "category": "earthquake",
+      "region": "西藏 Tibet",
+      "regions": [
+        "西藏 Tibet"
+      ],
+      "keywords": [
+        "USGS M4.5+",
+        "nagqu"
+      ],
+      "severity": "normal",
+      "published_at": "2026-12-22T23:29:50.040000+00:00"
+    },
+    {
+      "id": "7c34e0d48cdb3531",
+      "title": "習近平指示協助甘肅地震災民重建家園",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBsdWZsTWxSYjlnQ3cySlFORUV0cHRiOFlnU1ZoblY2a20welFfaGdPN01CR01PQnotaVVLSFIzd2YzdlRzdlZ5OUd6T01rX2JZbjd2Rk5iaElwcHNOT1JHTmd4eGEzUWdrd1gtZg?oc=5",
+      "source_id": "now_news",
+      "source_name": "Now 新聞",
+      "source_short": "Now",
+      "group": "hk",
+      "language": "ZH",
+      "category": "earthquake",
+      "region": "甘肅 Gansu",
+      "regions": [
+        "甘肅 Gansu"
+      ],
+      "keywords": [
+        "地震",
+        "甘肅"
+      ],
+      "severity": "normal",
+      "published_at": "2026-12-22T07:13:54+00:00"
+    },
+    {
+      "id": "d0f7946bc7634b6b",
+      "title": "M 5.4 - 75 km ENE of Dingxi, China",
+      "summary": "PAGER - YELLOW ShakeMap - VII DYFI? - IV Time 2026-12-13 21:13:20 UTC 2026-12-13 21:13:20 UTC at epicenter Location 35.833°N 105.388°E Depth 10.00 km (6.21 mi)",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61t",
+      "source_id": "usgs_eq",
+      "source_name": "USGS Earthquakes",
+      "source_short": "USGS",
+      "group": "official",
+      "language": "EN",
+      "category": "earthquake",
+      "region": "甘肅 Gansu",
+      "regions": [
+        "甘肅 Gansu"
+      ],
+      "keywords": [
+        "USGS M4.5+",
+        "dingxi"
+      ],
+      "severity": "medium",
+      "published_at": "2026-12-20T23:09:32.722000+00:00"
+    },
+    {
+      "id": "702a60485d46899a",
+      "title": "西藏日喀則6.8級地震 新華社：不少房屋倒塌、有人死亡",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5wNFJBdFZuRW82UnRVdWYtMlRZNy15WGRoV2ZsajNEZW5TTk0yZk40MTAzNExsX2JJaGFqMUd5ZjVONVZHQUVxa2xOaThOWmZ5VWRibFRSMXNVMmd3?oc=5",
+      "source_id": "now_news",
+      "source_name": "Now 新聞",
+      "source_short": "Now",
+      "group": "hk",
+      "language": "ZH",
+      "category": "earthquake",
+      "region": "西藏 Tibet",
+      "regions": [
+        "西藏 Tibet"
+      ],
+      "keywords": [
+        "地震",
+        "西藏",
+        "日喀則"
+      ],
+      "severity": "normal",
+      "published_at": "2026-12-20T00:44:27+00:00"
+    },
+    {
+      "id": "5fe86147660663f9",
+      "title": "寒潮來襲｜廣東清遠連州迎來初雪 湖南或積雪20厘米以上",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB3Z1lrRjhPeVlkYmVOZVdHRFRGZjJvUEhLSG5pa0pyWGRGd2JmdWxrWEVGemtPci1xdW5MemRyQTAwZTRfc3gxRW9DNFF2aE9fSkIzN0ZXcVBySHU4OTBnOERYbDJFQ0F1M0NNdQ?oc=5",
+      "source_id": "now_news",
+      "source_name": "Now 新聞",
+      "source_short": "Now",
+      "group": "hk",
+      "language": "ZH",
+      "category": "extreme_weather",
+      "region": "廣東 Guangdong",
+      "regions": [
+        "廣東 Guangdong",
+        "湖南 Hunan"
+      ],
+      "keywords": [
+        "寒潮",
+        "廣東",
+        "湖南"
+      ],
+      "severity": "normal",
+      "published_at": "2026-12-18T08:00:00+00:00"
+    },
+    {
+      "id": "7a14413039fefcda",
+      "title": "G20峰會｜高市早苗與習近平「破冰交談」90秒 慰問甘肅地震災情(有片)",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAzdzhiVGxFR21pMWltVTFFTnpxWGZIckZVSHlfekRLR2w0RUUwOTdmRmQwU2ZpcjRxdGNub0xObl9KdTR2RXl6V01INC1Gd0NVRVE?oc=5",
+      "source_id": "am730",
+      "source_name": "AM730",
+      "source_short": "AM730",
+      "group": "hk",
+      "language": "ZH",
+      "category": "earthquake",
+      "region": "甘肅 Gansu",
+      "regions": [
+        "甘肅 Gansu"
+      ],
+      "keywords": [
+        "地震",
+        "災情",
+        "甘肅"
+      ],
+      "severity": "normal",
+      "published_at": "2026-12-16T08:00:00+00:00"
+    },
+    {
+      "id": "67932017a18c2152",
+      "title": "Thousands face freezing temperatures after deadly earthquake devastates villages in northwest China",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWEhsQ1dSbkdYOE1GV0ZnVTZVcDUyd2RjcUsza3ZmMWJ5dG9Kd3N5c0FmdFdRNFBLV2NKbldXT3FBQ2lKWEgwaXVyazhtVDB1RDJJUTcxTTlPUE1yTzMwc25QR1Rra3drOGpLd2U2Nm56UUM0YW5EUkp4eEhzRkIyMm42MkNKVFZtcDNrT0RwT2tBZUZJ?oc=5",
+      "source_id": "ap",
+      "source_name": "AP News",
+      "source_short": "AP",
+      "group": "international",
+      "language": "EN",
+      "category": "earthquake",
+      "region": "中國內地 Mainland China",
+      "regions": [
+        "中國內地 Mainland China"
+      ],
+      "keywords": [
+        "earthquake",
+        "china",
+        "northwest china"
+      ],
+      "severity": "normal",
+      "published_at": "2026-12-15T08:00:00+00:00"
+    },
+    {
+      "id": "07292871922dd813",
+      "title": "Strong earthquake in northwest China kills at least 62",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdzNES1ZaclI2XzU2X2xZSTNkc0JsUzFoUXRlc0JMVUlyTjE0MFhBdThvTWtrS1Y4eU1XVHBYNEpnY3A0WkZ0dGdCN3pYQUZKeGNhRV9WVm9fSVlWMm9PdEp2X19BMkVhakxieG5QS0NxaGZJbWRyWFhrQ2FOMUNSRXI5RUdjYTRzaGpRcmk2WFdsbWIxRzBOR285eExpZy1qdGZoaVAzRGhLMm9vTXdSeVJ3?oc=5",
+      "source_id": "ap",
+      "source_name": "AP News",
+      "source_short": "AP",
+      "group": "international",
+      "language": "EN",
+      "category": "earthquake",
+      "region": "中國內地 Mainland China",
+      "regions": [
+        "中國內地 Mainland China"
+      ],
+      "keywords": [
+        "earthquake",
+        "china",
+        "northwest china"
+      ],
+      "severity": "normal",
+      "published_at": "2026-12-15T08:00:00+00:00"
+    },
+    {
+      "id": "020ffc851b56489c",
+      "title": "Photos: Deadly quake in China leaves thousands homeless in freezing cold",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdFJ4WEZLT0VnMWhadnJuYl9USVZZTl9NZkkxUFg0eGxmWlN3Q081Zm9nRnU1dDJwTXdjSVFvQkdmNHktMVBUU09QcFJKR0FQNmlDTG5JSnJSVjdVYWowRDZFRUd5eGJ3Yng0SlZERnFWSExSRFB4SFNRV2wtbTAtLVFiLWUxVGtMZ0RHaHdfMklhZVdmZGxFTkJuamV5SVFmckpxTEh4aTNwQjk5YTJ0dXA4WTZLdGfSAbwBQVVfeXFMTzEtdVlFbGdsV3lUZ1ctYm41TzlNSE9ncXNkUXNmVmJreUdKUUp2ZGtJS0ZtYzhoOTl6TWJOc2JQOC05MEVpQUVRSEJrbHBTNG1MNjZWVFdPcDlNTmhOcjNTYU51X1dHejZJZVZqS2oxTHMwS3dMRVhCRlNpczh1UGtTTmZqNVFrRTQ5ZU1tSGZxYzZhTHFINUpxNG42Z2NFTTg2N1M4QWpabFk4bnJPNk9nTXJhejM0bTBfcnY?oc=5",
+      "source_id": "aljazeera",
+      "source_name": "Al Jazeera",
+      "source_short": "AJ",
+      "group": "international",
+      "language": "EN",
+      "category": "earthquake",
+      "region": "中國內地 Mainland China",
+      "regions": [
+        "中國內地 Mainland China"
+      ],
+      "keywords": [
+        "quake",
+        "china"
+      ],
+      "severity": "normal",
+      "published_at": "2026-12-15T08:00:00+00:00"
+    },
+    {
+      "id": "47110837f6e6a093",
+      "title": "Thousands displaced by earthquake in northwest China face extreme cold",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONklsb3JiNHptRHpnUFZ3WTM5MnZOTExqWVlRdnNLQ2tOTjlsai1EX1oyQzlEai1PemJwZ3UzazRNLTlLdGdnaTZMWVFEVjRYTWlfR3hkbWJ3SzR2TEJ6TmtaRWZBazZDNFJfeFhPYk5zWF9EZHJvUjlSa0NCOUhhZUY1TFY1VExXbEs5M2NZWGVBYjVrNTJXaUNVQS1EQkNlaUxPaTBvbU51ZjJ4cUswRzJB0gG3AUFVX3lxTFBhUEdhbnhDMEx4UjdxUTEzVlpZZFFrZjctLWctcVJJVzhnZzhPcHdVb19FbDE2N0g3dXluUDZLdkttcm43bWwzb2JlTEpDel92UmZMQVZ0bTd5cmU4LUxySGdZR1RvLWVoV2pLZlpGVDdjSEUwbU5hcTd5TjhmdjRRN2gwZU1EMDJWNUpyTFlTblNqN0JZQzdxemVCV1pBSmtOVkVla3cxallzQTMwY0NpdXdoelFJZw?oc=5",
+      "source_id": "aljazeera",
+      "source_name": "Al Jazeera",
+      "source_short": "AJ",
+      "group": "international",
+      "language": "EN",
+      "category": "earthquake",
+      "region": "中國內地 Mainland China",
+      "regions": [
+        "中國內地 Mainland China"
+      ],
+      "keywords": [
+        "earthquake",
+        "china",
+        "northwest china"
+      ],
+      "severity": "normal",
+      "published_at": "2026-12-15T08:00:00+00:00"
+    },
+    {
+      "id": "a5f8a44e784b85f6",
+      "title": "甘肅會寧5.8級地震後 保暖物資陸續運抵災區",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE16NHdWZzF4Njd0ZW5xSFRNdmEyTWRPcW9EUTFxdUpIMURXYXc5a0cyS3AtNF9QcnVwNVJrbmxsRnk0RzZRVTg2dDBmRi16WFRwNzJDR0toRU5jaExEU0IxeG40TDYycW03Y0p4ag?oc=5",
+      "source_id": "now_news",
+      "source_name": "Now 新聞",
+      "source_short": "Now",
+      "group": "hk",
+      "language": "ZH",
+      "category": "earthquake",
+      "region": "甘肅 Gansu",
+      "regions": [
+        "甘肅 Gansu"
+      ],
+      "keywords": [
+        "地震",
+        "災區",
+        "甘肅",
+        "會寧"
+      ],
+      "severity": "normal",
+      "published_at": "2026-12-15T08:00:00+00:00"
+    },
+    {
+      "id": "09af10c9a747a63c",
+      "title": "甘肅地震｜母子赤腳逃到雪地避難 孝順仔脫外套替母暖腳（有片）",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9xTzhMZ0FVandUQkRDek1oNXk2NmhxVnRBTkc0T2hWWHZVUm1jYVl6WFZQWF92U0FFd0dnUkNTMG9pcWtfT2lQTzV1Q09rbElpaFE?oc=5",
+      "source_id": "am730",
+      "source_name": "AM730",
+      "source_short": "AM730",
+      "group": "hk",
+      "language": "ZH",
+      "category": "earthquake",
+      "region": "甘肅 Gansu",
+      "regions": [
+        "甘肅 Gansu"
+      ],
+      "keywords": [
+        "地震",
+        "甘肅"
+      ],
+      "severity": "normal",
+      "published_at": "2026-12-15T08:00:00+00:00"
+    },
+    {
+      "id": "71bfc4cec31c798f",
+      "title": "甘肅5.8級地震 最少62死147傷 習近平指示全力搜救",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9vSnFSSjdLeUhjb3VjdVAwQTFkSTBocDZTN0pRZWxPc1JKeEVtd0xwbVVjelhQVVM2d29xTFU2ZjNzM0dDakhkekNJb3BVNmNqMUE?oc=5",
+      "source_id": "am730",
+      "source_name": "AM730",
+      "source_short": "AM730",
+      "group": "hk",
+      "language": "ZH",
+      "category": "earthquake",
+      "region": "甘肅 Gansu",
+      "regions": [
+        "甘肅 Gansu"
+      ],
+      "keywords": [
+        "地震",
+        "甘肅"
+      ],
+      "severity": "normal",
+      "published_at": "2026-12-15T08:00:00+00:00"
+    },
+    {
+      "id": "fe2a6001885fe21f",
+      "title": "即日焦點｜特區政府舉行五中全會精神宣講會／甘肅會寧5.8級地震",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9ZNnFGdTdBWmhqWWJqcXBUTHJucUdvNWJPTy1hTGp5NnUyUk84Z19ESzB5MExlTTJXTnZzSndIemhjMjA3aVdReHZ2Q1I1REpQUkd6Y3JyTFBncWd1ajBNelFn?oc=5",
+      "source_id": "now_news",
+      "source_name": "Now 新聞",
+      "source_short": "Now",
+      "group": "hk",
+      "language": "ZH",
+      "category": "earthquake",
+      "region": "甘肅 Gansu",
+      "regions": [
+        "甘肅 Gansu"
+      ],
+      "keywords": [
+        "地震",
+        "甘肅",
+        "會寧"
+      ],
+      "severity": "normal",
+      "published_at": "2026-12-14T13:45:00+00:00"
+    },
+    {
+      "id": "28fa4ae7f01f54fc",
+      "title": "China earthquake kills at least 61: Why Gansu region is so vulnerable - Al Jazeera",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQ0pKbkUyaTE3TlBzOERzdndGdk14bURFM0M5SzV1SWxUSmpudHVxWml5cXU2NEJwVGRCeUM5T0V5V2U3SXgwdHYzWVpHN3BKaGJpbXpkXzRsY2d4Qkg3OEtKV2JwU0VmWDNwVFg4QXpkX0R3cG0tbkx2X04ydnB3c0RjNUNLZG5NRVVZdkZMcXZHdzRmV2Z1NndZMzJwNm8wa3NGUmg0V1dlZmdNeFdnTjdObFM1ZU1PSkJwQk9oV2plbnUtVWt3Ng?oc=5",
+      "source_id": "aljazeera",
+      "source_name": "Al Jazeera",
+      "source_short": "AJ",
+      "group": "international",
+      "language": "EN",
+      "category": "earthquake",
+      "region": "甘肅 Gansu",
+      "regions": [
+        "甘肅 Gansu"
+      ],
+      "keywords": [
+        "earthquake",
+        "gansu"
+      ],
+      "severity": "normal",
+      "published_at": "2026-12-14T10:03:43+00:00"
+    },
+    {
+      "id": "b0f1c79380082c78",
+      "title": "China earthquake: More than 60 killed in freezing northwest region",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVENOTm1mSUJTa1E1OUY1YTNvZVJmbkU3V0VtUDBWQm8yMmpiZnlKOWlBZWpiYkd6bDNhRFE0d0kycGVqd0tya3RlWnBTVTFWM2s1cnR0M2Z1WVRNSmtJdG9GdEJscmFfbmhXTkllcEJxYzBEMFRlUllrVnpaU2ZEdldmSllveG8?oc=5",
+      "source_id": "cnn",
+      "source_name": "CNN",
+      "source_short": "CNN",
+      "group": "international",
+      "language": "EN",
+      "category": "earthquake",
+      "region": "中國內地 Mainland China",
+      "regions": [
+        "中國內地 Mainland China"
+      ],
+      "keywords": [
+        "earthquake",
+        "china"
+      ],
+      "severity": "normal",
+      "published_at": "2026-12-14T08:00:00+00:00"
+    },
+    {
+      "id": "6d631d17c6de7709",
+      "title": "Deadly earthquake in China leaves buildings in ruins",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSmtrNE54ejVTNU0xLVF5XzYtcVBKUFlFbjJVQ2V5aTBsdlBUZVlicVhBVXZZcXUyeDV0ZGIwUnRvSTFiVVpvUG5KVHBMd2lObVR5dXlEZU1oR0p4amVuQUlmb1g5cXJHYk9jdW56RWY3MUctY2JxRG9IcHdFV3ZjQWVzNFFJWWVB?oc=5",
+      "source_id": "cnn",
+      "source_name": "CNN",
+      "source_short": "CNN",
+      "group": "international",
+      "language": "EN",
+      "category": "earthquake",
+      "region": "中國內地 Mainland China",
+      "regions": [
+        "中國內地 Mainland China"
+      ],
+      "keywords": [
+        "earthquake",
+        "china"
+      ],
+      "severity": "normal",
+      "published_at": "2026-12-14T08:00:00+00:00"
+    },
+    {
+      "id": "a297c939185298b7",
+      "title": "Powerful Earthquake Kills More Than 60 in China - CNN 5 Things - Podcast on CNN Podcasts",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcVhEaklreW5fR29ISTVxc2QwMWJrX0dySDAwdFpUV09WVUdWODVpVGh1bm95RUVsMjBqUno5dElVbTM0QUFQdmNCQnNWcFNGY3pPcGJsRGk3d0d2MUNNNFFTSDhSRjlQbW1ONkk4eFAyNzVKTjVYc2hieWUxVlpqREhtdWpOakdhOEN0a0doTlYtaXc?oc=5",
+      "source_id": "cnn",
+      "source_name": "CNN",
+      "source_short": "CNN",
+      "group": "international",
+      "language": "EN",
+      "category": "earthquake",
+      "region": "中國內地 Mainland China",
+      "regions": [
+        "中國內地 Mainland China"
+      ],
+      "keywords": [
+        "earthquake",
+        "china"
+      ],
+      "severity": "normal",
+      "published_at": "2026-12-14T08:00:00+00:00"
+    },
+    {
+      "id": "c589aa2879e93ea9",
+      "title": "Strong earthquake in northwest China kills at least 62 as rescuers largely complete their search",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUW9TYWhnLU5JSF9KVXZFY3c4VTJNUm1qY3M4b19tRnNrcThDQlI2ZHZ5NmFEM3Vid3hEaTNJdkFMcXB5a1NpdmRLbjR0Y3NheGIzLVV4TnBwdDIxM25lNldFdWw0Y3NjVG1mLTZtZ2djSXJDd085OTN4MHFzS3FOeXZOd1o3WGRxQlE?oc=5",
+      "source_id": "ap",
+      "source_name": "AP News",
+      "source_short": "AP",
+      "group": "international",
+      "language": "EN",
+      "category": "earthquake",
+      "region": "中國內地 Mainland China",
+      "regions": [
+        "中國內地 Mainland China"
+      ],
+      "keywords": [
+        "earthquake",
+        "china",
+        "northwest china"
+      ],
+      "severity": "normal",
+      "published_at": "2026-12-14T08:00:00+00:00"
+    },
+    {
+      "id": "9aa053ed06c57795",
+      "title": "Earthquake in northwest China kills at least 62, damages thousands of houses",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNX2c5MFV1QzhIektpejJhSUhwNEdXUjdfcDJqaDNLcHZvbkNKczR1Q3hzbWRyUGI3SFM3THpsczZiamt4QXdVUGJPbXBEeUVkclBZaHFLdUJjMFR0d3BSRlItdkdHNFVjUEtUZVdCajFCbm5IMnAzV3htRVEzLVVIVGRqTVFueF9xSksyc3BJeXJIWHFYcVNDYkRNeGg5MWdiSU9jMnNrSlNjWlZSdVdWZ2F3?oc=5",
+      "source_id": "reuters",
+      "source_name": "Reuters",
+      "source_short": "Reuters",
+      "group": "international",
+      "language": "EN",
+      "category": "earthquake",
+      "region": "中國內地 Mainland China",
+      "regions": [
+        "中國內地 Mainland China"
+      ],
+      "keywords": [
+        "earthquake",
+        "china",
+        "northwest china"
+      ],
+      "severity": "normal",
+      "published_at": "2026-12-14T08:00:00+00:00"
+    },
+    {
+      "id": "47e7c7aa6754c23a",
+      "title": "China earthquake kills at least 62: Why Gansu region is so vulnerable",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQkdwLVh1RVhkREZuS01EWEFMM3dfT01XUUxCWTFVVmhucG1ETnNVcVB1S3JBU1dlQTJ3NkpDb0tKc09UYTZTa0o1V1ZCSk82MTF0SUF2Y1R3MXYxM3lnVnZnTnlQUUg1S0daa0JUNV9vb012NWo3cXVSX3FQb1N4eVBnVzF2WHc5MU13MkdXT051T0JrZHhBNk5qOGVySEtFLUg5d3VvNHk1UEMtWUM40gG0AUFVX3lxTFBKUnZFeGJHb2xfWk9JaDY0WVl2VFhITTg2UTVNWTRWTGgyZ29lekZGam5UYVY3SnpBeTMycHRYaEUtWnpUcm5CTnRoWUw4SmhSUGhfRlU1blJzTHV0OExseXJ3dDU1bVZoQUF1MUx4aWZ1d3hiMVVKREJybUV3d3BDbnpNZC1mQkxnTDZudGUwX1UzWXVWZ2tQUy1ySjVVUEF1NGIzTWF2Zm8wdlJ0bjUxWGdYaw?oc=5",
+      "source_id": "aljazeera",
+      "source_name": "Al Jazeera",
+      "source_short": "AJ",
+      "group": "international",
+      "language": "EN",
+      "category": "earthquake",
+      "region": "甘肅 Gansu",
+      "regions": [
+        "甘肅 Gansu"
+      ],
+      "keywords": [
+        "earthquake",
+        "gansu"
+      ],
+      "severity": "normal",
+      "published_at": "2026-12-14T08:00:00+00:00"
+    },
+    {
+      "id": "0f66cb71c8b84acd",
+      "title": "Death tolls rises after earthquake hits northwest China",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZ2FSTDcwX3J0OGNpWlNrdDd0MGNuLUttTnAzc0w0cDNIb1BhY1VtM2JEVjdpZ0diRG5vWFZZZnZiTmlLT1BrTHAyNk5sU2Q4MURSUl9GTm1ZdDhTVC1odkhzOTYzNDlDemZRN1RjT3hySDRWRllwaHVDdFhobkVFbVFmaTNrSXFvWEhFTmY1X2tEN1Z2a1U4SWowQ3BPRUlkOW9ESTRzWTBzUGvSAbABQVVfeXFMT0IzZGlvRzFaQWhoRF85bTE4MWlnVnJ1bWFjT3FIRkM4SXJNUUFWNUFOblJIZ2Qtd1h3M1RIcGMzOWZyS01Ud1ZnMklPYUpwalo2S3RTTVg2MFFZOWlqY3RhVHJMNWJBQnBZRGhVV29BbzJfUFpIanRYN1kwVmFpb1RCMy1NZ2VKdmFRY1JoVU9uTjU3bkpqREJxU0dIc09RS3hwc1JwNVQ4YlVsWm9OU28?oc=5",
+      "source_id": "aljazeera",
+      "source_name": "Al Jazeera",
+      "source_short": "AJ",
+      "group": "international",
+      "language": "EN",
+      "category": "earthquake",
+      "region": "中國內地 Mainland China",
+      "regions": [
+        "中國內地 Mainland China"
+      ],
+      "keywords": [
+        "earthquake",
+        "china",
+        "northwest china"
+      ],
+      "severity": "normal",
+      "published_at": "2026-12-14T08:00:00+00:00"
+    },
+    {
+      "id": "9d392daa2e850f9c",
+      "title": "Earthquake in northwest China kills at least 62 people",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVU82QmNqX1FVeDg1VDIwdlZHUEhCbmRtTmtMVzlFV1dqM2NBRHlKcWhJdXhKWGc1bFZHdmRzT05leTNvd2FlNXpsYmFIcmtRbWJrZVVjcEZyMU5ITjJjQ0dsbDBnb19PdzFWa0g5azU5eVI1QmQ5ZHRtZmdiQlpQeVAzTXZscThXelBvZUhYWFREb1nSAZgBQVVfeXFMUFlTMmNnWUxocnFON0Q1RTNxaU9YRXBHV0ZRbDExSlJIcXdDUTlUeUN5YTVoQ0sxRGpCY09PNUMybUN4QlI4OEdmSjFHd2p0Z3pHdklBLTF5MDI4QWUxdUZ2RGxRQzg0bGtoYk9SZEVBM0xjN21UakZ1MV9tMEdIYzhVTVBiU0lQYjdNUkdldTN0ZjZpQ0dpX2g?oc=5",
+      "source_id": "aljazeera",
+      "source_name": "Al Jazeera",
+      "source_short": "AJ",
+      "group": "international",
+      "language": "EN",
+      "category": "earthquake",
+      "region": "中國內地 Mainland China",
+      "regions": [
+        "中國內地 Mainland China"
+      ],
+      "keywords": [
+        "earthquake",
+        "china",
+        "northwest china"
+      ],
+      "severity": "normal",
+      "published_at": "2026-12-14T08:00:00+00:00"
+    },
+    {
+      "id": "d003cfd55a5dd6ce",
+      "title": "甘肅會寧5.8級地震增至61死 習近平指示最大限度減少人員傷亡",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8wWjk0Y1B4V0tyN3E1QkozNGdhWEE4amJTSkd1YjZUUmc4M1FfdUNZRC1PMmtlSmMybGdxRzNsNlVlRnJSTDIzamdrTllnWHUxckVYckZ5S2dKRW1TSUtYLVB6R3E4VUlSQWZ5Zw?oc=5",
+      "source_id": "now_news",
+      "source_name": "Now 新聞",
+      "source_short": "Now",
+      "group": "hk",
+      "language": "ZH",
+      "category": "earthquake",
+      "region": "甘肅 Gansu",
+      "regions": [
+        "甘肅 Gansu"
+      ],
+      "keywords": [
+        "地震",
+        "甘肅",
+        "會寧"
+      ],
+      "severity": "normal",
+      "published_at": "2026-12-14T08:00:00+00:00"
+    },
+    {
+      "id": "65fbbd4de09fbf03",
+      "title": "甘肅地震｜增至最少39人死亡 習近平作重要指示要求全力做好搜救及救治傷者",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBEcUtPMFZNMEVPdHhsYmlSLS1CUFB2YldxVUtxTmUtbUk1ZWI1eG0teTBjRk5CMkhKRU9yQVp3ZWIzYi1rcVVad1JSUDh6b0JqUVpQVVM2b3p6NXJBaUdsRXNndHBzT2gwa3EyTA?oc=5",
+      "source_id": "now_news",
+      "source_name": "Now 新聞",
+      "source_short": "Now",
+      "group": "hk",
+      "language": "ZH",
+      "category": "earthquake",
+      "region": "甘肅 Gansu",
+      "regions": [
+        "甘肅 Gansu"
+      ],
+      "keywords": [
+        "地震",
+        "甘肅"
+      ],
+      "severity": "normal",
+      "published_at": "2026-12-14T08:00:00+00:00"
+    },
+    {
+      "id": "27ea65e73a0f4f5d",
+      "title": "李家超哀悼甘肅地震遇難者",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBIRmhZeTduZEZ5TzJ6NjhRazdvamM4NEdFdHF3RE9nVUNiYUxHRGhHaEhnQlBfamlqbzFXc1BUcHdUVW1nUmVOZ1RqaWgtTVAtRGtHbXNFZDZkTmt6QWEzcjFn?oc=5",
+      "source_id": "now_news",
+      "source_name": "Now 新聞",
+      "source_short": "Now",
+      "group": "hk",
+      "language": "ZH",
+      "category": "earthquake",
+      "region": "甘肅 Gansu",
+      "regions": [
+        "甘肅 Gansu"
+      ],
+      "keywords": [
+        "地震",
+        "甘肅"
+      ],
+      "severity": "normal",
+      "published_at": "2026-12-14T08:00:00+00:00"
+    },
+    {
+      "id": "bea15c3b88156cf9",
+      "title": "甘肅白銀市會寧縣發生5.8級地震",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5XUWR2dW5wR0lBdWJtNDM0aWFCcnBGOTViS1FxQkRMTFRtbXRKWmNqbU1TQi1SZjNNV3lIZGtUNDEybGtuQ2NzOHpIWVRkajcwVzd5dlBLc256Q0JyeGhrUldtQjBBdXhZWjh5TA?oc=5",
+      "source_id": "now_news",
+      "source_name": "Now 新聞",
+      "source_short": "Now",
+      "group": "hk",
+      "language": "ZH",
+      "category": "earthquake",
+      "region": "甘肅 Gansu",
+      "regions": [
+        "甘肅 Gansu"
+      ],
+      "keywords": [
+        "地震",
+        "甘肅",
+        "會寧"
+      ],
+      "severity": "normal",
+      "published_at": "2026-12-14T08:00:00+00:00"
+    },
+    {
+      "id": "bb3ea64a1ebfa206",
+      "title": "甘肅白銀市會寧縣發生5.8級地震 已造成最少16人死亡",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5mTVdwa1cwQUxyN3RQU2VsN216czBLYS1tdGtQUmtZN2ZSUGc1SmVZXzl1VFlaa1JzNlZFQWI0c00wV1UxWlhtdTVPdGpxakh4T1BxQkdIbmJuOUtEc0xGRmNSMGVMcDZURl96Mw?oc=5",
+      "source_id": "now_news",
+      "source_name": "Now 新聞",
+      "source_short": "Now",
+      "group": "hk",
+      "language": "ZH",
+      "category": "earthquake",
+      "region": "甘肅 Gansu",
+      "regions": [
+        "甘肅 Gansu"
+      ],
+      "keywords": [
+        "地震",
+        "甘肅",
+        "會寧"
+      ],
+      "severity": "normal",
+      "published_at": "2026-12-14T08:00:00+00:00"
+    },
+    {
+      "id": "9ad2549d33427c85",
+      "title": "甘肅會寧5.8級地震增至62死 副總理劉國中到甘肅、寧夏指導抗震救災工作",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9XRUFGanYzY181c0xRRW9SQUxQRXN5enB2aW91M3dyd2I5ZHUzZk9Ed3BKbF95RmphRTRxaURSM2s2NGJ1TktQLTJ6ZDFSY3B4X1U3ZE5ZWDBNZzdaZHZZTnlsZGNXU0VvcUJ4eQ?oc=5",
+      "source_id": "now_news",
+      "source_name": "Now 新聞",
+      "source_short": "Now",
+      "group": "hk",
+      "language": "ZH",
+      "category": "earthquake",
+      "region": "甘肅 Gansu",
+      "regions": [
+        "甘肅 Gansu",
+        "寧夏 Ningxia"
+      ],
+      "keywords": [
+        "地震",
+        "救災",
+        "甘肅",
+        "會寧",
+        "寧夏"
+      ],
+      "severity": "normal",
+      "published_at": "2026-12-14T08:00:00+00:00"
+    },
+    {
+      "id": "83cdd34d75661d41",
+      "title": "甘肅5.8級地震增至61人遇難 房屋倒塌多人被困(更新)",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE91T1ZPZ09oR2ZZOFNPbjc3c0tab2RUaktLWUZyZU8wWG81TGdCNG5kMURSUUdGVzQxRjM0aG1kQTRsaXRrbXVNLUZUTTg4ODBtaFE?oc=5",
+      "source_id": "am730",
+      "source_name": "AM730",
+      "source_short": "AM730",
+      "group": "hk",
+      "language": "ZH",
+      "category": "earthquake",
+      "region": "甘肅 Gansu",
+      "regions": [
+        "甘肅 Gansu"
+      ],
+      "keywords": [
+        "地震",
+        "甘肅"
+      ],
+      "severity": "normal",
+      "published_at": "2026-12-14T08:00:00+00:00"
+    },
+    {
+      "id": "6d41e1c2a284b798",
+      "title": "國家主席習近平就甘肅會寧縣地震作出重要指示，強調要全力做好人員搜救、傷員救治等工作，並最大限度減少人員傷亡",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBoVXpkbDUwVlJBYUVDV3lCTjFEZ3pXLWJsOHNQYS1EbWxDTlNJaTktd2lYTEkxajhXdjRJTXJwMVpPRHUxYk9DMmtuTGNTRXd1NE55aXRRZ3RqclNU?oc=5",
+      "source_id": "now_news",
+      "source_name": "Now 新聞",
+      "source_short": "Now",
+      "group": "hk",
+      "language": "ZH",
+      "category": "earthquake",
+      "region": "甘肅 Gansu",
+      "regions": [
+        "甘肅 Gansu"
+      ],
+      "keywords": [
+        "地震",
+        "甘肅",
+        "會寧"
+      ],
+      "severity": "normal",
+      "published_at": "2026-12-14T03:50:11+00:00"
+    },
+    {
+      "id": "b9b0db237ee53f83",
+      "title": "甘肅會寧5.8級地震，增至39人死亡，仍有人被困，現場下雪增救援難度",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5xaURjUlVxanBxQmZNTXl4OHhiSHBZRkRYUlZmWEdaT2NuMjBtc2xTcmNxemlaUE9OUEdRR0dqQU56V0VEejAyaHVrUFlGUHRRTVlMUjFEYzhfcjlN?oc=5",
+      "source_id": "now_news",
+      "source_name": "Now 新聞",
+      "source_short": "Now",
+      "group": "hk",
+      "language": "ZH",
+      "category": "earthquake",
+      "region": "甘肅 Gansu",
+      "regions": [
+        "甘肅 Gansu"
+      ],
+      "keywords": [
+        "地震",
+        "甘肅",
+        "會寧"
+      ],
+      "severity": "normal",
+      "published_at": "2026-12-14T03:43:15+00:00"
+    },
+    {
+      "id": "7437685e822e12c6",
+      "title": "Magnitude 5.6 earthquake hits Gansu in China, GFZ says",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbHhWc19nbkU3VXNUeEN5bjlaNkFkcmxWa29HaEFnSldoXzZ3R1VmU1llcF9sZDhRMUtvYWxvckZJc2RCenlwT0NyVVdPNFRFcE9RdEtCeHNvY2tsTE8tamhhYWc0THU5WG44Y3VKMHNCTG1DRXllR2tFLW1URGlIQ3J0ZDctakNBREJuZUpIaVpEbkZKZDExQkxKbmkxZnNiemZPQTlJZHRCZw?oc=5",
+      "source_id": "reuters",
+      "source_name": "Reuters",
+      "source_short": "Reuters",
+      "group": "international",
+      "language": "EN",
+      "category": "earthquake",
+      "region": "甘肅 Gansu",
+      "regions": [
+        "甘肅 Gansu"
+      ],
+      "keywords": [
+        "earthquake",
+        "magnitude",
+        "gansu"
+      ],
+      "severity": "normal",
+      "published_at": "2026-12-13T08:00:00+00:00"
+    },
+    {
+      "id": "34a58a916869c1b0",
+      "title": "西藏尼泊爾泥石流｜西藏吉隆口岸解封 恢復辦理往日喀則通行證",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBRTEMzbkxkTkliXzllZHRkUmQ0cmNlOUNMM3YwcDd4bHdPNHgtM3NUbzNvdmpZTjhJYmh1WXpHVlBrWWtibzJSMDVZdDNRU2tzY2c?oc=5",
+      "source_id": "am730",
+      "source_name": "AM730",
+      "source_short": "AM730",
+      "group": "hk",
+      "language": "ZH",
+      "category": "landslide",
+      "region": "西藏 Tibet",
+      "regions": [
+        "西藏 Tibet"
+      ],
+      "keywords": [
+        "泥石流",
+        "西藏",
+        "日喀則"
+      ],
+      "severity": "normal",
+      "published_at": "2026-12-10T08:00:00+00:00"
+    },
+    {
+      "id": "db4ccd6e93e7ebf4",
+      "title": "M 4.9 - 123 km ENE of Turpan, China",
+      "summary": "Time 2026-12-06 19:26:31 UTC 2026-12-06 19:26:31 UTC at epicenter Location 43.215°N 90.657°E Depth 10.00 km (6.21 mi)",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug59",
+      "source_id": "usgs_eq",
+      "source_name": "USGS Earthquakes",
+      "source_short": "USGS",
+      "group": "official",
+      "language": "EN",
+      "category": "earthquake",
+      "region": "新疆 Xinjiang",
+      "regions": [
+        "新疆 Xinjiang"
+      ],
+      "keywords": [
+        "USGS M4.5+",
+        "turpan"
+      ],
+      "severity": "normal",
+      "published_at": "2026-12-06T20:20:08.040000+00:00"
+    },
+    {
+      "id": "09aeef412eab9af6",
+      "title": "India seizes Nepal flood crisis to rebuild influence as China gains ground",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTnU2a1FSRUdHcUdRWFJ2anlnZU85a2paRkpEM29oZTdRbTlNWF8zc1R6cjlWYTBUU3BTTzVDRGczVl9IMjFFamdvRUVlVWpMNHBTTnBoc1VRLVcwb0ptTW5ZcUVqSWttZV9hYzBQMEVnN21USHp4MC1IVHZRSk9rV2ZocXZyUjJNZkstbDBxQm1CenRBYk5QTlJTbEF1WFpBZjlGOVF3NEJJckJlaEkzdTFPa2l1Z2c?oc=5",
+      "source_id": "reuters",
+      "source_name": "Reuters",
+      "source_short": "Reuters",
+      "group": "international",
+      "language": "EN",
+      "category": "flood",
+      "region": "中國內地 Mainland China",
+      "regions": [
+        "中國內地 Mainland China"
+      ],
+      "keywords": [
+        "flood",
+        "china"
+      ],
+      "severity": "normal",
+      "published_at": "2026-11-24T08:00:00+00:00"
+    },
+    {
+      "id": "cef5fe34088b311e",
+      "title": "Drought is on going in Bangladesh, Bhutan, China, India, Myanmar, Nepal, Thailand",
+      "summary": "The Drought notification level is Green.",
+      "url": "http://www.gdacs.org/report.aspx?eventtype=DR&eventid=1027462",
+      "source_id": "gdacs",
+      "source_name": "GDACS 災害警報",
+      "source_short": "GDACS",
+      "group": "official",
+      "language": "EN",
+      "category": "extreme_weather",
+      "region": "中國內地 Mainland China",
+      "regions": [
+        "中國內地 Mainland China"
+      ],
+      "keywords": [
+        "drought",
+        "china"
+      ],
+      "severity": "normal",
+      "published_at": "2026-10-28T18:05:01+00:00"
+    },
+    {
+      "id": "f3d599809b468f04",
+      "title": "Rescuers search for survivors after deadly earthquake in China’s Tibet region",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWnM1d0c0MlpBemN5ZHRYb2VlQlNPb3hlWlVNdmVtMEVFc1NYVm5sUUp2eGtUTXk3LUU0RlMxYnVONXd5TmpOeThfS1VqaE9RR3dQNDNBSmloU2JOUm5rYXZSZEwyWDNfenZrcnE3QUhpak84LWdSRG1MNHBlRU9VM0tZVWRpazlpNmVjTE5kUzJ4QQ?oc=5",
+      "source_id": "ap",
+      "source_name": "AP News",
+      "source_short": "AP",
+      "group": "international",
+      "language": "EN",
+      "category": "earthquake",
+      "region": "西藏 Tibet",
+      "regions": [
+        "西藏 Tibet"
+      ],
+      "keywords": [
+        "earthquake",
+        "tibet"
+      ],
+      "severity": "normal",
+      "published_at": "2026-10-23T07:00:00+00:00"
+    },
+    {
+      "id": "438c9e74bc521ac0",
+      "title": "Tibet rocked by 7.0-magnitude earthquake",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMlA0M2NiX0FrVENyNlNoaWdITmhpbnVNODZndmxlSTFab3JBVjN4M1NSMVFtd0F1UXM4N0xJUHZzSHBjb3h6TFV6OVJHWWlyclBRX0o4ZnpKQkJtZ1JJSzh2UGZYLTd2YWlMN1habW9saUotcTZSZ1MtT2FrcE9TQ2VVWEZTbjBwVnpvXzQ3SUVGb014azFr0gGcAUFVX3lxTE02cGtpR0dZR2FtRlpNUlBOV3Y0LUlGejFST0JNWmVaTVl0TmtXM3NwWE12TGtTTVZEekZObjhWUS1uVDBUSGxrNUNZbUpVN1dTUUgtc0ZuQ1JOVVhYdm9OTnJjR2ZfVkRsQ1VZb1BkNmhOUmFlRlNnQkxLZjJTWXRGRUdsRkdSekNWUDNqd2hmQjFmcTZrdHlQeDVHSw?oc=5",
+      "source_id": "aljazeera",
+      "source_name": "Al Jazeera",
+      "source_short": "AJ",
+      "group": "international",
+      "language": "EN",
+      "category": "earthquake",
+      "region": "西藏 Tibet",
+      "regions": [
+        "西藏 Tibet"
+      ],
+      "keywords": [
+        "earthquake",
+        "magnitude",
+        "tibet"
+      ],
+      "severity": "normal",
+      "published_at": "2026-10-23T07:00:00+00:00"
+    },
+    {
+      "id": "6d4f394274d6bd88",
+      "title": "Magnitude 7 earthquake hits China's Tibet region, killing at least 16 people",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPYUdwbGU1VkVQMk9ya204NHBJQmwyT2ttMEJPRkhpaUxOT1U1TVppbWFLSlR0Wlg4aHVoOUNyX0xYRDhlRmFNWVlqTTkwUlVXVkIxV3BTeFdBVjc5TTFDakJuMGZIaUdUdzlGNklCVEdOMV9zbS1xRmpRazBYbkhkV1JKU1JWNEQzSmRKVXdfbk8tVDRxdkthcnNKZGloZE5JLV9OaDY5eEhDSEh0ak5BYzgtSWE5b0wyWWs0WU9wbUxQZWg4bmF3OUdWcmQ?oc=5",
+      "source_id": "ap",
+      "source_name": "AP News",
+      "source_short": "AP",
+      "group": "international",
+      "language": "EN",
+      "category": "earthquake",
+      "region": "西藏 Tibet",
+      "regions": [
+        "西藏 Tibet"
+      ],
+      "keywords": [
+        "earthquake",
+        "magnitude",
+        "tibet"
+      ],
+      "severity": "normal",
+      "published_at": "2026-10-22T07:00:00+00:00"
+    },
+    {
+      "id": "8759bb63de696b0a",
+      "title": "Powerful earthquake in China’s Tibet region collapses hundreds of homes and kills at least 16 people",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORldaOFZPaTBpbVQ2N05EYjc0VlEzMVFUSHNTY0NZMTlUQnQwRTd2MTk0YU96N1N6WUlFZ2R5c3RnZ0FCNWkwemZlV1FmM3dfSVlFekRYc3AwQ2U4WmhESG5pT0xPT2NDUVNxLUZtMlFQNmFkYjN0TmRfUnF2azNnR3Z0aVVsZE16OGc?oc=5",
+      "source_id": "ap",
+      "source_name": "AP News",
+      "source_short": "AP",
+      "group": "international",
+      "language": "EN",
+      "category": "earthquake",
+      "region": "西藏 Tibet",
+      "regions": [
+        "西藏 Tibet"
+      ],
+      "keywords": [
+        "earthquake",
+        "tibet"
+      ],
+      "severity": "normal",
+      "published_at": "2026-10-22T07:00:00+00:00"
+    },
+    {
+      "id": "c91b4d14f30b0d7b",
+      "title": "Powerful earthquake in Tibet kills at least 16 people",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNclYwbUtMRW9UejZxZ2VidWVXd2hXbnkxNGNtNHZrQVNMVW41Q0JZQ2s2Y1BGcnhJNUhWSVR6WWlyUFhXTHZ0TlhyQmNUM1A3ZWwxRGpXNlZEQ2NHX0JjTXRZdmFMV1MzSkRVQTM2QU5wbC1fN0tXQUxON1ZlT1Jzd2ZCUzFYWjc0MldBZVR2U2VEcFRhS0NCM2F4aEUzcmQxamY1MThSbWQ3WENsODI5TdIBtgFBVV95cUxQT3Bta053czh0TjJLUnFNNWN4ekQ1WE93c3Vwc19yYU41aV9GYWZfVG1zdlpHX29LTXNtUTRBNmJwLUxmSVhKVlhyTDV5WmQ5VmUwQlhSbWh6aVNvMUpPNkNjMmpSZEM5TXcyY2NzNkgwbEp1MDJodWlaXzM1Q05ELVlIYWdPeXBqM2RyUExFNGx3eURjelhsUUQ3c2xZbTJ1M0FDam1ZYTFkbHl4MktJdHlVZjZoZw?oc=5",
+      "source_id": "aljazeera",
+      "source_name": "Al Jazeera",
+      "source_short": "AJ",
+      "group": "international",
+      "language": "EN",
+      "category": "earthquake",
+      "region": "西藏 Tibet",
+      "regions": [
+        "西藏 Tibet"
+      ],
+      "keywords": [
+        "earthquake",
+        "tibet"
+      ],
+      "severity": "normal",
+      "published_at": "2026-10-22T07:00:00+00:00"
+    }
+  ]
+}

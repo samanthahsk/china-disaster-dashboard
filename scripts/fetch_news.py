@@ -1,0 +1,450 @@
+#!/usr/bin/env python3
+"""Fetch public RSS/Atom feeds for Mainland China natural disaster coverage.
+
+Pure Python 3 standard library (zero pip dependencies).
+Outputs structured JSON to docs/data/news.json for the GitHub Pages dashboard.
+"""
+
+from __future__ import annotations
+
+import datetime as dt
+import email.utils
+import hashlib
+import html
+import json
+import os
+import re
+import sys
+import urllib.parse
+import urllib.request
+import xml.etree.ElementTree as ET
+from pathlib import Path
+from typing import Any
+
+ROOT = Path(__file__).resolve().parent.parent
+CONFIG_PATH = ROOT / "scripts" / "config.json"
+DATA_DIR = ROOT / "docs" / "data"
+OUTPUT_PATH = DATA_DIR / "news.json"
+
+HKT = dt.timezone(dt.timedelta(hours=8))
+USER_AGENT = (
+    "Mozilla/5.0 (compatible; ChinaDisasterMonitor/1.0; "
+    "+https://github.com/)"
+)
+
+TAG_RE = re.compile(r"<[^>]+>")
+WS_RE = re.compile(r"\s+")
+GNEWS_SUFFIX_RE = re.compile(r"\s+-\s+[^-]{1,40}$")
+PUNCT_RE = re.compile(r"[^\w\u4e00-\u9fff]+")
+
+
+def clean_html(text: str | None) -> str:
+    if not text:
+        return ""
+    unescaped = html.unescape(text)
+    stripped = TAG_RE.sub(" ", unescaped)
+    return WS_RE.sub(" ", html.unescape(stripped)).strip()
+
+
+def normalize_title(title: str) -> str:
+    base = GNEWS_SUFFIX_RE.sub("", title.strip())
+    return PUNCT_RE.sub("", base.lower())
+
+
+def article_id(title: str, source_id: str, url: str) -> str:
+    norm = normalize_title(title)
+    key = f"{source_id}|{norm}" if norm else f"{source_id}|{url}"
+    return hashlib.sha1(key.encode("utf-8")).hexdigest()[:16]
+
+
+def parse_date(raw: str | None) -> dt.datetime | None:
+    if not raw:
+        return None
+    raw = raw.strip()
+    try:
+        parsed = email.utils.parsedate_to_datetime(raw)
+        if parsed.tzinfo is None:
+            parsed = parsed.replace(tzinfo=dt.timezone.utc)
+        return parsed.astimezone(dt.timezone.utc)
+    except Exception:
+        pass
+    iso = raw.replace("Z", "+00:00")
+    try:
+        parsed = dt.datetime.fromisoformat(iso)
+        if parsed.tzinfo is None:
+            parsed = parsed.replace(tzinfo=dt.timezone.utc)
+        return parsed.astimezone(dt.timezone.utc)
+    except Exception:
+        return None
+
+
+def local_name(tag: str) -> str:
+    if "}" in tag:
+        return tag.split("}", 1)[1].lower()
+    return tag.lower()
+
+
+def build_source_url(source: dict[str, Any], lookback: str) -> str:
+    stype = source["type"]
+    if stype in ("rss", "usgs_atom"):
+        return source["url"]
+    site = source["site"]
+    if stype == "gnews_en":
+        q = (
+            f"site:{site} "
+            "(China OR Gansu OR Sichuan OR Yunnan OR Tibet OR Xinjiang OR Guangdong OR Qinghai OR Ningxia OR Guizhou OR Hunan OR Hubei OR Henan OR Guangxi OR Fujian) "
+            "(earthquake OR flood OR typhoon OR cyclone OR landslide OR mudslide OR drought OR wildfire OR blizzard OR heatwave OR disaster) "
+            f"when:{lookback}"
+        )
+        return "https://news.google.com/rss/search?" + urllib.parse.urlencode(
+            {"q": q, "hl": "en-US", "gl": "US", "ceid": "US:en"}
+        )
+    if stype == "gnews_zh":
+        q = (
+            f"site:{site} "
+            "(中國 OR 內地 OR 甘肅 OR 四川 OR 雲南 OR 西藏 OR 新疆 OR 廣東 OR 青海 OR 寧夏) "
+            "(地震 OR 水災 OR 洪水 OR 暴雨 OR 颱風 OR 山泥傾瀉 OR 泥石流 OR 旱災 OR 山火 OR 雪災) "
+            f"when:{lookback}"
+        )
+        return "https://news.google.com/rss/search?" + urllib.parse.urlencode(
+            {"q": q, "hl": "zh-HK", "gl": "HK", "ceid": "HK:zh-Hant"}
+        )
+    raise ValueError(f"Unsupported source type: {stype}")
+
+
+def fetch_xml(url: str, timeout: int = 15) -> bytes:
+    req = urllib.request.Request(
+        url,
+        headers={
+            "User-Agent": USER_AGENT,
+            "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml;q=0.9, */*;q=0.5",
+        },
+    )
+    with urllib.request.urlopen(req, timeout=timeout) as resp:
+        data = resp.read()
+    # Strip UTF-8 BOM if present (e.g. GDACS)
+    if data.startswith(b"\xef\xbb\xbf"):
+        data = data[3:]
+    return data
+
+
+def parse_feed_items(xml_bytes: bytes, source_type: str) -> list[dict[str, str]]:
+    root = ET.fromstring(xml_bytes)
+    items: list[dict[str, str]] = []
+    root_name = local_name(root.tag)
+
+    if root_name == "feed" or source_type == "usgs_atom":
+        for entry in root:
+            if local_name(entry.tag) != "entry":
+                continue
+            title = link = summary = pub = ""
+            for child in entry:
+                cn = local_name(child.tag)
+                if cn == "title" and child.text:
+                    title = child.text
+                elif cn == "link":
+                    href = child.attrib.get("href", "")
+                    rel = child.attrib.get("rel", "alternate")
+                    if href and (not link or rel == "alternate"):
+                        link = href
+                elif cn in ("summary", "content") and not summary and child.text:
+                    summary = child.text
+                elif cn in ("updated", "published") and not pub and child.text:
+                    pub = child.text
+            if title and link:
+                items.append(
+                    {
+                        "title": clean_html(title),
+                        "link": link.strip(),
+                        "summary": clean_html(summary),
+                        "published_raw": pub,
+                        "publisher": "",
+                    }
+                )
+        return items
+
+    for elem in root.iter():
+        if local_name(elem.tag) != "item":
+            continue
+        title = link = summary = pub = publisher = ""
+        for child in elem:
+            cn = local_name(child.tag)
+            if cn == "title" and child.text:
+                title = child.text
+            elif cn == "link" and child.text:
+                link = child.text
+            elif cn in ("description", "summary", "encoded") and not summary and child.text:
+                summary = child.text
+            elif cn in ("pubdate", "date", "updated") and not pub and child.text:
+                pub = child.text
+            elif cn == "source" and child.text:
+                publisher = child.text.strip()
+        if title and link:
+            items.append(
+                {
+                    "title": clean_html(title),
+                    "link": link.strip(),
+                    "summary": clean_html(summary),
+                    "published_raw": pub,
+                    "publisher": publisher,
+                }
+            )
+    return items
+
+
+CJK_RE = re.compile(r"[\u4e00-\u9fff]")
+
+
+def kw_matches(kw: str, text: str) -> bool:
+    kw_low = kw.lower()
+    if CJK_RE.search(kw_low):
+        return kw_low in text
+    return re.search(rf"(?<![a-z0-9]){re.escape(kw_low)}(?![a-z0-9])", text) is not None
+
+
+def classify_article(
+    title: str,
+    summary: str,
+    source: dict[str, Any],
+    cfg: dict[str, Any],
+) -> dict[str, Any] | None:
+    title_low = title.lower()
+    full_text = f"{title} {summary}".lower()
+
+    # Check exclusion phrases against title
+    for phrase in cfg.get("exclude_phrases", []):
+        if phrase.lower() in title_low:
+            return None
+
+    # Special USGS/GDACS safeguard: avoid offshore non-Mainland entries like South China Sea or Taiwan
+    if source["group"] == "official":
+        if "taiwan" in title_low or "south china sea" in title_low or "east china sea" in title_low:
+            return None
+
+    # Match disaster keywords in title first (GDACS/official feeds may keep details in summary)
+    disaster_text = full_text if source["group"] == "official" else title_low
+
+    # Region matching (check title first for general media; fallback to full text only if China-scoped feed)
+    region_text = title_low if source.get("need_china_filter", True) else full_text
+    # Prevent "喜馬拉雅山西" false match on Shanxi
+    region_text_safe = region_text.replace("喜馬拉雅山西", "").replace("喜马拉雅山西", "")
+
+    matched_regions: list[str] = []
+    matched_region_kws: list[str] = []
+    for region_label, kws in cfg["regions"].items():
+        hits = [kw for kw in kws if kw_matches(kw, region_text_safe)]
+        if hits:
+            if region_label == "中國內地 Mainland China" and matched_regions:
+                continue
+            matched_regions.append(region_label)
+            matched_region_kws.extend(hits[:2])
+
+    if source.get("need_china_filter", True) and not matched_regions:
+        return None
+
+    # Category & disaster keyword matching
+    categories_matched: list[str] = []
+    matched_disaster_kws: list[str] = []
+    if source["type"] == "usgs_atom":
+        categories_matched.append("earthquake")
+        matched_disaster_kws.append("USGS M4.5+")
+    else:
+        for cat_key, cat_info in cfg["categories"].items():
+            hits = [kw for kw in cat_info["keywords"] if kw_matches(kw, disaster_text)]
+            if hits:
+                categories_matched.append(cat_key)
+                matched_disaster_kws.extend(hits[:3])
+
+    if not categories_matched:
+        return None
+
+    # For Google News RSS, strip trailing " - CNN" style suffix if redundant in display
+    clean_title = title
+    if source["type"].startswith("gnews_"):
+        clean_title = GNEWS_SUFFIX_RE.sub("", title).strip() or title
+
+    # Avoid Google News duplicate summary that simply echoes title
+    clean_summary = summary
+    if source["type"].startswith("gnews_"):
+        norm_s = PUNCT_RE.sub("", clean_summary.lower())
+        norm_t = PUNCT_RE.sub("", clean_title.lower())
+        if not norm_s or norm_s.startswith(norm_t[:25]):
+            clean_summary = ""
+    if len(clean_summary) > 260:
+        clean_summary = clean_summary[:257].rstrip() + "..."
+
+    # Prefer specific category over "other"
+    primary_cat = next((c for c in categories_matched if c != "other"), categories_matched[0])
+    primary_region = matched_regions[0] if matched_regions else "中國內地 Mainland China"
+
+    # Extract GDACS severity if present
+    severity = "normal"
+    if source["id"] == "gdacs":
+        if title_low.startswith("red ") or kw_matches("alertlevel: red", full_text) or kw_matches("red alert", full_text):
+            severity = "high"
+        elif title_low.startswith("orange ") or kw_matches("alertlevel: orange", full_text) or kw_matches("orange alert", full_text):
+            severity = "medium"
+    elif source["id"] == "usgs_eq":
+        mag_match = re.search(r"\bm\s*(\d+(?:\.\d+)?)", title_low)
+        if mag_match:
+            mag = float(mag_match.group(1))
+            if mag >= 6.0:
+                severity = "high"
+            elif mag >= 5.2:
+                severity = "medium"
+
+    dedup_kws = list(dict.fromkeys(matched_disaster_kws + matched_region_kws))[:6]
+
+    return {
+        "title": clean_title,
+        "summary": clean_summary,
+        "category": primary_cat,
+        "categories": categories_matched,
+        "region": primary_region,
+        "regions": matched_regions[:3] if matched_regions else [primary_region],
+        "keywords": dedup_kws,
+        "severity": severity,
+    }
+
+
+def load_existing() -> dict[str, Any]:
+    if not OUTPUT_PATH.exists():
+        return {"articles": []}
+    try:
+        return json.loads(OUTPUT_PATH.read_text(encoding="utf-8"))
+    except Exception:
+        return {"articles": []}
+
+
+def main() -> int:
+    cfg = json.loads(CONFIG_PATH.read_text(encoding="utf-8"))
+    lookback = os.environ.get("LOOKBACK_WINDOW", cfg.get("default_lookback", "7d")).strip() or "7d"
+    now = dt.datetime.now(dt.timezone.utc)
+    max_age = dt.timedelta(days=int(cfg.get("max_age_days", 90)))
+    max_articles = int(cfg.get("max_articles", 600))
+
+    existing_data = load_existing()
+    merged: dict[str, dict[str, Any]] = {}
+    for art in existing_data.get("articles", []):
+        if "id" in art:
+            merged[art["id"]] = art
+
+    sources_status: list[dict[str, Any]] = []
+    new_count = 0
+
+    for source in cfg["sources"]:
+        if not source.get("enabled", True):
+            continue
+        url = build_source_url(source, lookback)
+        status_entry: dict[str, Any] = {
+            "id": source["id"],
+            "name": source["name"],
+            "short": source["short"],
+            "group": source["group"],
+            "language": source["language"],
+            "note": source.get("note", ""),
+            "status": "ok",
+            "fetched": 0,
+            "matched": 0,
+            "error": "",
+            "checked_at": now.isoformat(),
+        }
+        try:
+            xml_bytes = fetch_xml(url)
+            raw_items = parse_feed_items(xml_bytes, source["type"])
+            status_entry["fetched"] = len(raw_items)
+
+            for item in raw_items:
+                classified = classify_article(item["title"], item["summary"], source, cfg)
+                if not classified:
+                    continue
+                pub_dt = parse_date(item["published_raw"]) or now
+                if now - pub_dt > max_age:
+                    continue
+                aid = article_id(classified["title"], source["id"], item["link"])
+                status_entry["matched"] += 1
+                is_new = aid not in merged
+                record = {
+                    "id": aid,
+                    "title": classified["title"],
+                    "summary": classified["summary"],
+                    "url": item["link"],
+                    "source_id": source["id"],
+                    "source_name": source["name"],
+                    "source_short": source["short"],
+                    "group": source["group"],
+                    "language": source["language"],
+                    "category": classified["category"],
+                    "region": classified["region"],
+                    "regions": classified["regions"],
+                    "keywords": classified["keywords"],
+                    "severity": classified["severity"],
+                    "published_at": pub_dt.isoformat(),
+                }
+                if is_new:
+                    merged[aid] = record
+                    new_count += 1
+                else:
+                    # Keep earlier discovered item but refresh summary if previously empty
+                    if not merged[aid].get("summary") and record["summary"]:
+                        merged[aid]["summary"] = record["summary"]
+        except Exception as exc:
+            status_entry["status"] = "error"
+            status_entry["error"] = str(exc)[:180]
+            print(f"[WARN] {source['name']}: {exc}", file=sys.stderr)
+
+        sources_status.append(status_entry)
+        print(
+            f"[{status_entry['status'].upper():5s}] {source['name']:24s} "
+            f"fetched={status_entry['fetched']:3d} matched={status_entry['matched']:2d}"
+        )
+
+    # Deduplicate near-identical headlines from same outlet group when official + archive both match (e.g. BBC)
+    final_list: list[dict[str, Any]] = []
+    seen_norm: set[str] = set()
+    sorted_all = sorted(
+        merged.values(),
+        key=lambda a: parse_date(a.get("published_at")) or dt.datetime.min.replace(tzinfo=dt.timezone.utc),
+        reverse=True,
+    )
+    for art in sorted_all:
+        pub_dt = parse_date(art.get("published_at"))
+        if pub_dt and (now - pub_dt > max_age):
+            continue
+        norm_key = f"{art['source_short'].lower()}|{normalize_title(art['title'])}"
+        if norm_key in seen_norm:
+            continue
+        seen_norm.add(norm_key)
+        final_list.append(art)
+        if len(final_list) >= max_articles:
+            break
+
+    # Build lightweight category labels map for frontend
+    category_meta = {
+        k: {"label_zh": v["label_zh"], "label_en": v["label_en"]}
+        for k, v in cfg["categories"].items()
+    }
+
+    output = {
+        "meta": {
+            "updated_at": now.isoformat(),
+            "updated_hkt": now.astimezone(HKT).strftime("%Y-%m-%d %H:%M HKT"),
+            "lookback_window": lookback,
+            "total_articles": len(final_list),
+            "new_in_run": new_count,
+            "sources_total": len(sources_status),
+            "sources_ok": sum(1 for s in sources_status if s["status"] == "ok"),
+        },
+        "categories": category_meta,
+        "sources": sources_status,
+        "articles": final_list,
+    }
+
+    DATA_DIR.mkdir(parents=True, exist_ok=True)
+    OUTPUT_PATH.write_text(json.dumps(output, ensure_ascii=False, indent=2), encoding="utf-8")
+    print(f"\nSaved {len(final_list)} articles ({new_count} new) to {OUTPUT_PATH}")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

@@ -1,0 +1,45 @@
+name: Hourly Media Disaster Monitor
+
+on:
+  schedule:
+    # Run every hour at minute 15 UTC (avoids peak congestion at :00)
+    - cron: '15 * * * *'
+  workflow_dispatch:
+    inputs:
+      lookback_days:
+        description: 'Optional override for Google News lookback window (e.g. 1d, 7d, 30d)'
+        required: false
+        default: '1d'
+
+permissions:
+  contents: write
+
+jobs:
+  fetch-and-update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Fetch latest media & disaster feeds
+        env:
+          LOOKBACK_WINDOW: ${{ inputs.lookback_days || '7d' }}
+        run: python3 scripts/fetch_news.py
+
+      - name: Commit updated data if changed
+        run: |
+          if [ -n "$(git status --porcelain docs/data/)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add docs/data/
+            git commit -m "chore: update disaster monitor data [skip ci]"
+            git push
+          else
+            echo "No data changes to commit."
+          fi

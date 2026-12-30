@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>中國內地天然災害傳媒監察｜China Disaster Media Monitor</title>
+  <meta name="description" content="每小時自動監察香港與外國主要傳媒（CNN、BBC、AP、Reuters、The Guardian、SCMP、RTHK、明報、HK01 等）及 USGS／GDACS 官方警報關於中國內地天然災害的報導。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <!-- Masthead -->
+    <header class="masthead">
+      <div class="masthead-rule"></div>
+      <div class="masthead-inner">
+        <div class="masthead-title-block">
+          <div class="masthead-kicker">PUBLIC MEDIA MONITORING DESK · 每小時自動更新</div>
+          <h1 id="page-title">中國內地天然災害傳媒監察</h1>
+          <p class="masthead-sub">持續追蹤外國與香港主要傳媒，並交叉比對聯合國 GDACS 與美國 USGS 災害警報</p>
+        </div>
+        <div class="masthead-actions">
+          <div class="meta-sync" id="sync-status">
+            <span class="meta-label">最後更新</span>
+            <span class="meta-value" id="last-updated">載入中...</span>
+          </div>
+          <div class="action-buttons">
+            <button type="button" class="btn btn-ghost" id="btn-sources" aria-haspopup="dialog">
+              <span class="status-dot" id="health-dot"></span>
+              來源狀態 <span id="sources-summary">—</span>
+            </button>
+            <button type="button" class="btn btn-ghost" id="btn-export-csv">匯出 CSV</button>
+            <button type="button" class="btn btn-primary" id="btn-digest" aria-haspopup="dialog">複製日報摘要</button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- KPI Strip -->
+      <section class="kpi-strip" aria-label="監察統計概覽">
+        <div class="kpi-cell">
+          <span class="kpi-label">符合條件報導</span>
+          <strong class="kpi-value" id="kpi-total">—</strong>
+          <span class="kpi-note" id="kpi-total-note">全部收錄共 — 則</span>
+        </div>
+        <div class="kpi-cell">
+          <span class="kpi-label">過去 24 小時</span>
+          <strong class="kpi-value" id="kpi-24h">—</strong>
+          <span class="kpi-note">即時突發熱度</span>
+        </div>
+        <div class="kpi-cell">
+          <span class="kpi-label">涵蓋傳媒／機構</span>
+          <strong class="kpi-value" id="kpi-outlets">—</strong>
+          <span class="kpi-note" id="kpi-outlets-note">監察清單 — 個來源</span>
+        </div>
+        <div class="kpi-cell">
+          <span class="kpi-label">涉及地區</span>
+          <strong class="kpi-value" id="kpi-regions">—</strong>
+          <span class="kpi-note" id="kpi-top-region">主要地區：—</span>
+        </div>
+      </section>
+
+      <!-- Analytics Band -->
+      <section class="analytics-band" aria-label="趨勢與分佈分析">
+        <div class="panel panel-timeline">
+          <div class="panel-header">
+            <h2>過去 30 日報導趨勢</h2>
+            <span class="panel-hint" id="timeline-hint">點擊長條可篩選該日報導</span>
+          </div>
+          <div class="timeline-wrap" id="timeline-chart" role="img" aria-label="過去 30 日每日報導數量長條圖"></div>
+        </div>
+
+        <div class="panel panel-breakdown">
+          <div class="panel-header">
+            <div class="tab-mini" role="tablist" aria-label="分佈檢視切換">
+              <button type="button" class="tab-mini-btn active" id="tab-cat" data-mode="category" role="tab" aria-selected="true">災種分佈</button>
+              <button type="button" class="tab-mini-btn" id="tab-region" data-mode="region" role="tab" aria-selected="false">地區分佈</button>
+            </div>
+            <span class="panel-hint">點擊項目快速篩選</span>
+          </div>
+          <div class="breakdown-list" id="breakdown-list"></div>
+        </div>
+      </section>
+
+      <!-- Filter Toolbar -->
+      <section class="toolbar" aria-label="篩選與搜尋">
+        <div class="toolbar-row-top">
+          <div class="segmented" role="tablist" aria-label="來源分類">
+            <button type="button" class="seg-btn active" data-group="all" id="grp-all" role="tab" aria-selected="true">全部</button>
+            <button type="button" class="seg-btn" data-group="international" id="grp-intl" role="tab" aria-selected="false">外國傳媒</button>
+            <button type="button" class="seg-btn" data-group="hk" id="grp-hk" role="tab" aria-selected="false">香港傳媒</button>
+            <button type="button" class="seg-btn" data-group="official" id="grp-official" role="tab" aria-selected="false">官方警報</button>
+          </div>
+
+          <div class="toolbar-controls">
+            <div class="search-wrap">
+              <svg class="search-icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+                <circle cx="9" cy="9" r="5.75" />
+                <path d="M13.5 13.5L17 17" stroke-linecap="round" />
+              </svg>
+              <input type="search" id="search-input" class="search-input" placeholder="搜尋標題、省份、傳媒或關鍵字…" autocomplete="off" />
+            </div>
+
+            <select id="time-filter" class="select-input" aria-label="時間範圍">
+              <option value="all">全部時間</option>
+              <option value="24h">過去 24 小時</option>
+              <option value="7d">過去 7 日</option>
+              <option value="30d" selected>過去 30 日</option>
+            </select>
+
+            <button type="button" class="btn btn-star-filter" id="btn-starred-only" aria-pressed="false">
+              ★ 已標記 <span id="starred-count">0</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="toolbar-row-bottom">
+          <div class="cat-pills" id="category-pills" aria-label="災種篩選"></div>
+          <div class="active-filters" id="active-filters"></div>
+        </div>
+      </section>
+
+      <!-- Feed Section -->
+      <section class="feed-section" aria-label="報導清單">
+        <div class="feed-meta-bar">
+          <span id="feed-count">載入報導中…</span>
+          <span class="feed-note">標記 ★ 會保存在你的瀏覽器，方便整理每日簡報</span>
+        </div>
+
+        <div class="feed-list" id="feed-list"></div>
+
+        <div class="load-more-wrap" id="load-more-wrap" hidden>
+          <button type="button" class="btn btn-ghost btn-wide" id="btn-load-more">載入更多報導</button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-left">
+        <span>China Disaster Media Monitor · 部署於 GitHub Pages + GitHub Actions</span>
+        <span class="footer-sep">·</span>
+        <span>資料來源包括官方 RSS、USGS、GDACS 及 Google News RSS 補位（僅供公開資訊監察參考）</span>
+      </div>
+      <div class="footer-right">
+        <span id="footer-updated">—</span>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Source Health Modal -->
+  <div class="modal-backdrop" id="modal-sources" role="dialog" aria-modal="true" aria-labelledby="modal-sources-title" hidden>
+    <div class="modal-card modal-wide">
+      <div class="modal-head">
+        <div>
+          <h2 id="modal-sources-title">監察來源健康狀態</h2>
+          <p class="modal-sub" id="modal-sources-sub">上次掃描：—</p>
+        </div>
+        <button type="button" class="modal-close" data-close="modal-sources" aria-label="關閉">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="table-scroll">
+          <table class="data-table" id="sources-table">
+            <thead>
+              <tr>
+                <th>傳媒／機構</th>
+                <th>分類</th>
+                <th>方式</th>
+                <th>狀態</th>
+                <th class="num">抓回</th>
+                <th class="num">命中</th>
+              </tr>
+            </thead>
+            <tbody id="sources-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Daily Digest Modal -->
+  <div class="modal-backdrop" id="modal-digest" role="dialog" aria-modal="true" aria-labelledby="modal-digest-title" hidden>
+    <div class="modal-card">
+      <div class="modal-head">
+        <div>
+          <h2 id="modal-digest-title">產生日報摘要（可貼入 Outlook／Teams）</h2>
+          <p class="modal-sub">選擇要納入簡報的報導範圍，一鍵複製整齊格式</p>
+        </div>
+        <button type="button" class="modal-close" data-close="modal-digest" aria-label="關閉">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="digest-controls">
+          <div class="segmented segmented-sm" role="tablist">
+            <button type="button" class="seg-btn active" data-digest="filtered" id="dig-filtered">目前篩選結果</button>
+            <button type="button" class="seg-btn" data-digest="24h" id="dig-24h">過去 24 小時</button>
+            <button type="button" class="seg-btn" data-digest="7d" id="dig-7d">過去 7 日</button>
+            <button type="button" class="seg-btn" data-digest="starred" id="dig-starred">已標記 ★</button>
+          </div>
+          <button type="button" class="btn btn-primary" id="btn-copy-digest">複製文字摘要</button>
+        </div>
+        <textarea id="digest-textarea" class="digest-textarea" readonly aria-label="日報摘要文字內容"></textarea>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+  <div class="chart-tooltip" id="chart-tooltip" hidden></div>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>

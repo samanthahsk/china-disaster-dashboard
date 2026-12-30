@@ -1,0 +1,361 @@
+{
+  "max_articles": 600,
+  "max_age_days": 90,
+  "default_lookback": "30d",
+  "sources": [
+    {
+      "id": "bbc_asia",
+      "name": "BBC News (Asia)",
+      "short": "BBC",
+      "group": "international",
+      "type": "rss",
+      "language": "EN",
+      "url": "https://feeds.bbci.co.uk/news/world/asia/rss.xml",
+      "need_china_filter": true,
+      "enabled": true,
+      "note": "Official RSS"
+    },
+    {
+      "id": "bbc_zh",
+      "name": "BBC 中文 (繁體)",
+      "short": "BBC中",
+      "group": "international",
+      "type": "rss",
+      "language": "ZH",
+      "url": "https://feeds.bbci.co.uk/zhongwen/trad/rss.xml",
+      "need_china_filter": true,
+      "enabled": true,
+      "note": "Official RSS"
+    },
+    {
+      "id": "guardian_china",
+      "name": "The Guardian (China)",
+      "short": "Guardian",
+      "group": "international",
+      "type": "rss",
+      "language": "EN",
+      "url": "https://www.theguardian.com/world/china/rss",
+      "need_china_filter": false,
+      "enabled": true,
+      "note": "Official RSS"
+    },
+    {
+      "id": "cnn",
+      "name": "CNN",
+      "short": "CNN",
+      "group": "international",
+      "type": "gnews_en",
+      "language": "EN",
+      "site": "cnn.com",
+      "need_china_filter": true,
+      "enabled": true,
+      "note": "Google News RSS"
+    },
+    {
+      "id": "ap",
+      "name": "AP News",
+      "short": "AP",
+      "group": "international",
+      "type": "gnews_en",
+      "language": "EN",
+      "site": "apnews.com",
+      "need_china_filter": true,
+      "enabled": true,
+      "note": "Google News RSS"
+    },
+    {
+      "id": "reuters",
+      "name": "Reuters",
+      "short": "Reuters",
+      "group": "international",
+      "type": "gnews_en",
+      "language": "EN",
+      "site": "reuters.com",
+      "need_china_filter": true,
+      "enabled": true,
+      "note": "Google News RSS"
+    },
+    {
+      "id": "aljazeera",
+      "name": "Al Jazeera",
+      "short": "AJ",
+      "group": "international",
+      "type": "gnews_en",
+      "language": "EN",
+      "site": "aljazeera.com",
+      "need_china_filter": true,
+      "enabled": true,
+      "note": "Google News RSS"
+    },
+    {
+      "id": "bbc_search",
+      "name": "BBC News (Archive)",
+      "short": "BBC",
+      "group": "international",
+      "type": "gnews_en",
+      "language": "EN",
+      "site": "bbc.com",
+      "need_china_filter": true,
+      "enabled": true,
+      "note": "Google News RSS"
+    },
+    {
+      "id": "scmp_china",
+      "name": "SCMP (China)",
+      "short": "SCMP",
+      "group": "hk",
+      "type": "rss",
+      "language": "EN",
+      "url": "https://www.scmp.com/rss/4/feed",
+      "need_china_filter": false,
+      "enabled": true,
+      "note": "Official RSS"
+    },
+    {
+      "id": "rthk_zh",
+      "name": "RTHK 大中華",
+      "short": "RTHK",
+      "group": "hk",
+      "type": "rss",
+      "language": "ZH",
+      "url": "https://rthk.hk/rthk/news/rss/c_expressnews_greaterchina.xml",
+      "need_china_filter": false,
+      "enabled": true,
+      "note": "Official RSS"
+    },
+    {
+      "id": "rthk_en",
+      "name": "RTHK Greater China",
+      "short": "RTHK EN",
+      "group": "hk",
+      "type": "rss",
+      "language": "EN",
+      "url": "https://rthk.hk/rthk/news/rss/e_expressnews_egreaterchina.xml",
+      "need_china_filter": false,
+      "enabled": true,
+      "note": "Official RSS"
+    },
+    {
+      "id": "mingpao",
+      "name": "明報 Ming Pao",
+      "short": "明報",
+      "group": "hk",
+      "type": "gnews_zh",
+      "language": "ZH",
+      "site": "news.mingpao.com",
+      "need_china_filter": true,
+      "enabled": true,
+      "note": "Google News RSS"
+    },
+    {
+      "id": "hk01",
+      "name": "香港01 HK01",
+      "short": "HK01",
+      "group": "hk",
+      "type": "gnews_zh",
+      "language": "ZH",
+      "site": "hk01.com",
+      "need_china_filter": true,
+      "enabled": true,
+      "note": "Google News RSS"
+    },
+    {
+      "id": "now_news",
+      "name": "Now 新聞",
+      "short": "Now",
+      "group": "hk",
+      "type": "gnews_zh",
+      "language": "ZH",
+      "site": "news.now.com",
+      "need_china_filter": true,
+      "enabled": true,
+      "note": "Google News RSS"
+    },
+    {
+      "id": "stheadline",
+      "name": "星島頭條",
+      "short": "星島",
+      "group": "hk",
+      "type": "gnews_zh",
+      "language": "ZH",
+      "site": "stheadline.com",
+      "need_china_filter": true,
+      "enabled": true,
+      "note": "Google News RSS"
+    },
+    {
+      "id": "oncc",
+      "name": "東網 on.cc",
+      "short": "東網",
+      "group": "hk",
+      "type": "gnews_zh",
+      "language": "ZH",
+      "site": "on.cc",
+      "need_china_filter": true,
+      "enabled": true,
+      "note": "Google News RSS"
+    },
+    {
+      "id": "am730",
+      "name": "AM730",
+      "short": "AM730",
+      "group": "hk",
+      "type": "gnews_zh",
+      "language": "ZH",
+      "site": "am730.com.hk",
+      "need_china_filter": true,
+      "enabled": true,
+      "note": "Google News RSS"
+    },
+    {
+      "id": "gdacs",
+      "name": "GDACS 災害警報",
+      "short": "GDACS",
+      "group": "official",
+      "type": "rss",
+      "language": "EN",
+      "url": "https://www.gdacs.org/xml/rss.xml",
+      "need_china_filter": true,
+      "enabled": true,
+      "note": "UN / EU Official Alert Feed"
+    },
+    {
+      "id": "usgs_eq",
+      "name": "USGS Earthquakes",
+      "short": "USGS",
+      "group": "official",
+      "type": "usgs_atom",
+      "language": "EN",
+      "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_month.atom",
+      "need_china_filter": true,
+      "enabled": true,
+      "note": "Official USGS M4.5+ Feed"
+    }
+  ],
+  "categories": {
+    "earthquake": {
+      "label_zh": "地震",
+      "label_en": "Earthquake",
+      "keywords": [
+        "earthquake", "quake", "tremor", "aftershock", "seismic", "magnitude",
+        "地震", "強震", "强震", "餘震", "余震", "震級", "震级", "黎克特制", "里氏"
+      ]
+    },
+    "flood": {
+      "label_zh": "水災・暴雨",
+      "label_en": "Flood & Rain",
+      "keywords": [
+        "flood", "flooding", "flash flood", "deluge", "heavy rain", "torrential rain", "rainstorm", "monsoon", "dam burst", "dam collapse", "levee breach",
+        "水災", "水灾", "洪水", "洪災", "洪灾", "山洪", "汛情", "防汛", "暴雨", "豪雨", "潰壩", "溃坝", "決堤", "决堤", "內澇", "内涝", "氾濫"
+      ]
+    },
+    "typhoon": {
+      "label_zh": "颱風・風暴",
+      "label_en": "Typhoon & Storm",
+      "keywords": [
+        "typhoon", "super typhoon", "cyclone", "tropical storm", "hurricane", "tornado", "gale",
+        "颱風", "台风", "超強颱風", "超强台风", "熱帶風暴", "热带风暴", "颶風", "飓风", "龍捲風", "龙卷风"
+      ]
+    },
+    "landslide": {
+      "label_zh": "山泥傾瀉・泥石流",
+      "label_en": "Landslide",
+      "keywords": [
+        "landslide", "mudslide", "debris flow", "rockslide", "sinkhole", "avalanche",
+        "山泥傾瀉", "山泥倾泻", "山體滑坡", "山体滑坡", "土石流", "泥石流", "地陷", "雪崩", "塌方"
+      ]
+    },
+    "extreme_weather": {
+      "label_zh": "極端天氣・旱雪",
+      "label_en": "Extreme Weather",
+      "keywords": [
+        "blizzard", "snowstorm", "heavy snow", "ice storm", "freezing rain", "cold wave", "heatwave", "heat wave", "drought", "hailstorm", "sandstorm", "dust storm", "extreme weather", "snowfall",
+        "雪災", "雪灾", "暴雪", "冰災", "冰灾", "凍雨", "冻雨", "寒潮", "熱浪", "热浪", "乾旱", "干旱", "旱災", "旱灾", "冰雹", "沙塵暴", "沙尘暴", "極端天氣", "极端天气"
+      ]
+    },
+    "fire": {
+      "label_zh": "山火・林火",
+      "label_en": "Wildfire",
+      "keywords": [
+        "wildfire", "forest fire", "bushfire", "mountain fire",
+        "山火", "森林大火", "林火", "野火"
+      ]
+    },
+    "other": {
+      "label_zh": "其他災害・救災",
+      "label_en": "Other Disaster",
+      "keywords": [
+        "tsunami", "volcano", "volcanic eruption", "natural disaster", "disaster relief",
+        "海嘯", "海啸", "火山", "天災", "天灾", "天然災害", "自然災害", "自然灾害", "救災", "救灾", "災情", "灾情", "災區", "灾区"
+      ]
+    }
+  },
+  "exclude_phrases": [
+    "taiwan earthquake",
+    "earthquake in taiwan",
+    "japan snowstorm",
+    "hong kong observatory",
+    "south china sea",
+    "east china sea",
+    "indochina",
+    "stock market",
+    "tariff",
+    "trade war",
+    "price flood",
+    "flood the market",
+    "flood of",
+    "seismic shift",
+    "earthquake in politics",
+    "政治地震",
+    "金融海嘯",
+    "金融风暴",
+    "股災",
+    "台灣地震",
+    "臺灣地震",
+    "花蓮地震",
+    "台南地震",
+    "宜蘭地震",
+    "日本地震",
+    "美國",
+    "工廠爆炸",
+    "軍工廠爆炸",
+    "爆炸如地震",
+    "相當於",
+    "weekend reads you missed",
+    "morning brief"
+  ],
+  "regions": {
+    "甘肅 Gansu": ["gansu", "lanzhou", "huining", "dingxi", "jishishan", "tebo", "diebu", "甘肅", "甘肃", "蘭州", "兰州", "會寧", "会宁", "定西", "積石山", "积石山", "迭部"],
+    "四川 Sichuan": ["sichuan", "chengdu", "luding", "luxian", "yunjin", "ya'an", "aba", "ganzi", "四川", "成都", "瀘定", "瀘縣", "泸县", "雅安", "阿壩", "甘孜"],
+    "西藏 Tibet": ["tibet", "xizang", "lhasa", "shigatse", "tingri", "nagqu", "西藏", "拉薩", "日喀則", "定日", "那曲"],
+    "雲南 Yunnan": ["yunnan", "kunming", "dali", "lijiang", "zhaotong", "雲南", "云南", "昆明", "大理", "麗江", "昭通"],
+    "青海 Qinghai": ["qinghai", "xining", "yushu", "青海", "西寧", "玉樹"],
+    "新疆 Xinjiang": ["xinjiang", "urumqi", "kashgar", "aksu", "turpan", "aqqan", "新疆", "烏魯木齊", "喀什", "阿克蘇", "吐魯番"],
+    "寧夏 Ningxia": ["ningxia", "yinchuan", "xiji", "寧夏", "宁夏", "銀川", "西吉"],
+    "貴州 Guizhou": ["guizhou", "guiyang", "貴州", "贵州", "貴陽"],
+    "陝西 Shaanxi": ["shaanxi", "xi'an", "xian", "陝西", "陕西", "西安"],
+    "山西 Shanxi": ["shanxi", "taiyuan", "山西省", "山西運城", "山西太原", "山西大同", "太原"],
+    "廣東 Guangdong": ["guangdong", "guangzhou", "shenzhen", "zhuhai", "meizhou", "zhanjiang", "廣東", "广东", "廣州", "广州", "深圳", "珠海", "梅州", "湛江"],
+    "廣西 Guangxi": ["guangxi", "nanning", "guilin", "廣西", "广西", "南寧", "桂林"],
+    "湖南 Hunan": ["hunan", "changsha", "yueyang", "湖南", "長沙", "岳陽"],
+    "湖北 Hubei": ["hubei", "wuhan", "湖北", "武漢"],
+    "河南 Henan": ["henan", "zhengzhou", "河南", "鄭州"],
+    "河北 Hebei": ["hebei", "shijiazhuang", "zhuozhou", "baoding", "河北", "石家莊", "涿州", "保定"],
+    "山東 Shandong": ["shandong", "jinan", "qingdao", "山東", "山东", "濟南", "青島"],
+    "福建 Fujian": ["fujian", "fuzhou", "xiamen", "quanzhou", "福建", "福州", "廈門", "泉州"],
+    "浙江 Zhejiang": ["zhejiang", "hangzhou", "ningbo", "wenzhou", "浙江", "杭州", "寧波", "溫州"],
+    "江蘇 Jiangsu": ["jiangsu", "nanjing", "suzhou", "江蘇", "江苏", "南京", "蘇州"],
+    "安徽 Anhui": ["anhui", "hefei", "huangshan", "安徽", "合肥", "黃山"],
+    "江西 Jiangxi": ["jiangxi", "nanchang", "poyang", "江西", "南昌", "鄱陽"],
+    "海南 Hainan": ["hainan", "haikou", "sanya", "海南", "海口", "三亞"],
+    "北京 Beijing": ["beijing", "北京"],
+    "上海 Shanghai": ["shanghai", "上海"],
+    "天津 Tianjin": ["tianjin", "天津"],
+    "重慶 Chongqing": ["chongqing", "重慶", "重庆"],
+    "黑龍江 Heilongjiang": ["heilongjiang", "harbin", "黑龍江", "黑龙江", "哈爾濱"],
+    "吉林 Jilin": ["jilin", "changchun", "吉林", "長春"],
+    "遼寧 Liaoning": ["liaoning", "shenyang", "dalian", "遼寧", "辽宁", "瀋陽", "大連"],
+    "內蒙古 Inner Mongolia": ["inner mongolia", "hohhot", "內蒙古", "内蒙古", "呼和浩特"],
+    "中國內地 Mainland China": ["china", "chinese", "mainland china", "northwest china", "northwestern china", "southwest china", "southwestern china", "southern china", "eastern china", "northern china", "northeast china", "中國", "中国", "內地", "内地", "大陸", "大陆", "華南", "華北", "西北", "西南"]
+  }
+}
