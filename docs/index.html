@@ -63,6 +63,17 @@
         </div>
       </section>
 
+      <!-- Priority Focus Strip -->
+      <section class="priority-strip" aria-label="重點關注省市">
+        <div class="priority-head">
+          <span class="priority-title">重點關注地區</span>
+          <button type="button" class="priority-all-btn" id="btn-priority-only" aria-pressed="false">
+            只睇全部重點 <span class="priority-count" id="priority-total-count">0</span>
+          </button>
+        </div>
+        <div class="priority-chips" id="priority-chips"></div>
+      </section>
+
       <!-- Analytics Band -->
       <section class="analytics-band" aria-label="趨勢與分佈分析">
         <div class="panel panel-timeline">
@@ -194,6 +205,7 @@
         <div class="digest-controls">
           <div class="segmented segmented-sm" role="tablist">
             <button type="button" class="seg-btn active" data-digest="filtered" id="dig-filtered">目前篩選結果</button>
+            <button type="button" class="seg-btn" data-digest="priority" id="dig-priority">重點關注地區</button>
             <button type="button" class="seg-btn" data-digest="24h" id="dig-24h">過去 24 小時</button>
             <button type="button" class="seg-btn" data-digest="7d" id="dig-7d">過去 7 日</button>
             <button type="button" class="seg-btn" data-digest="starred" id="dig-starred">已標記 ★</button>

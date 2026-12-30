@@ -232,6 +232,114 @@ body {
   text-overflow: ellipsis;
 }
 
+/* Priority Focus Strip */
+.priority-strip {
+  margin-top: 12px;
+  padding: 12px 18px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.priority-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.priority-title {
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--ink);
+  letter-spacing: 0.02em;
+}
+
+.priority-all-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  border: 1px solid var(--border-strong);
+  background: var(--surface-muted);
+  color: var(--ink-secondary);
+  border-radius: 99px;
+  padding: 3px 10px;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.priority-all-btn:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.priority-all-btn.active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #ffffff;
+}
+
+.priority-chips {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.priority-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 30px;
+  padding: 0 11px;
+  border: 1px solid var(--border);
+  background: #faf9f6;
+  color: var(--ink);
+  border-radius: 4px;
+  font-family: inherit;
+  font-size: 12.5px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.priority-chip:hover {
+  border-color: var(--accent);
+  background: #fdf6f6;
+}
+
+.priority-chip.active {
+  background: #fef2f2;
+  border-color: var(--accent);
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.priority-count {
+  font-size: 11.5px;
+  font-variant-numeric: tabular-nums;
+  opacity: 0.8;
+}
+
+.priority-chip.has-hits .priority-count {
+  color: var(--accent);
+  font-weight: 700;
+  opacity: 1;
+}
+
+.tag-priority {
+  background: #991b1b;
+  color: #ffffff;
+}
+
 /* Analytics Band */
 .analytics-band {
   display: grid;

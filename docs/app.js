@@ -25,6 +25,8 @@
     group: 'all',
     category: 'all',
     region: 'all',
+    priorityOnly: false,
+    priorityId: null,
     dateKey: null,
     timeframe: '30d',
     query: '',
@@ -124,6 +126,8 @@
       if (state.group !== 'all' && art.group !== state.group) return false;
       if (state.category !== 'all' && art.category !== state.category) return false;
       if (state.region !== 'all' && art.region !== state.region) return false;
+      if (state.priorityOnly && !art.is_priority) return false;
+      if (state.priorityId && !(art.priority_ids || []).includes(state.priorityId)) return false;
       if (state.starredOnly && !state.stars.has(art.id)) return false;
 
       if (state.timeframe !== 'all') {
@@ -219,8 +223,68 @@
     });
   }
 
+  function renderPriorityStrip() {
+    const list = state.data?.priority_regions || [];
+    const wrap = el('priority-chips');
+    const all = state.data?.articles || [];
+    const now = Date.now();
+
+    const inTimeframe = all.filter((a) => {
+      if (state.timeframe === 'all') return true;
+      const pubMs = new Date(a.published_at).getTime();
+      if (Number.isNaN(pubMs)) return true;
+      const days = state.timeframe === '24h' ? 1 : state.timeframe === '7d' ? 7 : 30;
+      return now - pubMs <= days * 86400 * 1000;
+    });
+
+    const totalPriority = inTimeframe.filter((a) => a.is_priority).length;
+    el('priority-total-count').textContent = String(totalPriority);
+
+    const allBtn = el('btn-priority-only');
+    allBtn.classList.toggle('active', state.priorityOnly && !state.priorityId);
+    allBtn.setAttribute('aria-pressed', String(state.priorityOnly && !state.priorityId));
+
+    wrap.innerHTML = list
+      .map((pr) => {
+        const count = inTimeframe.filter((a) => (a.priority_ids || []).includes(pr.id)).length;
+        const isAct = state.priorityId === pr.id;
+        return (
+          `<button type="button" class="priority-chip ${isAct ? 'active' : ''} ${count > 0 ? 'has-hits' : ''}" data-priority="${esc(pr.id)}" id="pr-${esc(pr.id)}">` +
+            `<span>${esc(pr.label)}</span>` +
+            `<span class="priority-count">${count}</span>` +
+          `</button>`
+        );
+      })
+      .join('');
+
+    wrap.querySelectorAll('[data-priority]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const pid = btn.dataset.priority;
+        if (state.priorityId === pid) {
+          state.priorityId = null;
+        } else {
+          state.priorityId = pid;
+          state.priorityOnly = false;
+          state.region = 'all';
+        }
+        state.visibleLimit = PAGE_SIZE;
+        render();
+      });
+    });
+  }
+
   function renderActiveFilters() {
     const tags = [];
+    if (state.priorityId) {
+      const pr = (state.data?.priority_regions || []).find((p) => p.id === state.priorityId);
+      tags.push(
+        `<span class="filter-tag">重點地區：${esc(pr ? pr.label : state.priorityId)} <button type="button" data-clear="priorityId" aria-label="清除重點地區篩選">×</button></span>`
+      );
+    } else if (state.priorityOnly) {
+      tags.push(
+        `<span class="filter-tag">只睇全部重點地區 <button type="button" data-clear="priorityOnly" aria-label="清除重點篩選">×</button></span>`
+      );
+    }
     if (state.region !== 'all') {
       tags.push(
         `<span class="filter-tag">地區：${esc(shortRegion(state.region))} <button type="button" data-clear="region" aria-label="清除地區篩選">×</button></span>`
@@ -231,11 +295,23 @@
         `<span class="filter-tag">日期：${esc(state.dateKey)} <button type="button" data-clear="date" aria-label="清除日期篩選">×</button></span>`
       );
     }
-    if (state.group !== 'all' || state.category !== 'all' || state.region !== 'all' || state.dateKey || state.query || state.starredOnly) {
+    if (state.group !== 'all' || state.category !== 'all' || state.region !== 'all' || state.priorityOnly || state.priorityId || state.dateKey || state.query || state.starredOnly) {
       tags.push(`<button type="button" class="btn-reset" id="btn-reset-all">重設全部篩選</button>`);
     }
     const wrap = el('active-filters');
     wrap.innerHTML = tags.join('');
+    wrap.querySelectorAll('[data-clear="priorityId"]').forEach((b) =>
+      b.addEventListener('click', () => {
+        state.priorityId = null;
+        render();
+      })
+    );
+    wrap.querySelectorAll('[data-clear="priorityOnly"]').forEach((b) =>
+      b.addEventListener('click', () => {
+        state.priorityOnly = false;
+        render();
+      })
+    );
     wrap.querySelectorAll('[data-clear="region"]').forEach((b) =>
       b.addEventListener('click', () => {
         state.region = 'all';
@@ -254,6 +330,8 @@
         state.group = 'all';
         state.category = 'all';
         state.region = 'all';
+        state.priorityOnly = false;
+        state.priorityId = null;
         state.dateKey = null;
         state.query = '';
         state.starredOnly = false;
@@ -439,6 +517,9 @@
             : art.severity === 'medium'
               ? `<span class="tag tag-severity-medium">中度警戒</span>`
               : '';
+        const priorityHtml = art.is_priority
+          ? `<span class="tag tag-priority">重點 · ${esc((art.priority_labels || []).join('/'))}</span>`
+          : '';
         const kwsHtml = (art.keywords || []).length
           ? `<div class="art-kws">${art.keywords.map((k) => `<span class="kw-chip">${esc(k)}</span>`).join('')}</div>`
           : '';
@@ -453,6 +534,7 @@
             `</div>` +
             `<div class="art-main">` +
               `<div class="art-tags">` +
+                priorityHtml +
                 sevHtml +
                 `<span class="tag" style="color:${col.fg};background:${col.bg}">${esc(catLabel(art.category))}</span>` +
                 `<span class="tag tag-region">${esc(shortRegion(art.region))}</span>` +
@@ -518,6 +600,9 @@
     if (scope === 'filtered') {
       items = getFilteredArticles();
       label = '目前篩選結果';
+    } else if (scope === 'priority') {
+      items = all.filter((a) => a.is_priority);
+      label = '重點關注地區（江西／廣州／雲南／貴州／陝西／天津）';
     } else if (scope === '24h') {
       items = all.filter((a) => now - new Date(a.published_at).getTime() <= 86400 * 1000);
       label = '過去 24 小時';
@@ -542,8 +627,9 @@
     }
 
     items.forEach((a, i) => {
+      const pr = a.is_priority ? `★重點·${(a.priority_labels || []).join('/')}｜` : '';
       lines.push(
-        `${i + 1}. [${a.source_short || a.source_name}｜${catLabel(a.category)}｜${shortRegion(a.region)}] ${a.title}`
+        `${i + 1}. [${pr}${a.source_short || a.source_name}｜${catLabel(a.category)}｜${shortRegion(a.region)}] ${a.title}`
       );
       lines.push(`   時間：${formatHKT(a.published_at)}`);
       lines.push(`   連結：${a.url}`);
@@ -558,7 +644,7 @@
       showToast('目前沒有可匯出的報導');
       return;
     }
-    const headers = ['Title', 'Source', 'Group', 'Category', 'Region', 'PublishedAt_HKT', 'Keywords', 'URL'];
+    const headers = ['Title', 'Source', 'Group', 'Category', 'Region', 'PriorityRegions', 'PublishedAt_HKT', 'Keywords', 'URL'];
     const csvCell = (v) => `"${String(v ?? '').replace(/"/g, '""')}"`;
     const lines = [headers.join(',')];
     rows.forEach((a) => {
@@ -569,6 +655,7 @@
           GROUP_LABELS[a.group] || a.group,
           catLabel(a.category),
           shortRegion(a.region),
+          (a.priority_labels || []).join('/'),
           formatHKT(a.published_at),
           (a.keywords || []).join('; '),
           a.url,
@@ -591,6 +678,7 @@
     const chartData = getFilteredArticles(true);
     renderHeader();
     renderKPIs(filtered);
+    renderPriorityStrip();
     renderCategoryPills();
     renderActiveFilters();
     renderTimeline(chartData);
@@ -607,6 +695,18 @@
   }
 
   function bindEvents() {
+    el('btn-priority-only').addEventListener('click', () => {
+      if (state.priorityOnly && !state.priorityId) {
+        state.priorityOnly = false;
+      } else {
+        state.priorityOnly = true;
+        state.priorityId = null;
+        state.region = 'all';
+      }
+      state.visibleLimit = PAGE_SIZE;
+      render();
+    });
+
     document.querySelectorAll('.toolbar .seg-btn').forEach((btn) => {
       btn.addEventListener('click', () => {
         state.group = btn.dataset.group;

@@ -92,7 +92,7 @@ def build_source_url(source: dict[str, Any], lookback: str) -> str:
     if stype == "gnews_en":
         q = (
             f"site:{site} "
-            "(China OR Gansu OR Sichuan OR Yunnan OR Tibet OR Xinjiang OR Guangdong OR Qinghai OR Ningxia OR Guizhou OR Hunan OR Hubei OR Henan OR Guangxi OR Fujian) "
+            "(China OR Gansu OR Sichuan OR Yunnan OR Guizhou OR Jiangxi OR Guangzhou OR Shaanxi OR Tianjin OR Tibet OR Xinjiang OR Guangdong OR Qinghai) "
             "(earthquake OR flood OR typhoon OR cyclone OR landslide OR mudslide OR drought OR wildfire OR blizzard OR heatwave OR disaster) "
             f"when:{lookback}"
         )
@@ -102,7 +102,7 @@ def build_source_url(source: dict[str, Any], lookback: str) -> str:
     if stype == "gnews_zh":
         q = (
             f"site:{site} "
-            "(中國 OR 內地 OR 甘肅 OR 四川 OR 雲南 OR 西藏 OR 新疆 OR 廣東 OR 青海 OR 寧夏) "
+            "(中國 OR 內地 OR 江西 OR 廣州 OR 雲南 OR 貴州 OR 陝西 OR 天津 OR 甘肅 OR 四川 OR 西藏 OR 新疆) "
             "(地震 OR 水災 OR 洪水 OR 暴雨 OR 颱風 OR 山泥傾瀉 OR 泥石流 OR 旱災 OR 山火 OR 雪災) "
             f"when:{lookback}"
         )
@@ -295,6 +295,14 @@ def classify_article(
 
     dedup_kws = list(dict.fromkeys(matched_disaster_kws + matched_region_kws))[:6]
 
+    # Priority focus regions check (title + summary so city mentions like 廣州/西安/南昌 are never missed)
+    priority_ids: list[str] = []
+    priority_labels: list[str] = []
+    for pr in cfg.get("priority_regions", []):
+        if any(kw_matches(kw, full_text) for kw in pr["keywords"]):
+            priority_ids.append(pr["id"])
+            priority_labels.append(pr["label"])
+
     return {
         "title": clean_title,
         "summary": clean_summary,
@@ -304,6 +312,9 @@ def classify_article(
         "regions": matched_regions[:3] if matched_regions else [primary_region],
         "keywords": dedup_kws,
         "severity": severity,
+        "is_priority": len(priority_ids) > 0,
+        "priority_ids": priority_ids,
+        "priority_labels": priority_labels,
     }
 
 
@@ -379,15 +390,21 @@ def main() -> int:
                     "regions": classified["regions"],
                     "keywords": classified["keywords"],
                     "severity": classified["severity"],
+                    "is_priority": classified["is_priority"],
+                    "priority_ids": classified["priority_ids"],
+                    "priority_labels": classified["priority_labels"],
                     "published_at": pub_dt.isoformat(),
                 }
                 if is_new:
                     merged[aid] = record
                     new_count += 1
                 else:
-                    # Keep earlier discovered item but refresh summary if previously empty
+                    # Refresh summary/priority metadata if updated
                     if not merged[aid].get("summary") and record["summary"]:
                         merged[aid]["summary"] = record["summary"]
+                    merged[aid]["is_priority"] = record["is_priority"]
+                    merged[aid]["priority_ids"] = record["priority_ids"]
+                    merged[aid]["priority_labels"] = record["priority_labels"]
         except Exception as exc:
             status_entry["status"] = "error"
             status_entry["error"] = str(exc)[:180]
@@ -419,11 +436,15 @@ def main() -> int:
         if len(final_list) >= max_articles:
             break
 
-    # Build lightweight category labels map for frontend
+    # Build lightweight category & priority metadata for frontend
     category_meta = {
         k: {"label_zh": v["label_zh"], "label_en": v["label_en"]}
         for k, v in cfg["categories"].items()
     }
+    priority_meta = [
+        {"id": p["id"], "label": p["label"], "label_en": p.get("label_en", p["label"])}
+        for p in cfg.get("priority_regions", [])
+    ]
 
     output = {
         "meta": {
@@ -431,10 +452,12 @@ def main() -> int:
             "updated_hkt": now.astimezone(HKT).strftime("%Y-%m-%d %H:%M HKT"),
             "lookback_window": lookback,
             "total_articles": len(final_list),
+            "priority_articles": sum(1 for a in final_list if a.get("is_priority")),
             "new_in_run": new_count,
             "sources_total": len(sources_status),
             "sources_ok": sum(1 for s in sources_status if s["status"] == "ok"),
         },
+        "priority_regions": priority_meta,
         "categories": category_meta,
         "sources": sources_status,
         "articles": final_list,

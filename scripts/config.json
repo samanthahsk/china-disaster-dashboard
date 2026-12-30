@@ -2,6 +2,44 @@
   "max_articles": 600,
   "max_age_days": 90,
   "default_lookback": "30d",
+  "priority_regions": [
+    {
+      "id": "jiangxi",
+      "label": "江西",
+      "label_en": "Jiangxi",
+      "keywords": ["jiangxi", "nanchang", "ganzhou", "jiujiang", "shangrao", "poyang", "jingdezhen", "江西", "南昌", "贛州", "赣州", "九江", "上饒", "上饶", "鄱陽", "鄱阳", "景德鎮", "景德镇"]
+    },
+    {
+      "id": "guangzhou",
+      "label": "廣州",
+      "label_en": "Guangzhou",
+      "keywords": ["guangzhou", "canton", "nansha", "panyu", "baiyun", "zengcheng", "conghua", "廣州", "广州", "南沙", "番禺", "白雲", "增城", "從化", "从化"]
+    },
+    {
+      "id": "yunnan",
+      "label": "雲南",
+      "label_en": "Yunnan",
+      "keywords": ["yunnan", "kunming", "dali", "lijiang", "zhaotong", "qujing", "pu'er", "dehong", "baoshan", "雲南", "云南", "昆明", "大理", "麗江", "丽江", "昭通", "曲靖", "普洱", "德宏", "保山"]
+    },
+    {
+      "id": "guizhou",
+      "label": "貴州",
+      "label_en": "Guizhou",
+      "keywords": ["guizhou", "guiyang", "zunyi", "bijie", "liupanshui", "anshun", "tongren", "qiandongnan", "貴州", "贵州", "貴陽", "贵阳", "遵義", "遵义", "畢節", "毕节", "六盤水", "安順", "銅仁", "黔東南"]
+    },
+    {
+      "id": "shaanxi",
+      "label": "陝西",
+      "label_en": "Shaanxi",
+      "keywords": ["shaanxi", "xi'an", "xian", "baoji", "hanzhong", "yan'an", "yulin", "ankang", "weinan", "陝西", "陕西", "西安", "寶雞", "宝鸡", "漢中", "汉中", "延安", "榆林", "安康", "渭南"]
+    },
+    {
+      "id": "tianjin",
+      "label": "天津",
+      "label_en": "Tianjin",
+      "keywords": ["tianjin", "binhai", "wuqing", "jinghai", "天津", "濱海", "滨海", "武清", "靜海", "静海"]
+    }
+  ],
   "sources": [
     {
       "id": "bbc_asia",

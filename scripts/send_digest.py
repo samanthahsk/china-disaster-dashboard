@@ -55,17 +55,22 @@ def main() -> int:
         print("No new articles in the past 24 hours; skipping email.")
         return 0
 
-    recent.sort(key=lambda pair: pair[0], reverse=True)
+    recent.sort(key=lambda pair: (bool(pair[1].get("is_priority")), pair[0]), reverse=True)
+    priority_count = sum(1 for _, a in recent if a.get("is_priority"))
     today_hkt = now.astimezone(HKT).strftime("%Y-%m-%d")
 
     rows = []
     for pub, art in recent:
         cat_zh = cats.get(art["category"], {}).get("label_zh", art["category"])
         pub_hkt = pub.astimezone(HKT).strftime("%m-%d %H:%M")
+        pr_badge = ""
+        if art.get("is_priority"):
+            pr_txt = html.escape("/".join(art.get("priority_labels", [])))
+            pr_badge = f"<span style='display:inline-block;background:#fef2f2;color:#991b1b;font-size:11px;font-weight:700;padding:1px 6px;border-radius:3px;margin-right:6px;'>重點·{pr_txt}</span>"
         rows.append(
             f"<tr>"
             f"<td style='padding:8px;border-bottom:1px solid #e4e2dc;white-space:nowrap;'>{html.escape(art['source_name'])}</td>"
-            f"<td style='padding:8px;border-bottom:1px solid #e4e2dc;'><a href='{html.escape(art['url'])}' style='color:#18181b;text-decoration:none;font-weight:600;'>{html.escape(art['title'])}</a></td>"
+            f"<td style='padding:8px;border-bottom:1px solid #e4e2dc;'>{pr_badge}<a href='{html.escape(art['url'])}' style='color:#18181b;text-decoration:none;font-weight:600;'>{html.escape(art['title'])}</a></td>"
             f"<td style='padding:8px;border-bottom:1px solid #e4e2dc;white-space:nowrap;'>{html.escape(cat_zh)}</td>"
             f"<td style='padding:8px;border-bottom:1px solid #e4e2dc;white-space:nowrap;'>{html.escape(art['region'].split()[0])}</td>"
             f"<td style='padding:8px;border-bottom:1px solid #e4e2dc;white-space:nowrap;color:#52525b;'>{pub_hkt}</td>"
@@ -82,7 +87,7 @@ def main() -> int:
     <div style="font-family:-apple-system,BlinkMacSystemFont,'Noto Sans TC',Arial,sans-serif;color:#18181b;background:#f7f6f2;padding:24px;">
       <div style="max-width:760px;margin:0 auto;background:#ffffff;border:1px solid #e4e2dc;padding:24px;">
         <h2 style="margin:0 0 8px 0;">中國內地天然災害傳媒監察日報</h2>
-        <p style="margin:0 0 16px 0;color:#52525b;">日期：{today_hkt}（過去 24 小時新增 <strong>{len(recent)}</strong> 則）</p>
+        <p style="margin:0 0 16px 0;color:#52525b;">日期：{today_hkt}（過去 24 小時新增 <strong>{len(recent)}</strong> 則，其中重點省份 <strong>{priority_count}</strong> 則）</p>
         {link_html}
         <table style="border-collapse:collapse;width:100%;font-size:13px;">
           <thead>
