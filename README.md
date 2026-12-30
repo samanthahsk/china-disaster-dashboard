@@ -16,8 +16,9 @@
 - **一鍵匯出 CSV**：UTF-8 with BOM，Excel / Microsoft Lists 直接打開唔會亂碼
 - **一鍵產生日報摘要**：選擇目前篩選 / 過去 24 小時 / 過去 7 日 / 已標記 ★，直接貼入 Outlook / Teams
 - **來源健康狀態面板**：一目了然邊個傳媒 RSS 正常、抓回同命中幾多則
-- **可選：重點省份即時 Email 警報**：每次每小時掃描一偵測到 **江西／廣州／雲南／貴州／陝西／天津** 有新報導，即刻獨立發送緊急通知 Email（以 `scripts/alert_state.json` 去重，唔會重複寄）
-- **可選：每日 09:00 HKT 自動寄 Email 日報**（設定 SMTP Secrets 先會啟用，冇設定會安全跳過）
+- **零密碼即時通知（GitHub Issue Email）**：每次每小時掃描一偵測到 **江西／廣州／雲南／貴州／陝西／天津** 有新報導（72 小時內），會自動用內建 `GITHUB_TOKEN` 開一張 **GitHub Issue** 並 `@mention` Repo 擁有者，GitHub 會自動即時寄 Email 通知（以 `scripts/alert_state.json` 去重，唔會重複寄）
+- **重點省份專屬 RSS 訂閱（`docs/data/priority.xml`）**：零密碼，直接貼入 Outlook「RSS 訂閱」或任何 RSS 閱讀器：`https://samanthahsk.github.io/china-disaster-dashboard/data/priority.xml`
+- **可選：每日 09:00 HKT 自動寄 Email 日報**（如需改用 SMTP 寄信才需設定 Secrets）
 
 ## 部署到 GitHub（約 3 分鐘）
 
@@ -44,19 +45,19 @@
 - **加減傳媒**：喺 `sources` 改 `"enabled": false` 或加新項目。
 - **加減關鍵字 / 省份**：編輯 `categories`、`regions` 或 `exclude_phrases`。
 
-## （可選）啟用即時重點警報 ＋ 每日 09:00 HKT Email 日報
-Repo → **Settings** → **Secrets and variables** → **Actions** → **New repository secret** 新增：
-- `SMTP_HOST`（例如 Gmail：`smtp.gmail.com`；Outlook / Microsoft 365：`smtp.office365.com`）
-- `SMTP_PORT`（`587` 使用 STARTTLS；`465` 使用 SSL）
-- `SMTP_USER`（寄件帳號）
-- `SMTP_PASS`（SMTP App Password，**唔好**用一般登入密碼）
-- `DIGEST_TO`（收件人，多個用逗號分隔）
-- `ALERT_TO`（**可選**：如果想重點省份即時警報寄俾另一組人，可獨立填寫；留空會自動用返 `DIGEST_TO`）
-- `DASHBOARD_URL`（例如 `https://samanthahsk.github.io/china-disaster-dashboard/`）
+## 接收重點省份即時通知（零密碼）
 
-設定完成後會同時自動啟用：
-- **重點省份即時警報**（`monitor.yml` 每次每小時抓數後檢查，只針對新出現且 72 小時內發布嘅報導發信）
-- **每日 09:00 HKT 日報**（`daily-digest.yml`）
+### 方法 A：GitHub Issue 自動寄 Email（已預設啟用）
+- 毋須任何密碼或 SMTP 設定！只要你喺 GitHub Repo 右上角撳 **Watch → All Activity**（或保持預設 `Participating and @mentions` 並確保 GitHub **Settings → Notifications** 有開啟 Email），一有重點地區新報導就會自動收到 Email。
+- 睇完可以喺 Issue 按 **Close issue** 作為跟進紀錄。
+
+### 方法 B：Outlook / RSS 閱讀器訂閱 `priority.xml`
+- 訂閱網址：`https://samanthahsk.github.io/china-disaster-dashboard/data/priority.xml`
+- Outlook：在「帳號／資料夾」中的 **RSS 摘要**（RSS Feeds）按右鍵 → **新增 RSS 摘要** → 貼上上面網址即可。
+
+## （可選）改用自訂 SMTP 寄每日日報／警報
+如日後想額外經自己 SMTP 寄信（非必需），可到 Repo → **Settings** → **Secrets and variables** → **Actions** 新增：
+- `SMTP_HOST` / `SMTP_PORT` / `SMTP_USER` / `SMTP_PASS` / `DIGEST_TO`（及可選 `ALERT_TO`）
 
 ## 合規提示
 - BBC、The Guardian、SCMP、RTHK、GDACS、USGS 為官方公開 RSS/Atom；CNN、AP、Reuters、明報、HK01、Now、星島、東網、AM730 因無公開活躍 RSS，透過 Google News RSS 搜尋補位（僅供公開資訊監察與個人／研究參考，如需商業再發佈請改用官方授權新聞 API）。

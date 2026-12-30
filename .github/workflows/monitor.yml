@@ -13,6 +13,7 @@ on:
 
 permissions:
   contents: write
+  issues: write
 
 jobs:
   fetch-and-update:
@@ -30,17 +31,21 @@ jobs:
       - name: Fetch latest media & disaster feeds
         env:
           LOOKBACK_WINDOW: ${{ inputs.lookback_days || '7d' }}
+          DASHBOARD_URL: https://samanthahsk.github.io/china-disaster-dashboard/
         run: python3 scripts/fetch_news.py
 
-      - name: Send instant email alert for new priority-region coverage
+      - name: Send instant alert for new priority-region coverage (GitHub Issue + optional SMTP)
         env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          ISSUE_MENTION: ${{ github.repository_owner }}
+          DASHBOARD_URL: https://samanthahsk.github.io/china-disaster-dashboard/
           SMTP_HOST: ${{ secrets.SMTP_HOST }}
           SMTP_PORT: ${{ secrets.SMTP_PORT }}
           SMTP_USER: ${{ secrets.SMTP_USER }}
           SMTP_PASS: ${{ secrets.SMTP_PASS }}
           DIGEST_TO: ${{ secrets.DIGEST_TO }}
           ALERT_TO: ${{ secrets.ALERT_TO }}
-          DASHBOARD_URL: ${{ secrets.DASHBOARD_URL }}
         run: python3 scripts/send_alert.py
 
       - name: Commit updated data if changed

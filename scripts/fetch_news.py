@@ -26,6 +26,8 @@ ROOT = Path(__file__).resolve().parent.parent
 CONFIG_PATH = ROOT / "scripts" / "config.json"
 DATA_DIR = ROOT / "docs" / "data"
 OUTPUT_PATH = DATA_DIR / "news.json"
+PRIORITY_RSS_PATH = DATA_DIR / "priority.xml"
+DASHBOARD_DEFAULT_URL = "https://samanthahsk.github.io/china-disaster-dashboard/"
 
 HKT = dt.timezone(dt.timedelta(hours=8))
 USER_AGENT = (
@@ -567,8 +569,69 @@ def main() -> int:
 
     DATA_DIR.mkdir(parents=True, exist_ok=True)
     OUTPUT_PATH.write_text(json.dumps(output, ensure_ascii=False, indent=2), encoding="utf-8")
+    write_priority_rss(final_list, priority_meta, category_meta, now)
     print(f"\nSaved {len(final_list)} articles ({new_count} new) to {OUTPUT_PATH}")
     return 0
+
+
+def write_priority_rss(
+    articles: list[dict[str, Any]],
+    priority_meta: list[dict[str, Any]],
+    category_meta: dict[str, dict[str, str]],
+    now: dt.datetime,
+) -> None:
+    """Write a valid RSS 2.0 feed containing only priority-region articles."""
+    base_url = os.environ.get("DASHBOARD_URL", DASHBOARD_DEFAULT_URL).strip() or DASHBOARD_DEFAULT_URL
+    if not base_url.endswith("/"):
+        base_url += "/"
+    self_url = f"{base_url}data/priority.xml"
+    region_names = "、".join(p["label"] for p in priority_meta)
+
+    rss = ET.Element("rss", {"version": "2.0", "xmlns:atom": "http://www.w3.org/2005/Atom"})
+    channel = ET.SubElement(rss, "channel")
+    ET.SubElement(channel, "title").text = f"中國內地天然災害重點監察（{region_names}）"
+    ET.SubElement(channel, "link").text = base_url
+    ET.SubElement(channel, "description").text = (
+        f"每小時自動追蹤香港與國際主要傳媒及官方災害警報中涉及 {region_names} 的天然災害報導。"
+    )
+    ET.SubElement(channel, "language").text = "zh-HK"
+    ET.SubElement(channel, "lastBuildDate").text = email.utils.format_datetime(now)
+    ET.SubElement(
+        channel,
+        "atom:link",
+        {"href": self_url, "rel": "self", "type": "application/rss+xml"},
+    )
+
+    priority_items = [a for a in articles if a.get("is_priority")]
+    for art in priority_items[:100]:
+        item = ET.SubElement(channel, "item")
+        pr_labels = art.get("priority_labels") or []
+        cat_zh = category_meta.get(art.get("category", ""), {}).get("label_zh", art.get("category", ""))
+        prefix = f"[{'/'.join(pr_labels)}｜{art.get('source_short', '')}｜{cat_zh}] " if pr_labels else ""
+        ET.SubElement(item, "title").text = f"{prefix}{art.get('title', '')}"
+        ET.SubElement(item, "link").text = art.get("url", base_url)
+        guid = ET.SubElement(item, "guid", {"isPermaLink": "false"})
+        guid.text = art.get("id", art.get("url", ""))
+        pub_dt = parse_date(art.get("published_at")) or now
+        ET.SubElement(item, "pubDate").text = email.utils.format_datetime(pub_dt)
+        desc_parts = [
+            f"來源：{art.get('source_name', '')}",
+            f"災種：{cat_zh}",
+            f"重點地區：{'、'.join(pr_labels) or art.get('region', '')}",
+        ]
+        if art.get("summary"):
+            desc_parts.append(art["summary"])
+        ET.SubElement(item, "description").text = " ｜ ".join(desc_parts[:3]) + (
+            f"\n{art['summary']}" if art.get("summary") else ""
+        )
+        ET.SubElement(item, "category").text = cat_zh
+        for lbl in pr_labels:
+            ET.SubElement(item, "category").text = lbl
+
+    ET.indent(rss, space="  ")
+    xml_text = '<?xml version="1.0" encoding="UTF-8"?>\n' + ET.tostring(rss, encoding="unicode") + "\n"
+    PRIORITY_RSS_PATH.write_text(xml_text, encoding="utf-8")
+    print(f"Wrote priority RSS ({len(priority_items)} items) to {PRIORITY_RSS_PATH}")
 
 
 if __name__ == "__main__":

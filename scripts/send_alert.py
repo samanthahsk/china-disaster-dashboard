@@ -1,12 +1,14 @@
 #!/usr/bin/env python3
-"""Instant email alert sender for newly detected priority-region articles.
+"""Instant alert sender for newly detected priority-region disaster articles.
 
-Reads docs/data/news.json and scripts/alert_state.json.
-Sends an immediate HTML alert email when any priority-region article
-(published within the last 72 hours) has not been alerted before.
+Supports two delivery methods (zero email password required for Option 1):
+1. GitHub Issue (default when GITHUB_TOKEN + GITHUB_REPOSITORY are provided):
+   Opens a GitHub Issue tagging the repo owner so GitHub sends an email
+   notification automatically using its built-in token.
+2. Optional SMTP email (only if SMTP secrets are configured).
 
-Pure Python 3 standard library. Skips gracefully (exit 0) if SMTP secrets
-are not configured. Use --dry-run to test filtering locally.
+Tracks alerted article IDs in scripts/alert_state.json to prevent duplicates.
+Use --dry-run to preview without creating issues or modifying state.
 """
 
 from __future__ import annotations
@@ -17,9 +19,11 @@ import json
 import os
 import smtplib
 import sys
+import urllib.request
 from email.mime.multipart import MIMEMultipart
 from email.mime.text import MIMEText
 from pathlib import Path
+from typing import Any
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA_PATH = ROOT / "docs" / "data" / "news.json"
@@ -61,69 +65,79 @@ def parse_iso(raw: str | None) -> dt.datetime | None:
         return None
 
 
-def main() -> int:
-    dry_run = "--dry-run" in sys.argv
-    smtp_host = os.environ.get("SMTP_HOST", "").strip()
-    smtp_port = int(os.environ.get("SMTP_PORT", "587").strip() or "587")
-    smtp_user = os.environ.get("SMTP_USER", "").strip()
-    smtp_pass = os.environ.get("SMTP_PASS", "").strip()
-    alert_to = (os.environ.get("ALERT_TO", "").strip() or os.environ.get("DIGEST_TO", "").strip())
-    dashboard_url = os.environ.get("DASHBOARD_URL", "").strip()
-
-    if not DATA_PATH.exists():
-        print("No data file found; skipping alert check.")
-        return 0
-
-    data = json.loads(DATA_PATH.read_text(encoding="utf-8"))
-    cats = data.get("categories", {})
-    alerted_ids = load_state()
-    alerted_set = set(alerted_ids)
-
-    now = dt.datetime.now(dt.timezone.utc)
-    cutoff = now - dt.timedelta(hours=MAX_ALERT_AGE_HOURS)
-
-    pending: list[tuple[dt.datetime, dict]] = []
-    for art in data.get("articles", []):
-        if not art.get("is_priority"):
-            continue
-        aid = str(art.get("id", ""))
-        if not aid or aid in alerted_set:
-            continue
-        pub = parse_iso(art.get("published_at"))
-        if not pub or pub < cutoff:
-            continue
-        pending.append((pub, art))
-
-    if not pending:
-        print("No new priority-region articles to alert.")
-        return 0
-
-    pending.sort(key=lambda pair: pair[0], reverse=True)
-
-    # Collect distinct priority region labels for the email subject
-    hit_regions = list(
-        dict.fromkeys(
-            lbl
-            for _, art in pending
-            for lbl in (art.get("priority_labels") or [])
-        )
+def create_github_issue(
+    repo: str,
+    token: str,
+    title: str,
+    body_md: str,
+    labels: list[str],
+) -> str:
+    url = f"https://api.github.com/repos/{repo}/issues"
+    payload = json.dumps(
+        {"title": title, "body": body_md, "labels": labels},
+        ensure_ascii=False,
+    ).encode("utf-8")
+    req = urllib.request.Request(
+        url,
+        data=payload,
+        headers={
+            "Authorization": f"Bearer {token}",
+            "Accept": "application/vnd.github+json",
+            "X-GitHub-Api-Version": "2022-11-28",
+            "Content-Type": "application/json",
+            "User-Agent": "ChinaDisasterMonitor/1.0",
+        },
+        method="POST",
     )
-    region_str = "／".join(hit_regions) if hit_regions else "重點地區"
-    subject = f"【緊急重點災情】{region_str} 新增 {len(pending)} 則天然災害報導"
+    with urllib.request.urlopen(req, timeout=20) as resp:
+        res = json.loads(resp.read().decode("utf-8"))
+        return str(res.get("html_url", ""))
 
-    if dry_run:
-        print(f"[DRY RUN] Would send alert: {subject}")
-        for pub, art in pending:
-            print(f"  - [{art.get('source_short')}] {pub.astimezone(HKT).strftime('%Y-%m-%d %H:%M')} | {art.get('title')}")
-        return 0
 
-    if not all([smtp_host, smtp_user, smtp_pass, alert_to]):
-        print(
-            f"Found {len(pending)} new priority article(s) ({region_str}), "
-            "but SMTP secrets (SMTP_HOST/SMTP_USER/SMTP_PASS/DIGEST_TO or ALERT_TO) are not configured yet; skipping send."
-        )
-        return 0
+def build_issue_markdown(
+    pending: list[tuple[dt.datetime, dict[str, Any]]],
+    cats: dict[str, Any],
+    region_str: str,
+    dashboard_url: str,
+    mention: str,
+) -> str:
+    lines = [
+        f"系統於每小時監察中偵測到 **{region_str}** 有 **{len(pending)}** 則新增天然災害相關報導：",
+        "",
+    ]
+    for i, (pub, art) in enumerate(pending, 1):
+        cat_zh = cats.get(art.get("category", ""), {}).get("label_zh", art.get("category", ""))
+        pub_hkt = pub.astimezone(HKT).strftime("%Y-%m-%d %H:%M HKT")
+        pr_txt = " / ".join(art.get("priority_labels") or [])
+        lines.append(f"### {i}. {art.get('title', '')}")
+        lines.append(f"- **重點地區**：{pr_txt}　｜　**災種**：{cat_zh}　｜　**來源**：{art.get('source_name', '')}")
+        lines.append(f"- **發佈時間**：{pub_hkt}")
+        if art.get("summary"):
+            lines.append(f"- **摘要**：{art['summary']}")
+        lines.append(f"- **原文直連**：{art.get('url', '')}")
+        lines.append("")
 
+    if dashboard_url:
+        lines.append(f"---")
+        lines.append(f"🔗 [打開完整互動 Dashboard]({dashboard_url})　｜　📡 [重點省份 RSS (`priority.xml`)]({dashboard_url.rstrip('/')}/data/priority.xml)")
+    if mention:
+        lines.append("")
+        lines.append(f"cc @{mention.lstrip('@')}（閱畢可直接 Close 此 Issue 作為跟進紀錄）")
+    return "\n".join(lines)
+
+
+def send_smtp_email(
+    pending: list[tuple[dt.datetime, dict[str, Any]]],
+    cats: dict[str, Any],
+    region_str: str,
+    subject: str,
+    dashboard_url: str,
+    smtp_host: str,
+    smtp_port: int,
+    smtp_user: str,
+    smtp_pass: str,
+    alert_to: str,
+) -> None:
     cards = []
     for pub, art in pending:
         cat_zh = cats.get(art.get("category", ""), {}).get("label_zh", art.get("category", ""))
@@ -170,9 +184,6 @@ def main() -> int:
           </p>
           {''.join(cards)}
           {dash_html}
-          <p style="margin:18px 0 0 0;font-size:11.5px;color:#78756e;">
-            此通知由 GitHub Actions 每小時監察排程自動發出，已發送項目不會重複通知。
-          </p>
         </div>
       </div>
     </div>
@@ -195,12 +206,98 @@ def main() -> int:
             server.login(smtp_user, smtp_pass)
             server.sendmail(smtp_user, recipients, msg.as_string())
 
-    # Mark alerted only AFTER successful send
+
+def main() -> int:
+    dry_run = "--dry-run" in sys.argv
+    gh_token = os.environ.get("GITHUB_TOKEN", "").strip()
+    gh_repo = os.environ.get("GITHUB_REPOSITORY", "").strip()
+    issue_mention = os.environ.get("ISSUE_MENTION", "").strip()
+    dashboard_url = os.environ.get("DASHBOARD_URL", "https://samanthahsk.github.io/china-disaster-dashboard/").strip()
+
+    smtp_host = os.environ.get("SMTP_HOST", "").strip()
+    smtp_port = int(os.environ.get("SMTP_PORT", "587").strip() or "587")
+    smtp_user = os.environ.get("SMTP_USER", "").strip()
+    smtp_pass = os.environ.get("SMTP_PASS", "").strip()
+    alert_to = os.environ.get("ALERT_TO", "").strip() or os.environ.get("DIGEST_TO", "").strip()
+
+    if not DATA_PATH.exists():
+        print("No data file found; skipping alert check.")
+        return 0
+
+    data = json.loads(DATA_PATH.read_text(encoding="utf-8"))
+    cats = data.get("categories", {})
+    alerted_ids = load_state()
+    alerted_set = set(alerted_ids)
+
+    now = dt.datetime.now(dt.timezone.utc)
+    cutoff = now - dt.timedelta(hours=MAX_ALERT_AGE_HOURS)
+
+    pending: list[tuple[dt.datetime, dict[str, Any]]] = []
+    for art in data.get("articles", []):
+        if not art.get("is_priority"):
+            continue
+        aid = str(art.get("id", ""))
+        if not aid or aid in alerted_set:
+            continue
+        pub = parse_iso(art.get("published_at"))
+        if not pub or pub < cutoff:
+            continue
+        pending.append((pub, art))
+
+    if not pending:
+        print("No new priority-region articles to alert.")
+        return 0
+
+    pending.sort(key=lambda pair: pair[0], reverse=True)
+    hit_regions = list(
+        dict.fromkeys(
+            lbl
+            for _, art in pending
+            for lbl in (art.get("priority_labels") or [])
+        )
+    )
+    region_str = "／".join(hit_regions) if hit_regions else "重點地區"
+    subject = f"【緊急重點災情】{region_str} 新增 {len(pending)} 則天然災害報導"
+
+    if dry_run:
+        print(f"[DRY RUN] Would create alert: {subject}")
+        print(build_issue_markdown(pending, cats, region_str, dashboard_url, issue_mention))
+        return 0
+
+    sent_any = False
+
+    # Channel 1 (Zero-password default): GitHub Issue -> GitHub emails the owner/watchers
+    if gh_token and gh_repo:
+        body_md = build_issue_markdown(pending, cats, region_str, dashboard_url, issue_mention)
+        issue_url = create_github_issue(
+            repo=gh_repo,
+            token=gh_token,
+            title=subject,
+            body_md=body_md,
+            labels=["priority-alert"],
+        )
+        print(f"Created GitHub Issue alert: {issue_url}")
+        sent_any = True
+
+    # Channel 2 (Optional): SMTP email if configured
+    if all([smtp_host, smtp_user, smtp_pass, alert_to]):
+        send_smtp_email(
+            pending, cats, region_str, subject, dashboard_url,
+            smtp_host, smtp_port, smtp_user, smtp_pass, alert_to,
+        )
+        print(f"Sent optional SMTP alert for {len(pending)} article(s).")
+        sent_any = True
+
+    if not sent_any:
+        print(
+            f"Found {len(pending)} new priority article(s) ({region_str}), "
+            "but neither GITHUB_TOKEN+GITHUB_REPOSITORY nor SMTP secrets are set; skipping send."
+        )
+        return 0
+
     for _, art in pending:
         alerted_ids.append(str(art["id"]))
     save_state(alerted_ids)
-
-    print(f"Sent instant alert email ({len(pending)} articles, {region_str}) to {len(recipients)} recipient(s).")
     return 0
 
 
