@@ -79,10 +79,10 @@
       <section class="analytics-band" aria-label="趨勢與分佈分析">
         <div class="panel panel-timeline">
           <div class="panel-header">
-            <h2>過去 30 日報導趨勢</h2>
-            <span class="panel-hint" id="timeline-hint">點擊長條可篩選該日報導</span>
+            <h2 id="timeline-title">過去半年報導趨勢（每週）</h2>
+            <span class="panel-hint" id="timeline-hint">點擊長條可篩選該時段報導</span>
           </div>
-          <div class="timeline-wrap" id="timeline-chart" role="img" aria-label="過去 30 日每日報導數量長條圖"></div>
+          <div class="timeline-wrap" id="timeline-chart" role="img" aria-label="報導數量趨勢長條圖"></div>
         </div>
 
         <div class="panel panel-breakdown">
@@ -117,10 +117,12 @@
             </div>
 
             <select id="time-filter" class="select-input" aria-label="時間範圍">
-              <option value="all">全部時間</option>
               <option value="24h">過去 24 小時</option>
               <option value="7d">過去 7 日</option>
-              <option value="30d" selected>過去 30 日</option>
+              <option value="30d">過去 30 日</option>
+              <option value="90d">過去 3 個月</option>
+              <option value="180d" selected>過去半年</option>
+              <option value="all">全部時間</option>
             </select>
 
             <button type="button" class="btn btn-star-filter" id="btn-starred-only" aria-pressed="false">

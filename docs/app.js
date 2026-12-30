@@ -28,7 +28,8 @@
     priorityOnly: false,
     priorityId: null,
     dateKey: null,
-    timeframe: '30d',
+    dateEndKey: null,
+    timeframe: '180d',
     query: '',
     starredOnly: false,
     breakdownMode: 'category',
@@ -133,13 +134,19 @@
       if (state.timeframe !== 'all') {
         const pubMs = new Date(art.published_at).getTime();
         if (!Number.isNaN(pubMs)) {
-          const days = state.timeframe === '24h' ? 1 : state.timeframe === '7d' ? 7 : 30;
+          const daysMap = { '24h': 1, '7d': 7, '30d': 30, '90d': 90, '180d': 185 };
+          const days = daysMap[state.timeframe] || 185;
           if (now - pubMs > days * 86400 * 1000) return false;
         }
       }
 
-      if (!ignoreDate && state.dateKey && hktDateKey(art.published_at) !== state.dateKey) {
-        return false;
+      if (!ignoreDate && state.dateKey) {
+        const dk = hktDateKey(art.published_at);
+        if (state.dateEndKey) {
+          if (dk < state.dateKey || dk > state.dateEndKey) return false;
+        } else if (dk !== state.dateKey) {
+          return false;
+        }
       }
 
       if (q) {
@@ -233,7 +240,8 @@
       if (state.timeframe === 'all') return true;
       const pubMs = new Date(a.published_at).getTime();
       if (Number.isNaN(pubMs)) return true;
-      const days = state.timeframe === '24h' ? 1 : state.timeframe === '7d' ? 7 : 30;
+      const daysMap = { '24h': 1, '7d': 7, '30d': 30, '90d': 90, '180d': 185 };
+      const days = daysMap[state.timeframe] || 185;
       return now - pubMs <= days * 86400 * 1000;
     });
 
@@ -291,8 +299,9 @@
       );
     }
     if (state.dateKey) {
+      const dLabel = state.dateEndKey ? `${state.dateKey}–${state.dateEndKey}` : state.dateKey;
       tags.push(
-        `<span class="filter-tag">日期：${esc(state.dateKey)} <button type="button" data-clear="date" aria-label="清除日期篩選">×</button></span>`
+        `<span class="filter-tag">時段：${esc(dLabel)} <button type="button" data-clear="date" aria-label="清除日期篩選">×</button></span>`
       );
     }
     if (state.group !== 'all' || state.category !== 'all' || state.region !== 'all' || state.priorityOnly || state.priorityId || state.dateKey || state.query || state.starredOnly) {
@@ -321,6 +330,7 @@
     wrap.querySelectorAll('[data-clear="date"]').forEach((b) =>
       b.addEventListener('click', () => {
         state.dateKey = null;
+        state.dateEndKey = null;
         render();
       })
     );
@@ -333,11 +343,12 @@
         state.priorityOnly = false;
         state.priorityId = null;
         state.dateKey = null;
+        state.dateEndKey = null;
         state.query = '';
         state.starredOnly = false;
-        state.timeframe = '30d';
+        state.timeframe = '180d';
         el('search-input').value = '';
-        el('time-filter').value = '30d';
+        el('time-filter').value = '180d';
         el('btn-starred-only').classList.remove('active');
         el('btn-starred-only').setAttribute('aria-pressed', 'false');
         document.querySelectorAll('.toolbar .seg-btn').forEach((b) => {
@@ -353,23 +364,48 @@
 
   function renderTimeline(articlesForChart) {
     const wrap = el('timeline-chart');
-    const days = 30;
+    const titleEl = el('timeline-title');
     const todayHkt = hktDateKey(new Date().toISOString());
     const [y, m, d] = todayHkt.split('-').map(Number);
     const baseUtc = Date.UTC(y, m - 1, d);
-    const counts = new Map();
-    const dayKeys = [];
-    for (let i = days - 1; i >= 0; i--) {
-      const key = new Date(baseUtc - i * 86400 * 1000).toISOString().slice(0, 10);
-      dayKeys.push(key);
-      counts.set(key, 0);
-    }
-    articlesForChart.forEach((a) => {
-      const k = hktDateKey(a.published_at);
-      if (counts.has(k)) counts.set(k, counts.get(k) + 1);
-    });
+    const useWeekly = state.timeframe === '90d' || state.timeframe === '180d' || state.timeframe === 'all';
+    const buckets = [];
 
-    const maxCount = Math.max(1, ...counts.values());
+    if (useWeekly) {
+      const weeks = state.timeframe === '90d' ? 13 : 26;
+      titleEl.textContent = state.timeframe === '90d' ? '過去 3 個月報導趨勢（每週）' : '過去半年報導趨勢（每週）';
+      for (let i = weeks - 1; i >= 0; i--) {
+        const endMs = baseUtc - i * 7 * 86400 * 1000;
+        const startMs = endMs - 6 * 86400 * 1000;
+        const startKey = new Date(startMs).toISOString().slice(0, 10);
+        const endKey = new Date(endMs).toISOString().slice(0, 10);
+        buckets.push({ startKey, endKey, label: `${startKey.slice(5)}–${endKey.slice(5)}`, shortLabel: startKey.slice(5), count: 0 });
+      }
+      articlesForChart.forEach((a) => {
+        const k = hktDateKey(a.published_at);
+        for (const b of buckets) {
+          if (k >= b.startKey && k <= b.endKey) {
+            b.count += 1;
+            break;
+          }
+        }
+      });
+    } else {
+      const days = 30;
+      titleEl.textContent = '過去 30 日報導趨勢（每日）';
+      for (let i = days - 1; i >= 0; i--) {
+        const key = new Date(baseUtc - i * 86400 * 1000).toISOString().slice(0, 10);
+        buckets.push({ startKey: key, endKey: null, label: key, shortLabel: key.slice(5), count: 0 });
+      }
+      const idxMap = new Map(buckets.map((b, i) => [b.startKey, i]));
+      articlesForChart.forEach((a) => {
+        const i = idxMap.get(hktDateKey(a.published_at));
+        if (i !== undefined) buckets[i].count += 1;
+      });
+    }
+
+    const n = buckets.length;
+    const maxCount = Math.max(1, ...buckets.map((b) => b.count));
     const w = 640;
     const h = 160;
     const padL = 28;
@@ -378,7 +414,7 @@
     const padB = 26;
     const plotW = w - padL - padR;
     const plotH = h - padT - padB;
-    const step = plotW / days;
+    const step = plotW / n;
     const barW = Math.max(8, step - 5);
 
     const gridLines = [0, Math.ceil(maxCount / 2), maxCount]
@@ -392,34 +428,40 @@
       })
       .join('');
 
-    const bars = dayKeys
-      .map((key, idx) => {
-        const val = counts.get(key);
+    const labelStep = Math.max(1, Math.round(n / 5));
+    const bars = buckets
+      .map((b, idx) => {
+        const val = b.count;
         const bh = val === 0 ? 3 : Math.max(4, (val / maxCount) * plotH);
         const x = padL + idx * step + (step - barW) / 2;
         const yPos = padT + plotH - bh;
+        const isSelected = state.dateKey === b.startKey && (state.dateEndKey || null) === (b.endKey || null);
         const cls = ['bar-rect'];
         if (val === 0) cls.push('zero');
-        if (state.dateKey === key) cls.push('selected');
+        if (isSelected) cls.push('selected');
         else if (state.dateKey && val > 0) cls.push('dimmed');
 
-        const label = idx === 0 || idx === 7 || idx === 14 || idx === 21 || idx === 29
-          ? `<text class="axis-label" x="${x + barW / 2}" y="${h - 6}" text-anchor="middle">${key.slice(5)}</text>`
+        const showLbl = idx === 0 || idx === n - 1 || (idx % labelStep === 0 && n - 1 - idx >= Math.ceil(labelStep / 2));
+        const label = showLbl
+          ? `<text class="axis-label" x="${x + barW / 2}" y="${h - 6}" text-anchor="middle">${b.shortLabel}</text>`
           : '';
-        return `<rect class="${cls.join(' ')}" x="${x.toFixed(1)}" y="${yPos.toFixed(1)}" width="${barW.toFixed(1)}" height="${bh.toFixed(1)}" rx="2" data-date="${key}" data-count="${val}" />${label}`;
+        return `<rect class="${cls.join(' ')}" x="${x.toFixed(1)}" y="${yPos.toFixed(1)}" width="${barW.toFixed(1)}" height="${bh.toFixed(1)}" rx="2" data-start="${b.startKey}" data-end="${b.endKey || ''}" data-label="${b.label}" data-count="${val}" />${label}`;
       })
       .join('');
 
     wrap.innerHTML = `<svg class="timeline-svg" viewBox="0 0 ${w} ${h}" preserveAspectRatio="xMidYMid meet">${gridLines}${bars}</svg>`;
+    const activeRange = state.dateEndKey ? `${state.dateKey}–${state.dateEndKey}` : state.dateKey;
     el('timeline-hint').textContent = state.dateKey
-      ? `已篩選 ${state.dateKey}（再點一下取消）`
-      : '點擊長條可篩選該日報導';
+      ? `已篩選 ${activeRange}（再點一下取消）`
+      : useWeekly
+        ? '點擊長條可篩選該週報導'
+        : '點擊長條可篩選該日報導';
 
     const tip = el('chart-tooltip');
     wrap.querySelectorAll('.bar-rect').forEach((rect) => {
       rect.addEventListener('mouseenter', () => {
         const c = Number(rect.dataset.count);
-        tip.textContent = `${rect.dataset.date}：${c} 則報導`;
+        tip.textContent = `${rect.dataset.label}：${c} 則報導`;
         tip.hidden = false;
       });
       rect.addEventListener('mousemove', (e) => {
@@ -432,8 +474,15 @@
       rect.addEventListener('click', () => {
         const c = Number(rect.dataset.count);
         if (c === 0) return;
-        const k = rect.dataset.date;
-        state.dateKey = state.dateKey === k ? null : k;
+        const sk = rect.dataset.start;
+        const ek = rect.dataset.end || null;
+        if (state.dateKey === sk && (state.dateEndKey || null) === ek) {
+          state.dateKey = null;
+          state.dateEndKey = null;
+        } else {
+          state.dateKey = sk;
+          state.dateEndKey = ek;
+        }
         state.visibleLimit = PAGE_SIZE;
         render();
       });
@@ -745,6 +794,7 @@
     el('time-filter').addEventListener('change', (e) => {
       state.timeframe = e.target.value;
       state.dateKey = null;
+      state.dateEndKey = null;
       state.visibleLimit = PAGE_SIZE;
       render();
     });

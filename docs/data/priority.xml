@@ -5,7 +5,205 @@
     <link>https://samanthahsk.github.io/china-disaster-dashboard/</link>
     <description>每小時自動追蹤香港與國際主要傳媒及官方災害警報中涉及 江西、廣州、雲南、貴州、陝西、天津 的天然災害報導。</description>
     <language>zh-HK</language>
-    <lastBuildDate>Wed, 30 Dec 2026 07:32:35 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 07:44:20 +0000</lastBuildDate>
     <atom:link href="https://samanthahsk.github.io/china-disaster-dashboard/data/priority.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[雲南｜HK01｜地震] 雲南昆明盤龍區4.3級地震 震感強烈民眾急跑至室外避險｜有片</title>
+      <link>https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60395446/%E9%9B%B2%E5%8D%97%E6%98%86%E6%98%8E%E7%9B%A4%E9%BE%8D%E5%8D%804-3%E7%B4%9A%E5%9C%B0%E9%9C%87-%E9%9C%87%E6%84%9F%E5%BC%B7%E7%83%88%E6%B0%91%E7%9C%BE%E6%80%A5%E8%B7%91%E8%87%B3%E5%AE%A4%E5%A4%96%E9%81%BF%E9%9A%AA-%E6%9C%89%E7%89%87</link>
+      <guid isPermaLink="false">9c12e5c772c86bd3</guid>
+      <pubDate>Thu, 01 Oct 2026 07:00:00 +0000</pubDate>
+      <description>來源：香港01 HK01 ｜ 災種：地震 ｜ 重點地區：雲南</description>
+      <category>地震</category>
+      <category>雲南</category>
+    </item>
+    <item>
+      <title>[雲南｜星島｜地震] 雲南昆明盤龍區4.3級地震 居民緊急逃生有房屋外牆破損</title>
+      <link>https://www.stheadline.com/realtime-china/3621134/%E9%9B%B2%E5%8D%97%E6%98%86%E6%98%8E%E7%9B%A4%E9%BE%8D%E5%8D%8043%E7%B4%9A%E5%9C%B0%E9%9C%87-%E5%B1%85%E6%B0%91%E7%B7%8A%E6%80%A5%E9%80%83%E7%94%9F%E6%9C%89%E6%88%BF%E5%B1%8B%E5%A4%96%E7%89%86%E7%A0%B4%E6%90%8D</link>
+      <guid isPermaLink="false">2cbbcbcdc7db86d0</guid>
+      <pubDate>Wed, 30 Sep 2026 07:00:00 +0000</pubDate>
+      <description>來源：星島頭條 ｜ 災種：地震 ｜ 重點地區：雲南</description>
+      <category>地震</category>
+      <category>雲南</category>
+    </item>
+    <item>
+      <title>[陝西｜星島｜山泥傾瀉・泥石流] 豬堅強2.0｜陝西泥石流埋36天 瘦40KG戰勝死神求生記︱有片</title>
+      <link>https://news.google.com/rss/articles/CBMi2wJBVV95cUxNdlgzVlhIRi1zM3FoVWc0bmNVNG1LbVpzcWU1Q2p3enRud2FjblNrX1RRb181a2RibGt1aHlXVDFDaGNud09HSUhMNGVlUnEzX0xDcVlBRUc3TjgxVGoxdTJNeHFld19qcTVCeGRWd0oxWHpzQWRjckI2YzNaZ2JiOEF3amVPSjVMOFZvbTA4VWpmVGJINmhHUTBNTkt4OFBxUjdrcVZoR2Z1MUo4azh3VFBOUkQ3SHZvZmJSRl9zeVBEMHA0UlVqMlk2TUdtRWFFUTJ2MXlRaUs5Wm42RkhOM3dhUWlMYkFyYUtCel9rYzJNNjB0U1dBQ0F1RFFQdUl3NjRLSnllOEw2M0U4QXhLWnlEa1NRemxhXy05MlBVc3VfRFJwYzdvQnFsVmxqcEJ1SFVWWG5RZXJjV192MzJsMFNXV0JkT1JhRXQ4bW44RzYweW5XaEF1cmVKMA?oc=5</link>
+      <guid isPermaLink="false">9101356abbeb0127</guid>
+      <pubDate>Fri, 11 Sep 2026 07:00:00 +0000</pubDate>
+      <description>來源：星島頭條 ｜ 災種：山泥傾瀉・泥石流 ｜ 重點地區：陝西</description>
+      <category>山泥傾瀉・泥石流</category>
+      <category>陝西</category>
+    </item>
+    <item>
+      <title>[江西｜HK01｜山泥傾瀉・泥石流] 江西遂川縣泥石流災害13人遇難 官方轉移逾18000人</title>
+      <link>https://news.google.com/rss/articles/CBMi5AJBVV95cUxQaGg0U2l4akpLTURIWHEyRUpkczNyTF9aNTBqZzNmVU1uMktYc2xPMk5yOTJVaERRWUJSenQ3NUFqYUYyNGFEaUNSbl92akdhTURTZHlZTFg0TXJING1tZ2RuaWdiRGF0RVJBbXk4WlRuNGtkSjFwSS1oMURtMzFWYUlxT3ZBVEI2ZUFrbE9oVDNiVFo2OFFzR21kWkZhdGhreExtVFNtdWNNX0E1T19EUWhWLXRmb1p4SDljSUszS1RFLXVvckl6VWo2SDhmQ1pXOE4zcUt4WTZUMmIwbDhiS2tvNE9NQ0M0Y3UyZk5tMWtVZmdUQzJLcjhhQ0w1RDltYmd1RG1aN25sdTJjN1VOM2RUQ1hyMng4N0tSdWJjQWNuNFUtNUdoVFhFVTFzNkZCOFRBOE92T0VmNjZOcUVobWE5VHo2TTRDWXFmY2ZLaG1HXzBVV3FVMUtCY1lqYkFENGlKUw?oc=5</link>
+      <guid isPermaLink="false">6be02607507dd051</guid>
+      <pubDate>Thu, 10 Sep 2026 07:00:00 +0000</pubDate>
+      <description>來源：香港01 HK01 ｜ 災種：山泥傾瀉・泥石流 ｜ 重點地區：江西</description>
+      <category>山泥傾瀉・泥石流</category>
+      <category>江西</category>
+    </item>
+    <item>
+      <title>[江西｜星島｜山泥傾瀉・泥石流] 江西遂川山泥傾瀉 共造成13人遇難</title>
+      <link>https://news.google.com/rss/articles/CBMiiwJBVV95cUxOLWk2WVpZYkpULWRVMkx3QTVIYk90THF2cjdnbHdVS3c3UkV2TkJFd2JLMjNETUMxU0hELW5XX0pZNWV3SnZicFhyVC1XcVdpdWpCbjExM0ttWW9GSlpkcUR1X21GTEhaTDQ4TGY2ME43eW9Mbk8xVEdUTE1uM3o4bFpmOVVsNTJYaDk1VnNjVnlFN3dNVi1iSmlVUHdWT2tLMkxTUlZxZGdCM3N3TS1MbF9HWEdSMEh3cHBWTjQxX3ptclBlTUVZaUVKZllKU1dRWDZoSXgzTUJ3bTN1S0t2NlMxSVVyT1NndVJ5LTFYcnZoWV8waFJ4Skdub2lMSUJ0cUR4YzlIeWpXTWs?oc=5</link>
+      <guid isPermaLink="false">d490e5584196812e</guid>
+      <pubDate>Thu, 10 Sep 2026 07:00:00 +0000</pubDate>
+      <description>來源：星島頭條 ｜ 災種：山泥傾瀉・泥石流 ｜ 重點地區：江西</description>
+      <category>山泥傾瀉・泥石流</category>
+      <category>江西</category>
+    </item>
+    <item>
+      <title>[江西｜HK01｜山泥傾瀉・泥石流] 江西遂川泥石流災害已致12人遇難 仍有1人失聯</title>
+      <link>https://news.google.com/rss/articles/CBMi3wJBVV95cUxNc19rQXVuT19Da0JZN2xUSlpSN1VucUlzYlBPUDBpdU4yeVdyemxQUEJZd0M4c2RaWXU3YWdINUNiU2g1NEdEVU9fZVBieUlROGY4YXJyeENNQ0pYOEZhZjJ2X1RMUTRpZENkaWlUQWFsZlVMYnBtRXpocFRfNVNrdlp1RC1WbUR3UWJtU1kyN1ptQTg2Z2RfMnZVcldwTVF3VS1lZ2htYUpPWVdDNHBWRnN4U042Vm5wLWVyN1JPM3I0Y1RTQWxHTGI5WDhZeWowZ3UxOW10ZkFyZmxIUmJ5LXpYSzZsNTBraEc5Q1VKMG50OGNnQnctWXduT2UtenVoZWxJS1JZYm1xa05TZTFTOTF5M3dYUFBvZWQ1VzJQZ25xemZvVy1xVDJUREl0Z19SMThvUkMxSl9xNURsSGdKckZjQm9vSzNrQmg0czAxQUFBLVhXdVcweXdqbUlKUEE?oc=5</link>
+      <guid isPermaLink="false">73d7add204e19f94</guid>
+      <pubDate>Tue, 08 Sep 2026 07:00:00 +0000</pubDate>
+      <description>來源：香港01 HK01 ｜ 災種：山泥傾瀉・泥石流 ｜ 重點地區：江西</description>
+      <category>山泥傾瀉・泥石流</category>
+      <category>江西</category>
+    </item>
+    <item>
+      <title>[江西｜RTHK｜山泥傾瀉・泥石流] 江西遂川泥石流增至5人遇難 救援指揮部已初步定位失聯人員位置</title>
+      <link>https://news.google.com/rss/articles/CBMib0FVX3lxTFBjaEhXdUtDWHU5S19YOHh4Y0ljX0Zjc2FuQ2pZcWo2WDdXNHNuUFJDcElNOVNYMGRWUXRvTG0xOGFwSE1qT1ZVUllaMHFET1VQcXMtdGh4V2k3bENmazh6UjA2SDJ1LWlVclM2dkp2cw?oc=5</link>
+      <guid isPermaLink="false">0c176de666981f7b</guid>
+      <pubDate>Tue, 08 Sep 2026 07:00:00 +0000</pubDate>
+      <description>來源：RTHK 大中華 ｜ 災種：山泥傾瀉・泥石流 ｜ 重點地區：江西</description>
+      <category>山泥傾瀉・泥石流</category>
+      <category>江西</category>
+    </item>
+    <item>
+      <title>[江西｜明報｜山泥傾瀉・泥石流] 江西山泥傾瀉增至4死9失蹤 當局疏散169人 (10:20) - 20260907 - 兩岸</title>
+      <link>https://news.google.com/rss/articles/CBMi1wJBVV95cUxOaVNlOWRqRjdkNEtUcXRNVk1iVTVNMEhUZGp3cnZZOHcwQ3hHVEo2VmNEYnRqOHFfdGZCSHp3N1JlSVJFakFpQXg1X1lzMlQ2b1RTZ1hlcWdFMi1uS21MX1BuQjVvaU5ydmhvWEJSbHdnQUhmd1JsaDN3QVFpNFhPdnVzZ1hOSTlnbHdRci1VYnpMamhLUXprSUhHSmdYS2RoaUhVU3UxMlZZRy14cjRCWWhOYWdBZHIzSW5rRFZfZ195SHlsQW9ONXk3YklpdUlNa1QtRUtXZldiejdWdDNJaHFpazZOa1BFME5ybW1xdVNob1RFdGZLV2FyczcyNW9uWVhMZ0YwSHVsV0lvVTRmU2RXNkFTQnBuOHU1OVNQdDVPdmxwU1F3NVlqanR0S2VVWk4weFBVNkxibXVDWEdBRUU0bDRqc0Q2SHZDQ3NyTXRPc1RrTC0w?oc=5</link>
+      <guid isPermaLink="false">960fdbb9f48a4ffe</guid>
+      <pubDate>Mon, 07 Sep 2026 07:00:00 +0000</pubDate>
+      <description>來源：明報 Ming Pao ｜ 災種：山泥傾瀉・泥石流 ｜ 重點地區：江西</description>
+      <category>山泥傾瀉・泥石流</category>
+      <category>江西</category>
+    </item>
+    <item>
+      <title>[江西｜HK01｜山泥傾瀉・泥石流] 江西遂川泥石流災害已致3死9失聯 當地村民：今年天氣太反常</title>
+      <link>https://news.google.com/rss/articles/CBMipwNBVV95cUxPTHpZRFRuWEEzWnRUZU0wcTdKQ3pUclZrV1ZFX01WVDhmeUtNZ1VTbFFCcDNCYU93OFdOLWNoYUxzNlFqY3BHVUtvdG1LcFJuMmpBRHU1dlVBbWh0R0lDRXRiWWplcGhlUWg3d3otcjhxalU0bUw4VDV3YjVvTjZPUGl4VFg0SlpDSDQwYWNfQ240b3A2b0VqTkZCX2JFNDNTTkRqdkFzZ1BuLVM2SGFGNzJwbmNTTkRKek1EUjMyMUxZTlJRTlFWRlRhUW1xNEhmRy1NVjlabmdFZzZPOUJva1FDY3M2TTVMWm5WSnhiTlZ5cXp5bE16d2c3bG0wTF9pY05DT01BNkhxVnZ3WGV4MFZlbHktNnZkbkxhSDJGVGYyR1FtdEdua1FHTHBLODdibkpWYXpQY2h5Tm9OOFZWRFh5aXA5cjB6d2NnYURzV1djMWxiVXVLbV9xckhsZHJhU1JrdGFJYzdhMkZ6aEN6WDJ2R2FkdGlLVmhYM0xXYkJqY1ZpaTR1MlNMMFJ6ME4wN204Q1M4SUQ3enFKQ2FRbjZHbGV0Z2c?oc=5</link>
+      <guid isPermaLink="false">425e8f2d12b81101</guid>
+      <pubDate>Sun, 06 Sep 2026 07:00:00 +0000</pubDate>
+      <description>來源：香港01 HK01 ｜ 災種：山泥傾瀉・泥石流 ｜ 重點地區：江西</description>
+      <category>山泥傾瀉・泥石流</category>
+      <category>江西</category>
+    </item>
+    <item>
+      <title>[江西｜RTHK｜山泥傾瀉・泥石流] 江西泥石流災害安全轉移39人 村內道路基本恢復及通信已搶通</title>
+      <link>https://news.google.com/rss/articles/CBMib0FVX3lxTE5pWWY4REl1YWRSUmQ3dERRY0RKOEY0LWx0WW5hVGRIeXl3a0JWbG12MTFscjR2bDlWZ1lkVWw4ajc3czdtcWdLS052NFJ6UGFSMnhVbXNFWkQ4OTlYVzAwQzB4bm1ISUl4ekhyQ1Rjbw?oc=5</link>
+      <guid isPermaLink="false">a43f6a05452a50ef</guid>
+      <pubDate>Sun, 06 Sep 2026 07:00:00 +0000</pubDate>
+      <description>來源：RTHK 大中華 ｜ 災種：山泥傾瀉・泥石流 ｜ 重點地區：江西</description>
+      <category>山泥傾瀉・泥石流</category>
+      <category>江西</category>
+    </item>
+    <item>
+      <title>[江西｜RTHK｜山泥傾瀉・泥石流] 江西省遂川縣泥石流增至2死10人失聯</title>
+      <link>https://news.google.com/rss/articles/CBMib0FVX3lxTE9uLThrenoxZjVneThBT0RqNXNKY25fVl9XY3FmT1ZGNnRaVnRKNkdKSHg0VkpXc3IyY0xhRkNYbWw1LWtKU2xwMjF1Y1daa3NGbWpfU01CU3p1N25mOEJUVkdwQUtBWDgySzlZLTNORQ?oc=5</link>
+      <guid isPermaLink="false">2e26d14de049d895</guid>
+      <pubDate>Sun, 06 Sep 2026 07:00:00 +0000</pubDate>
+      <description>來源：RTHK 大中華 ｜ 災種：山泥傾瀉・泥石流 ｜ 重點地區：江西</description>
+      <category>山泥傾瀉・泥石流</category>
+      <category>江西</category>
+    </item>
+    <item>
+      <title>[江西｜明報｜山泥傾瀉・泥石流] 江西山泥傾瀉災害增至3人遇難 (13:10) - 20260906 - 兩岸</title>
+      <link>https://news.google.com/rss/articles/CBMirAJBVV95cUxObGY2ZV9ZWGQ4V21waEFMbGRkcnAzQzZYQm53VGRGS0JReHRMR05nQ0hGUjZYbXhSa3MzSVFHMk04VGpCRmRhRUpPWHl4MlJSUTFPNmxxY291SmlZWHdiRGJkM1Z4bGkwNWdxQXVTRG5mMnZrQ25Ed2pxWFoxWFB5NHFmRXYybzFhQi04WkpBZU5pQUZOWFY0c3BydDRJekIzY3cxZThfclZvbV84ZjVWSXQ2aUZjVjhIYmt1eU1CYjhQS3hmQWNWUzlSaG9YX0VfYlNGcXlWd1dDNUZfUzEtT084U3hGQ05MTEJ6NHNIQlZScXpVNEQ1Zi16bXdEOFlBTm8tUmZ0LXFPMVc4S2xWd1RlM1JQaVhGV1pRblZ3ZUU5dlkyS0pTcmlTeFo?oc=5</link>
+      <guid isPermaLink="false">97049c1ebd89a1fc</guid>
+      <pubDate>Sun, 06 Sep 2026 07:00:00 +0000</pubDate>
+      <description>來源：明報 Ming Pao ｜ 災種：山泥傾瀉・泥石流 ｜ 重點地區：江西</description>
+      <category>山泥傾瀉・泥石流</category>
+      <category>江西</category>
+    </item>
+    <item>
+      <title>[江西｜明報｜山泥傾瀉・泥石流] 江西山泥傾瀉損毀村屋 1死11失蹤 - 20260906 - 中國</title>
+      <link>https://news.google.com/rss/articles/CBMisAJBVV95cUxNZzdMTzB1TUg0eGtaWXNaLTFzdkVScmM2WjlYd3ZkSGlBOFZQR3FKTkhCbUxsbVhZUE9kdVZQZHhFM2hSbEhTZXlBUXhWT1AxTjFBV0dWZS1CUDBobnJVZ0xTV2pLSDAxLVpNcW1mcWEycTFESWVlMWFEVTg5VHFZaGZCTE45RzhQQ1Z4UEFNemRSVnFjZlhZTVRFQ3VMc3VyUWNJWl94d3Zac0FtSjhVeE9UQzhhNFppMVBWUlRLQkNQSGhMT2x3YzJpcWFPX2p5U3lhVE53UUdhZHdibF8zNlZ6U0JiOTJxaDBNbC1ldjZxbDBUVHV3bHN1Vm9DZWVCVFBMMHlpM3BWS0Z4eW9iQzdNLURsMmR2SDJvTHN0UXdDTF80MGlTOFF6dkdFbi1E?oc=5</link>
+      <guid isPermaLink="false">ea37a3f9964c69b7</guid>
+      <pubDate>Sun, 06 Sep 2026 07:00:00 +0000</pubDate>
+      <description>來源：明報 Ming Pao ｜ 災種：山泥傾瀉・泥石流 ｜ 重點地區：江西</description>
+      <category>山泥傾瀉・泥石流</category>
+      <category>江西</category>
+    </item>
+    <item>
+      <title>[江西｜Now｜水災・暴雨] 江西遂川縣連日暴雨致山泥傾瀉 至少1死、11人失蹤</title>
+      <link>https://news.google.com/rss/articles/CBMibEFVX3lxTE9WbHFMdWNMNk1GRW42UUtrZ3k1LVNXQ2w1TDMyV2NvVFRudWVwMjdSR2k2dnNjTlA2VXBPbzYzNDdsbV9vUkJMYzR3aVZHRC10dDJhTm1ka2hSUndsOVVSQUExQi16cGt1VHJ5bA?oc=5</link>
+      <guid isPermaLink="false">bf2f81063f205dc6</guid>
+      <pubDate>Sat, 05 Sep 2026 07:00:00 +0000</pubDate>
+      <description>來源：Now 新聞 ｜ 災種：水災・暴雨 ｜ 重點地區：江西</description>
+      <category>水災・暴雨</category>
+      <category>江西</category>
+    </item>
+    <item>
+      <title>[江西｜HK01｜山泥傾瀉・泥石流] 江西吉安遂川縣高坪鎮發生山泥傾瀉 致1死11失聯｜有片</title>
+      <link>https://news.google.com/rss/articles/CBMihANBVV95cUxQZVBjcnk3NXlRLS1kR2o1RDYtWmNrNnpiYmZqTk5oTFFsQ2pSQ1hUQmVmdW5jaE9qVW1RR1kwcGxWdnpKdjJETnB4TFVyNU9zVjFOV3hwZFVqR0lWT1VSbzR6TzdnT01KTHBnUzF3X1BvYXJHcVc3RDhObkgtVnBtNlZBdmRydXNIUmJ2RjFnWjBYbFpzd0laMHNxa0ota3ljYjMwUlJnSXZhMnJCRldKRUF6VUZSODZwWTJOTnU1ZWdRT2ZwUGVCSFpXTXVRNEdqbFI3ZjRuNVBfaGpPSEQ0dFJuWGotSS1lekxCOFM0SW5uSUVEMTYwVmRLSy1OaXVsc2I3U0NPbzg3TE1wUlpjMU9hclpXZXEwMGJYU1NpTFJQTDd2dmRRdGxMNTg2YmlENmJQNWx2Y0ZQRURGTXBKejVEOUNWUUhCRThOcUVoV1k1dDJPNXl0S0hTMEJaM3ctamdhLXRyNGNDU3BjUjlRX3I2Q2w0MkFsMExiaGZNNVphQ3JI?oc=5</link>
+      <guid isPermaLink="false">3b5985d24f7ac031</guid>
+      <pubDate>Sat, 05 Sep 2026 07:00:00 +0000</pubDate>
+      <description>來源：香港01 HK01 ｜ 災種：山泥傾瀉・泥石流 ｜ 重點地區：江西</description>
+      <category>山泥傾瀉・泥石流</category>
+      <category>江西</category>
+    </item>
+    <item>
+      <title>[江西｜RTHK｜山泥傾瀉・泥石流] 江西遂川縣泥石流1死11失蹤 當局啟動突發地質災害二級響應</title>
+      <link>https://news.google.com/rss/articles/CBMib0FVX3lxTE9wWkZ1NDZyU0VDaFA2WFYxWDQ5ckx2dXFfXzh5SFpVa1RPeXc3TVBXNzFqNHEyakR4S1ZXX1B2RWxiVkRJQ3FYSFFZTHpvVzJWaVJWNkY2MTdkbjB6eHI5WVFDWW5SdzNOVFNvakc1QQ?oc=5</link>
+      <guid isPermaLink="false">a068dcca05f3c682</guid>
+      <pubDate>Sat, 05 Sep 2026 07:00:00 +0000</pubDate>
+      <description>來源：RTHK 大中華 ｜ 災種：山泥傾瀉・泥石流 ｜ 重點地區：江西</description>
+      <category>山泥傾瀉・泥石流</category>
+      <category>江西</category>
+    </item>
+    <item>
+      <title>[江西｜RTHK｜山泥傾瀉・泥石流] 受沙德爾江西省逾16萬人受災 吉安泥石流造成一死11人失蹤</title>
+      <link>https://news.google.com/rss/articles/CBMib0FVX3lxTE9aNllkMHhqVGpfTkFpdWhQd0ZSeGVpeW4wSy1IV3F6WGJ0aUtGYmV6MTZnM1oyNUk1NTYxV0p6LVlEbEVLSkZLcTlveTFmN21IVG8zMDFIdU1wSFRxMWVoYU1rb1NHampiWHh0RnlQMA?oc=5</link>
+      <guid isPermaLink="false">0dd1a8b48925a264</guid>
+      <pubDate>Sat, 05 Sep 2026 07:00:00 +0000</pubDate>
+      <description>來源：RTHK 大中華 ｜ 災種：山泥傾瀉・泥石流 ｜ 重點地區：江西</description>
+      <category>山泥傾瀉・泥石流</category>
+      <category>江西</category>
+    </item>
+    <item>
+      <title>[江西｜Reuters｜山泥傾瀉・泥石流] One dead, 11 people missing after mudslide in China's Jiangxi province</title>
+      <link>https://news.google.com/rss/articles/CBMitwFBVV95cUxNRW9OSEsteUtpT2tXQzJ2U1RCbGVSNlNOQklnUWdpTmRWMXdZZlFDc19yWUFhQ3RWOC1aaDlab2ktSzRSQWxIV0RNR0JqcXVBbGJDa2NkZWI3UmY1NE1WcW5Welp4TU0zSDdsVkJiN0ZiYVIxTkg4Q2ZSMTkyOVFOUDQ5SlJuVTdIUm9rSy1hS0hCNGgyVy05YXBiaGVrYXAyUlhKaGpVWWItY3FaNmdRTEdTQUlVenM?oc=5</link>
+      <guid isPermaLink="false">20baf6250331e65e</guid>
+      <pubDate>Fri, 04 Sep 2026 07:00:00 +0000</pubDate>
+      <description>來源：Reuters ｜ 災種：山泥傾瀉・泥石流 ｜ 重點地區：江西</description>
+      <category>山泥傾瀉・泥石流</category>
+      <category>江西</category>
+    </item>
+    <item>
+      <title>[雲南｜Now｜水災・暴雨] 雲南磨憨暴雨成災 逾兩千名居民須緊急撤離</title>
+      <link>https://news.google.com/rss/articles/CBMibEFVX3lxTE1XNzRJLXRHWGJ1RjFpc0Q5ZUhyS29ZemVLMWw5U3hSUUdCWWxPUEdkdW1kZThSY2tNWkI1cXhPNm1ZcDJQbDNmV3p2ckZhbkhoS0JFQzB1NUlUMlZKS296aUFOY0JWNnU0V1d2cA?oc=5</link>
+      <guid isPermaLink="false">dd81493909b6d799</guid>
+      <pubDate>Sun, 30 Aug 2026 07:00:00 +0000</pubDate>
+      <description>來源：Now 新聞 ｜ 災種：水災・暴雨 ｜ 重點地區：雲南</description>
+      <category>水災・暴雨</category>
+      <category>雲南</category>
+    </item>
+    <item>
+      <title>[雲南｜AM730｜水災・暴雨] 雲南暴雨致鹽塘水庫有潰壩風險 8000人緊急撤離</title>
+      <link>https://news.google.com/rss/articles/CBMiUkFVX3lxTE5TS1BqRjUySE9oQ1JNNzRXOEJCbkNkUUY2REh4LUNUR3U2V3dzWkdYS2huTktlWnV5TFhHT014bzhJTk84cUNxQWFaMnVNRGs0c1E?oc=5</link>
+      <guid isPermaLink="false">bf9d76eeabaaf708</guid>
+      <pubDate>Sun, 30 Aug 2026 07:00:00 +0000</pubDate>
+      <description>來源：AM730 ｜ 災種：水災・暴雨 ｜ 重點地區：雲南</description>
+      <category>水災・暴雨</category>
+      <category>雲南</category>
+    </item>
+    <item>
+      <title>[雲南｜明報｜地震] 雲南普洱市墨江縣5級地震 居民：明顯震感窗戶晃動 (20:17) - 20260721 - 兩岸</title>
+      <link>https://news.google.com/rss/articles/CBMijwNBVV95cUxPNTVuTXlQejBTcktyWjJKeHBrVnhzSW9EQi1tYWlUQUxoZzJQWEtOWnJnd0FDblE1SXR0blhKUWZfcGZDVDhjSmt1MjhzQ0FZTE1aSlZwTDBmeEVRVmNCUTF0ZmtLdktQVjZ1MGJZOVdhLVBDaS1fTExKYndtVjJZNGREb1daUWVNTl9HazlKVEI2Y2dOOFV3QklZUEtyQXRhUU9NV19rWjgxUTJQVk9QNlF1X25jeFRIX0xxRHVsb3JwM2tLdm9zc1NYcXVzS21HV1Z6X3poSjloeXFIWjZURHdGUzFKS21yOXN0aXZjM3dYSVBzMlZMcHdCTDlmdHJWS1BkMnBaajlQczlqYllROVdsMmdGZWg3MHJTb2hVaDMzazVCMVUwUzhnOHVUY2RuRVBSYUlfUDVZWTA2TDNQelNlUXFKcEQzRmNBR3VrVUF2dWtNdzJ1NlZZSkdtUzVnSkhPbk1uYkFPY05Uek9EcldEd21xUEp1MmNzV0RiVVI0NkhFYjlicW01UUx4NFU?oc=5</link>
+      <guid isPermaLink="false">8a06a69c2c782fd3</guid>
+      <pubDate>Tue, 21 Jul 2026 07:00:00 +0000</pubDate>
+      <description>來源：明報 Ming Pao ｜ 災種：地震 ｜ 重點地區：雲南</description>
+      <category>地震</category>
+      <category>雲南</category>
+    </item>
+    <item>
+      <title>[雲南｜RTHK｜水災・暴雨] 廣西暴雨引發洪水4人死亡 雲南廣東等水庫搶險人員跨省馳援</title>
+      <link>https://news.google.com/rss/articles/CBMib0FVX3lxTE0tTG5wMjdoRHRPVG9jWng1TDZIaENTbHZIaXloclE4TzduTGRBUXZ1WmlveHpXeFdPd1JFcE9XTmxvSk5fNWozYjRhMERiVk1XbnkwYU43OThXeUNyczMzbTFNaUNDUlJCMWpia0lRMA?oc=5</link>
+      <guid isPermaLink="false">793e5f2265e8742d</guid>
+      <pubDate>Tue, 07 Jul 2026 07:00:00 +0000</pubDate>
+      <description>來源：RTHK 大中華 ｜ 災種：水災・暴雨 ｜ 重點地區：雲南</description>
+      <category>水災・暴雨</category>
+      <category>雲南</category>
+    </item>
   </channel>
 </rss>

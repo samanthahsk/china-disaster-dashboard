@@ -1,6 +1,6 @@
 {
-  "max_articles": 600,
-  "max_age_days": 90,
+  "max_articles": 1200,
+  "max_age_days": 185,
   "default_lookback": "30d",
   "priority_regions": [
     {
