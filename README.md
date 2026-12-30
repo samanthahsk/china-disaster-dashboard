@@ -2,10 +2,10 @@
 
 全免費、零伺服器、零 Power Automate 煩惱：用 **GitHub Actions 每小時自動抓新聞 → 更新 `docs/data/news.json` → GitHub Pages 自動呈現互動 Dashboard**。
 
-## 監察來源（19 個，全部實測 HTTP 200）
+## 監察來源（20 個，全部實測 HTTP 200）
 - **外國主要傳媒**：BBC News (Asia / Archive)、BBC 中文 (繁體)、The Guardian (China)、CNN、AP News、Reuters、Al Jazeera
 - **香港主要傳媒**：SCMP (China)、RTHK 大中華 (中/英)、明報、香港01、Now 新聞、星島頭條、東網 on.cc、AM730
-- **官方災害警報（交叉核對）**：聯合國／歐盟 **GDACS**、美國地質調查所 **USGS M4.5+ Earthquakes**
+- **官方災害警報（中國＋國際）**：**中國氣象局／中央氣象台 (CMA/NMC)** 官方橙色／紅色預警、聯合國／歐盟 **GDACS**、美國地質調查所 **USGS M4.5+ Earthquakes**
 
 ## 主要功能
 - **重點關注地區置頂追蹤**：預設重點標記 **江西、廣州、雲南、貴州、陝西、天津**（含主要下轄城市中英繁簡詞彙），可一鍵篩選個別或全部重點地區；每日 Email 日報亦會自動將重點報導排到最頂

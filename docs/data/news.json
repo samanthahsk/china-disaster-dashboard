@@ -1,13 +1,13 @@
 {
   "meta": {
-    "updated_at": "2026-12-30T07:21:51.583024+00:00",
-    "updated_hkt": "2026-12-30 15:21 HKT",
+    "updated_at": "2026-12-30T07:24:45.218888+00:00",
+    "updated_hkt": "2026-12-30 15:24 HKT",
     "lookback_window": "7d",
-    "total_articles": 44,
-    "priority_articles": 0,
-    "new_in_run": 0,
-    "sources_total": 19,
-    "sources_ok": 18
+    "total_articles": 49,
+    "priority_articles": 1,
+    "new_in_run": 5,
+    "sources_total": 20,
+    "sources_ok": 20
   },
   "priority_regions": [
     {
@@ -83,7 +83,7 @@
       "fetched": 17,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-30T07:21:51.583024+00:00"
+      "checked_at": "2026-12-30T07:24:45.218888+00:00"
     },
     {
       "id": "bbc_zh",
@@ -96,7 +96,7 @@
       "fetched": 38,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-30T07:21:51.583024+00:00"
+      "checked_at": "2026-12-30T07:24:45.218888+00:00"
     },
     {
       "id": "guardian_china",
@@ -105,11 +105,11 @@
       "group": "international",
       "language": "EN",
       "note": "Official RSS",
-      "status": "error",
-      "fetched": 0,
+      "status": "ok",
+      "fetched": 20,
       "matched": 0,
-      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>",
-      "checked_at": "2026-12-30T07:21:51.583024+00:00"
+      "error": "",
+      "checked_at": "2026-12-30T07:24:45.218888+00:00"
     },
     {
       "id": "cnn",
@@ -122,7 +122,7 @@
       "fetched": 100,
       "matched": 3,
       "error": "",
-      "checked_at": "2026-12-30T07:21:51.583024+00:00"
+      "checked_at": "2026-12-30T07:24:45.218888+00:00"
     },
     {
       "id": "ap",
@@ -135,7 +135,7 @@
       "fetched": 100,
       "matched": 6,
       "error": "",
-      "checked_at": "2026-12-30T07:21:51.583024+00:00"
+      "checked_at": "2026-12-30T07:24:45.218888+00:00"
     },
     {
       "id": "reuters",
@@ -148,7 +148,7 @@
       "fetched": 100,
       "matched": 2,
       "error": "",
-      "checked_at": "2026-12-30T07:21:51.583024+00:00"
+      "checked_at": "2026-12-30T07:24:45.218888+00:00"
     },
     {
       "id": "aljazeera",
@@ -161,7 +161,7 @@
       "fetched": 100,
       "matched": 7,
       "error": "",
-      "checked_at": "2026-12-30T07:21:51.583024+00:00"
+      "checked_at": "2026-12-30T07:24:45.218888+00:00"
     },
     {
       "id": "bbc_search",
@@ -174,7 +174,7 @@
       "fetched": 100,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-30T07:21:51.583024+00:00"
+      "checked_at": "2026-12-30T07:24:45.218888+00:00"
     },
     {
       "id": "scmp_china",
@@ -187,7 +187,7 @@
       "fetched": 50,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-30T07:21:51.583024+00:00"
+      "checked_at": "2026-12-30T07:24:45.218888+00:00"
     },
     {
       "id": "rthk_zh",
@@ -200,7 +200,7 @@
       "fetched": 20,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-30T07:21:51.583024+00:00"
+      "checked_at": "2026-12-30T07:24:45.218888+00:00"
     },
     {
       "id": "rthk_en",
@@ -213,7 +213,7 @@
       "fetched": 20,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-30T07:21:51.583024+00:00"
+      "checked_at": "2026-12-30T07:24:45.218888+00:00"
     },
     {
       "id": "mingpao",
@@ -226,7 +226,7 @@
       "fetched": 100,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-30T07:21:51.583024+00:00"
+      "checked_at": "2026-12-30T07:24:45.218888+00:00"
     },
     {
       "id": "hk01",
@@ -239,7 +239,7 @@
       "fetched": 100,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-30T07:21:51.583024+00:00"
+      "checked_at": "2026-12-30T07:24:45.218888+00:00"
     },
     {
       "id": "now_news",
@@ -252,7 +252,7 @@
       "fetched": 33,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-30T07:21:51.583024+00:00"
+      "checked_at": "2026-12-30T07:24:45.218888+00:00"
     },
     {
       "id": "stheadline",
@@ -265,7 +265,7 @@
       "fetched": 100,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-30T07:21:51.583024+00:00"
+      "checked_at": "2026-12-30T07:24:45.218888+00:00"
     },
     {
       "id": "oncc",
@@ -278,7 +278,7 @@
       "fetched": 100,
       "matched": 3,
       "error": "",
-      "checked_at": "2026-12-30T07:21:51.583024+00:00"
+      "checked_at": "2026-12-30T07:24:45.218888+00:00"
     },
     {
       "id": "am730",
@@ -291,7 +291,7 @@
       "fetched": 82,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-30T07:21:51.583024+00:00"
+      "checked_at": "2026-12-30T07:24:45.218888+00:00"
     },
     {
       "id": "gdacs",
@@ -304,7 +304,20 @@
       "fetched": 118,
       "matched": 2,
       "error": "",
-      "checked_at": "2026-12-30T07:21:51.583024+00:00"
+      "checked_at": "2026-12-30T07:24:45.218888+00:00"
+    },
+    {
+      "id": "nmc_china",
+      "name": "中國氣象局 NMC 預警",
+      "short": "中央氣象台",
+      "group": "official",
+      "language": "ZH",
+      "note": "Official CMA/NMC API (橙色/紅色預警)",
+      "status": "ok",
+      "fetched": 5,
+      "matched": 5,
+      "error": "",
+      "checked_at": "2026-12-30T07:24:45.218888+00:00"
     },
     {
       "id": "usgs_eq",
@@ -317,10 +330,141 @@
       "fetched": 471,
       "matched": 5,
       "error": "",
-      "checked_at": "2026-12-30T07:21:51.583024+00:00"
+      "checked_at": "2026-12-30T07:24:45.218888+00:00"
     }
   ],
   "articles": [
+    {
+      "id": "e7789d09037dc013",
+      "title": "广东省韶关市乐昌市气象台发布森林火险橙色预警信号",
+      "summary": "中國氣象局／中央氣象台官方橙色預警（發佈時間：2026/12/30 12:52 CST）",
+      "url": "https://www.nmc.cn/publish/alarm/44028141600000_20261230125344.html",
+      "source_id": "nmc_china",
+      "source_name": "中國氣象局 NMC 預警",
+      "source_short": "中央氣象台",
+      "group": "official",
+      "language": "ZH",
+      "category": "fire",
+      "region": "廣東 Guangdong",
+      "regions": [
+        "廣東 Guangdong"
+      ],
+      "keywords": [
+        "林火",
+        "森林火险",
+        "广东"
+      ],
+      "severity": "medium",
+      "is_priority": false,
+      "priority_ids": [],
+      "priority_labels": [],
+      "published_at": "2026-12-30T04:52:00+00:00"
+    },
+    {
+      "id": "1975fdfe5cb004ed",
+      "title": "贵州省毕节市赫章县气象台发布大风橙色预警信号",
+      "summary": "中國氣象局／中央氣象台官方橙色預警（發佈時間：2026/12/30 12:40 CST）",
+      "url": "https://www.nmc.cn/publish/alarm/52052741600000_20261230124053.html",
+      "source_id": "nmc_china",
+      "source_name": "中國氣象局 NMC 預警",
+      "source_short": "中央氣象台",
+      "group": "official",
+      "language": "ZH",
+      "category": "typhoon",
+      "region": "貴州 Guizhou",
+      "regions": [
+        "貴州 Guizhou"
+      ],
+      "keywords": [
+        "大风",
+        "贵州"
+      ],
+      "severity": "medium",
+      "is_priority": true,
+      "priority_ids": [
+        "guizhou"
+      ],
+      "priority_labels": [
+        "貴州"
+      ],
+      "published_at": "2026-12-30T04:40:00+00:00"
+    },
+    {
+      "id": "a8f70f4c460c2e9b",
+      "title": "广东省韶关市南雄市气象台发布森林火险橙色预警信号",
+      "summary": "中國氣象局／中央氣象台官方橙色預警（發佈時間：2026/12/30 11:41 CST）",
+      "url": "https://www.nmc.cn/publish/alarm/44028241600000_20261230114239.html",
+      "source_id": "nmc_china",
+      "source_name": "中國氣象局 NMC 預警",
+      "source_short": "中央氣象台",
+      "group": "official",
+      "language": "ZH",
+      "category": "fire",
+      "region": "廣東 Guangdong",
+      "regions": [
+        "廣東 Guangdong"
+      ],
+      "keywords": [
+        "林火",
+        "森林火险",
+        "广东"
+      ],
+      "severity": "medium",
+      "is_priority": false,
+      "priority_ids": [],
+      "priority_labels": [],
+      "published_at": "2026-12-30T03:41:00+00:00"
+    },
+    {
+      "id": "6ff82447abb55401",
+      "title": "青海省玉树藏族自治州杂多县发布大风橙色预警信号",
+      "summary": "中國氣象局／中央氣象台官方橙色預警（發佈時間：2026/12/30 10:50 CST）",
+      "url": "https://www.nmc.cn/publish/alarm/63272241600000_20261230105000.html",
+      "source_id": "nmc_china",
+      "source_name": "中國氣象局 NMC 預警",
+      "source_short": "中央氣象台",
+      "group": "official",
+      "language": "ZH",
+      "category": "typhoon",
+      "region": "青海 Qinghai",
+      "regions": [
+        "青海 Qinghai"
+      ],
+      "keywords": [
+        "大风",
+        "青海"
+      ],
+      "severity": "medium",
+      "is_priority": false,
+      "priority_ids": [],
+      "priority_labels": [],
+      "published_at": "2026-12-30T02:50:00+00:00"
+    },
+    {
+      "id": "8ce58c932589557a",
+      "title": "青海省玉树藏族自治州曲麻莱县发布大风橙色预警信号",
+      "summary": "中國氣象局／中央氣象台官方橙色預警（發佈時間：2026/12/30 10:40 CST）",
+      "url": "https://www.nmc.cn/publish/alarm/63272641600000_20261230104000.html",
+      "source_id": "nmc_china",
+      "source_name": "中國氣象局 NMC 預警",
+      "source_short": "中央氣象台",
+      "group": "official",
+      "language": "ZH",
+      "category": "typhoon",
+      "region": "青海 Qinghai",
+      "regions": [
+        "青海 Qinghai"
+      ],
+      "keywords": [
+        "大风",
+        "青海"
+      ],
+      "severity": "medium",
+      "is_priority": false,
+      "priority_ids": [],
+      "priority_labels": [],
+      "published_at": "2026-12-30T02:40:00+00:00"
+    },
     {
       "id": "faf39a9b990a8dd7",
       "title": "四川瀘縣4.5級地震",

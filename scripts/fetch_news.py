@@ -89,7 +89,7 @@ def local_name(tag: str) -> str:
 
 def build_source_url(source: dict[str, Any], lookback: str) -> str:
     stype = source["type"]
-    if stype in ("rss", "usgs_atom"):
+    if stype in ("rss", "usgs_atom", "nmc_alarm"):
         return source["url"]
     site = source["site"]
     if stype == "gnews_en":
@@ -209,6 +209,74 @@ def fetch_xml(url: str, timeout: int = 15) -> bytes:
     if data.startswith(b"\xef\xbb\xbf"):
         data = data[3:]
     return data
+
+
+def fetch_nmc_items(source: dict[str, Any], timeout: int = 12) -> list[dict[str, str]]:
+    """Fetch active official Orange/Red alerts from China Meteorological Administration (NMC)."""
+    base_url = source["url"].rstrip("?")
+    max_pages = int(source.get("max_pages", 4))
+    skip_types = [s for s in source.get("skip_types", []) if s]
+    items: list[dict[str, str]] = []
+
+    for page in range(1, max_pages + 1):
+        url = f"{base_url}?pageNo={page}&pageSize=100"
+        req = urllib.request.Request(
+            url,
+            headers={"User-Agent": USER_AGENT, "Accept": "application/json"},
+        )
+        with urllib.request.urlopen(req, timeout=timeout) as resp:
+            payload = json.loads(resp.read().decode("utf-8"))
+        rows = (((payload.get("data") or {}).get("page") or {}).get("list")) or []
+        if not rows:
+            break
+
+        for row in rows:
+            title = (row.get("title") or "").strip()
+            if not title:
+                continue
+            # Skip cancellations / lifts
+            if "解除" in title or "取消" in title:
+                continue
+
+            is_red = "红色" in title or "紅色" in title
+            is_orange = "橙色" in title
+            if not (is_red or is_orange):
+                continue
+
+            # Keep ALL Red alerts; skip routine low-impact Orange alerts (e.g. fog/haze/frost)
+            if is_orange and not is_red and any(st in title for st in skip_types):
+                continue
+
+            issue_raw = (row.get("issuetime") or "").strip()
+            pub_iso = ""
+            if issue_raw:
+                try:
+                    parsed = dt.datetime.strptime(issue_raw, "%Y/%m/%d %H:%M").replace(tzinfo=HKT)
+                    pub_iso = parsed.astimezone(dt.timezone.utc).isoformat()
+                except Exception:
+                    pub_iso = ""
+
+            rel_url = (row.get("url") or "").strip()
+            full_url = (
+                rel_url
+                if rel_url.startswith(("http://", "https://"))
+                else f"https://www.nmc.cn{rel_url}"
+            )
+            level_label = "紅色預警" if is_red else "橙色預警"
+            items.append(
+                {
+                    "title": title,
+                    "link": full_url,
+                    "summary": f"中國氣象局／中央氣象台官方{level_label}（發佈時間：{issue_raw} CST）",
+                    "published_raw": pub_iso,
+                    "publisher": "中國氣象局 NMC",
+                    "severity": "high" if is_red else "medium",
+                    "ext_id": (row.get("alertid") or "").strip(),
+                }
+            )
+        if page < max_pages:
+            time.sleep(0.3)
+    return items
 
 
 def parse_feed_items(xml_bytes: bytes, source_type: str) -> list[dict[str, str]]:
@@ -444,10 +512,13 @@ def main() -> int:
             "checked_at": now.isoformat(),
         }
         try:
-            xml_bytes = fetch_xml(url)
-            if source["type"].startswith("gnews_"):
-                time.sleep(0.6)
-            raw_items = parse_feed_items(xml_bytes, source["type"])
+            if source["type"] == "nmc_alarm":
+                raw_items = fetch_nmc_items(source)
+            else:
+                xml_bytes = fetch_xml(url)
+                if source["type"].startswith("gnews_"):
+                    time.sleep(0.6)
+                raw_items = parse_feed_items(xml_bytes, source["type"])
             status_entry["fetched"] = len(raw_items)
 
             for item in raw_items:
@@ -457,7 +528,14 @@ def main() -> int:
                 pub_dt = parse_date(item["published_raw"]) or now
                 if now - pub_dt > max_age:
                     continue
-                aid = article_id(classified["title"], source["id"], item["link"])
+                # Preserve explicit official severity if provided (e.g. NMC 红色=high / 橙色=medium)
+                if item.get("severity"):
+                    classified["severity"] = item["severity"]
+                aid = (
+                    hashlib.sha1(f"{source['id']}|{item['ext_id']}".encode("utf-8")).hexdigest()[:16]
+                    if item.get("ext_id")
+                    else article_id(classified["title"], source["id"], item["link"])
+                )
                 status_entry["matched"] += 1
                 is_new = aid not in merged
                 record = {

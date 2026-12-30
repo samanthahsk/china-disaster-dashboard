@@ -258,6 +258,21 @@
       "note": "UN / EU Official Alert Feed"
     },
     {
+      "id": "nmc_china",
+      "name": "中國氣象局 NMC 預警",
+      "short": "中央氣象台",
+      "group": "official",
+      "type": "nmc_alarm",
+      "language": "ZH",
+      "url": "https://www.nmc.cn/rest/findAlarm",
+      "need_china_filter": false,
+      "enabled": true,
+      "max_pages": 4,
+      "min_level": "orange",
+      "skip_types": ["大雾", "霾", "霜冻", "空气重污染", "能见度", "大霧", "霜凍"],
+      "note": "Official CMA/NMC API (橙色/紅色預警)"
+    },
+    {
       "id": "usgs_eq",
       "name": "USGS Earthquakes",
       "short": "USGS",
@@ -292,7 +307,8 @@
       "label_en": "Typhoon & Storm",
       "keywords": [
         "typhoon", "super typhoon", "cyclone", "tropical storm", "hurricane", "tornado", "gale",
-        "颱風", "台风", "超強颱風", "超强台风", "熱帶風暴", "热带风暴", "颶風", "飓风", "龍捲風", "龙卷风"
+        "颱風", "台风", "超強颱風", "超强台风", "熱帶風暴", "热带风暴", "颶風", "飓风", "龍捲風", "龙卷风",
+        "大風", "大风", "雷雨大風", "雷雨大风", "強對流", "强对流", "雷暴大風", "雷暴大风"
       ]
     },
     "landslide": {
@@ -300,7 +316,8 @@
       "label_en": "Landslide",
       "keywords": [
         "landslide", "mudslide", "debris flow", "rockslide", "sinkhole", "avalanche",
-        "山泥傾瀉", "山泥倾泻", "山體滑坡", "山体滑坡", "土石流", "泥石流", "地陷", "雪崩", "塌方"
+        "山泥傾瀉", "山泥倾泻", "山體滑坡", "山体滑坡", "土石流", "泥石流", "地陷", "雪崩", "塌方",
+        "地質災害", "地质灾害"
       ]
     },
     "extreme_weather": {
@@ -308,7 +325,8 @@
       "label_en": "Extreme Weather",
       "keywords": [
         "blizzard", "snowstorm", "heavy snow", "ice storm", "freezing rain", "cold wave", "heatwave", "heat wave", "drought", "hailstorm", "sandstorm", "dust storm", "extreme weather", "snowfall",
-        "雪災", "雪灾", "暴雪", "冰災", "冰灾", "凍雨", "冻雨", "寒潮", "熱浪", "热浪", "乾旱", "干旱", "旱災", "旱灾", "冰雹", "沙塵暴", "沙尘暴", "極端天氣", "极端天气"
+        "雪災", "雪灾", "暴雪", "冰災", "冰灾", "凍雨", "冻雨", "寒潮", "熱浪", "热浪", "乾旱", "干旱", "旱災", "旱灾", "冰雹", "沙塵暴", "沙尘暴", "極端天氣", "极端天气",
+        "高溫", "高温", "道路結冰", "道路结冰", "道路冰雪", "低溫", "低温"
       ]
     },
     "fire": {
@@ -316,7 +334,7 @@
       "label_en": "Wildfire",
       "keywords": [
         "wildfire", "forest fire", "bushfire", "mountain fire",
-        "山火", "森林大火", "林火", "野火"
+        "山火", "森林大火", "林火", "野火", "森林火險", "森林火险", "草原火險", "草原火险"
       ]
     },
     "other": {
