@@ -211,6 +211,30 @@ def fetch_xml(url: str, timeout: int = 15) -> bytes:
     return data
 
 
+NON_ARTICLE_PATH_RE = re.compile(
+    r"(/topics?/|/tags?/|/sections?/|/categor(y|ies)/|/collection/|/hub/|/series/)",
+    re.I,
+)
+YEAR_SEGMENT_RE = re.compile(r"/20\d{2}/")
+
+
+def is_non_article_url(url: str) -> bool:
+    """Return True for media topic/tag/section hub pages or bare homepages."""
+    if not url or GNEWS_HOST_RE.match(url):
+        return False
+    parsed = urllib.parse.urlparse(url)
+    host = parsed.netloc.lower()
+    path = parsed.path.lower()
+    if path in ("", "/"):
+        return True
+    if NON_ARTICLE_PATH_RE.search(path):
+        return True
+    # Guardian news/opinion articles always carry a /YYYY/ path segment; topic pages do not.
+    if "theguardian.com" in host and not YEAR_SEGMENT_RE.search(path):
+        return True
+    return False
+
+
 NOISE_BLOCK_RE = re.compile(
     r"<(script|style|noscript|nav|footer|aside|header|svg|form)[^>]*>.*?</\1>",
     re.I | re.S,
@@ -686,6 +710,19 @@ def main() -> int:
         time.sleep(0.5)
     if decode_attempts:
         print(f"Decoded {decoded_count}/{decode_attempts} Google News URL(s) to direct publisher links.")
+
+    # Drop non-article topic/tag/section hub pages (e.g. theguardian.com/world/nepal-tibet-flood-disaster)
+    hub_dropped = 0
+    filtered_final: list[dict[str, Any]] = []
+    for art in final_list:
+        if art.get("group") != "official" and is_non_article_url(art.get("url", "")):
+            hub_dropped += 1
+            print(f"  [DROP HUB] {art['source_short']:8s} | {art['title'][:55]} -> {art['url']}")
+            continue
+        filtered_final.append(art)
+    final_list = filtered_final
+    if hub_dropped:
+        print(f"Dropped {hub_dropped} non-article topic/hub page(s).")
 
     # Enrich generic 'Mainland China' news articles by checking URL slug + article body (once per article)
     max_enrich = int(os.environ.get("MAX_ENRICH_PER_RUN", "25"))

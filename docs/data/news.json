@@ -3,7 +3,7 @@
     "updated_at": "2026-12-30T07:40:41.257975+00:00",
     "updated_hkt": "2026-12-30 15:40 HKT",
     "lookback_window": "180d backfill",
-    "total_articles": 640,
+    "total_articles": 639,
     "priority_articles": 22,
     "new_in_run": 765,
     "sources_total": 19,
@@ -321,31 +321,6 @@
     }
   ],
   "articles": [
-    {
-      "id": "fd2a742e868b94d6",
-      "title": "Nepal-Tibet flood disaster",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8xQk5UdnhvS0NuV3lkNm1WTHJVUVlURnp6ZjVPd1JOamtrYW9SYlZXRUVLSG5jVlBHSzNHQVZ2ZlVDdGg2eFRFRFFWRGM5VWRSdGNZaFBiTVhVQk9TUE5zOGtNNlZBU3N1TXlrNA?oc=5",
-      "source_id": "guardian_china",
-      "source_name": "The Guardian (China)",
-      "source_short": "Guardian",
-      "group": "international",
-      "language": "EN",
-      "category": "flood",
-      "region": "西藏 Tibet",
-      "regions": [
-        "西藏 Tibet"
-      ],
-      "keywords": [
-        "flood",
-        "tibet"
-      ],
-      "severity": "normal",
-      "is_priority": false,
-      "priority_ids": [],
-      "priority_labels": [],
-      "published_at": "2026-12-28T09:56:40+00:00"
-    },
     {
       "id": "faf39a9b990a8dd7",
       "title": "四川瀘縣4.5級地震",
