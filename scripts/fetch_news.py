@@ -105,7 +105,7 @@ def build_source_url(source: dict[str, Any], lookback: str) -> str:
     if stype == "gnews_zh":
         q = (
             f"site:{site} "
-            "(中國 OR 內地 OR 江西 OR 廣州 OR 雲南 OR 貴州 OR 陝西 OR 天津 OR 甘肅 OR 四川 OR 西藏 OR 新疆) "
+            "(中國 OR 內地 OR 江西 OR 廣東 OR 雲南 OR 貴州 OR 陝西 OR 天津 OR 甘肅 OR 四川 OR 西藏 OR 新疆) "
             "(地震 OR 水災 OR 洪水 OR 暴雨 OR 颱風 OR 山泥傾瀉 OR 泥石流 OR 旱災 OR 山火 OR 雪災) "
             f"when:{lookback}"
         )

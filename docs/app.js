@@ -651,7 +651,7 @@
       label = '目前篩選結果';
     } else if (scope === 'priority') {
       items = all.filter((a) => a.is_priority);
-      label = '重點關注地區（江西／廣州／雲南／貴州／陝西／天津）';
+      label = '重點關注地區（江西／廣東／雲南／貴州／陝西／天津）';
     } else if (scope === '24h') {
       items = all.filter((a) => now - new Date(a.published_at).getTime() <= 86400 * 1000);
       label = '過去 24 小時';

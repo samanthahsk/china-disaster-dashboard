@@ -1,12 +1,31 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>中國內地天然災害重點監察（江西、廣州、雲南、貴州、陝西、天津）</title>
+    <title>中國內地天然災害重點監察（江西、廣東、雲南、貴州、陝西、天津）</title>
     <link>https://samanthahsk.github.io/china-disaster-dashboard/</link>
-    <description>每小時自動追蹤香港與國際主要傳媒及官方災害警報中涉及 江西、廣州、雲南、貴州、陝西、天津 的天然災害報導。</description>
+    <description>每小時自動追蹤香港與國際主要傳媒及官方災害警報中涉及 江西、廣東、雲南、貴州、陝西、天津 的天然災害報導。</description>
     <language>zh-HK</language>
-    <lastBuildDate>Wed, 30 Dec 2026 08:59:52 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 09:11:25 +0000</lastBuildDate>
     <atom:link href="https://samanthahsk.github.io/china-disaster-dashboard/data/priority.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[廣東｜HK01｜地震] 西藏7級地震｜深圳機場開綠色通道 首批保暖及食品物資陸續運抵</title>
+      <link>https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60403056/%E8%A5%BF%E8%97%8F7%E7%B4%9A%E5%9C%B0%E9%9C%87-%E6%B7%B1%E5%9C%B3%E6%A9%9F%E5%A0%B4%E9%96%8B%E7%B6%A0%E8%89%B2%E9%80%9A%E9%81%93-%E9%A6%96%E6%89%B9%E4%BF%9D%E6%9A%96%E5%8F%8A%E9%A3%9F%E5%93%81%E7%89%A9%E8%B3%87%E9%99%B8%E7%BA%8C%E9%81%8B%E6%8A%B5</link>
+      <guid isPermaLink="false">36ccf13fef058e08</guid>
+      <pubDate>Fri, 23 Oct 2026 07:00:00 +0000</pubDate>
+      <description>來源：香港01 HK01 ｜ 災種：地震 ｜ 重點地區：廣東</description>
+      <category>地震</category>
+      <category>廣東</category>
+    </item>
+    <item>
+      <title>[廣東｜HK01｜颱風・風暴] 打風？天文台料超強颱風薔琵續增強 歐美預報周末闖中國東南沿岸</title>
+      <link>https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60400840/%E6%89%93%E9%A2%A8-%E5%A4%A9%E6%96%87%E5%8F%B0%E6%96%99%E8%B6%85%E5%BC%B7%E9%A2%B1%E9%A2%A8%E8%96%94%E7%90%B5%E7%BA%8C%E5%A2%9E%E5%BC%B7-%E6%AD%90%E7%BE%8E%E9%A0%90%E5%A0%B1%E5%91%A8%E6%9C%AB%E9%97%96%E4%B8%AD%E5%9C%8B%E6%9D%B1%E5%8D%97%E6%B2%BF%E5%B2%B8</link>
+      <guid isPermaLink="false">da0145cb3324f9e3</guid>
+      <pubDate>Sun, 18 Oct 2026 07:00:00 +0000</pubDate>
+      <description>來源：香港01 HK01 ｜ 災種：颱風・風暴 ｜ 重點地區：廣東
+【打風／香港天文台／HKO／熱帶氣旋／薔琵／移動路徑／重陽節的天氣／明日的天氣／酷熱天氣】天文台上周六（17日）發布題為《超強厄爾尼諾與10月的</description>
+      <category>颱風・風暴</category>
+      <category>廣東</category>
+    </item>
     <item>
       <title>[雲南｜HK01｜地震] 雲南昆明盤龍區4.3級地震 震感強烈民眾急跑至室外避險｜有片</title>
       <link>https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60395446/%E9%9B%B2%E5%8D%97%E6%98%86%E6%98%8E%E7%9B%A4%E9%BE%8D%E5%8D%804-3%E7%B4%9A%E5%9C%B0%E9%9C%87-%E9%9C%87%E6%84%9F%E5%BC%B7%E7%83%88%E6%B0%91%E7%9C%BE%E6%80%A5%E8%B7%91%E8%87%B3%E5%AE%A4%E5%A4%96%E9%81%BF%E9%9A%AA-%E6%9C%89%E7%89%87</link>
@@ -68,16 +87,6 @@
       <pubDate>Tue, 08 Sep 2026 07:00:00 +0000</pubDate>
       <description>來源：RTHK 大中華 ｜ 災種：山泥傾瀉・泥石流 ｜ 重點地區：江西</description>
       <category>山泥傾瀉・泥石流</category>
-      <category>江西</category>
-    </item>
-    <item>
-      <title>[江西｜Guardian｜颱風・風暴] Weather tracker: Typhoon Saudel causes mass evacuations in south-east China</title>
-      <link>https://www.theguardian.com/world/2026/sep/07/typhoon-saudel-mass-evacuations-south-east-china-weather-tracker</link>
-      <guid isPermaLink="false">a1d3165a24155596</guid>
-      <pubDate>Mon, 07 Sep 2026 07:00:00 +0000</pubDate>
-      <description>來源：The Guardian (China) ｜ 災種：颱風・風暴 ｜ 重點地區：江西
-Torrential rain causes widespread damage; while north-west South Africa hit by thunderstorms and central-southern US faces oppressive heat</description>
-      <category>颱風・風暴</category>
       <category>江西</category>
     </item>
     <item>
@@ -144,6 +153,15 @@ Torrential rain causes widespread damage; while north-west South Africa hit by t
       <category>江西</category>
     </item>
     <item>
+      <title>[廣東｜HK01｜颱風・風暴] 颱風「科羅旺」拐彎 新颱風「杜鵑」可能生成 廣東省氣溫將上升</title>
+      <link>https://news.google.com/rss/articles/CBMingNBVV95cUxPNzIzaEtxSnZCa09SS2o4RGZVLVhPcmo1dUxvT1hQOVlaRndvYmppTkFzZWpUYXhPZ0FlbE5KRjc2d0I3UTd6UjlwajRhZXphRUViZnJVQU4xQXF1NkhQU2lWZjAzU3hSdFFTbEFFTFdlbTB0ZHhlN2hNa1Myb3did0ZjTVVsMTRNdGdDOWUzUGhFa0xVVVpFWUpSY1ZYNzN6QmhWeng3WXJjTE9YbC1ISXhnRDBhUmx6OUxkbXFacy1HbWZWS0MtMDJuZ0RjUlFJd2ZFRVg4V1cxanoxVTRVdk9hZ2pHaHRwMmRiY05NUHJCZ01NSGZDbnhYdF9HenFvdFItNDdHblgzdDhoZzR1SWpCaGxoWVFYbmY5cUk0SmtOZ2t1OTBOYmoySVpmTVU3R0gxSU9XNDhwMWRyQ2FuY2FWVGg5Z05xUFlLZFpHcTJmOWU4VHd4UEU1c1QwYXdEeWI1VlpVTVZmSDFnTmY1QktQdU1HSjNjTzM4WktVZVhJYzNLSFZuaUJ5MWhMVHJVSkhKRGpWcVo2WEcwOEE?oc=5</link>
+      <guid isPermaLink="false">ca3a4d379925dc3a</guid>
+      <pubDate>Sat, 05 Sep 2026 07:00:00 +0000</pubDate>
+      <description>來源：香港01 HK01 ｜ 災種：颱風・風暴 ｜ 重點地區：廣東</description>
+      <category>颱風・風暴</category>
+      <category>廣東</category>
+    </item>
+    <item>
       <title>[江西｜HK01｜山泥傾瀉・泥石流] 江西吉安遂川縣高坪鎮發生山泥傾瀉 致1死11失聯｜有片</title>
       <link>https://news.google.com/rss/articles/CBMihANBVV95cUxQZVBjcnk3NXlRLS1kR2o1RDYtWmNrNnpiYmZqTk5oTFFsQ2pSQ1hUQmVmdW5jaE9qVW1RR1kwcGxWdnpKdjJETnB4TFVyNU9zVjFOV3hwZFVqR0lWT1VSbzR6TzdnT01KTHBnUzF3X1BvYXJHcVc3RDhObkgtVnBtNlZBdmRydXNIUmJ2RjFnWjBYbFpzd0laMHNxa0ota3ljYjMwUlJnSXZhMnJCRldKRUF6VUZSODZwWTJOTnU1ZWdRT2ZwUGVCSFpXTXVRNEdqbFI3ZjRuNVBfaGpPSEQ0dFJuWGotSS1lekxCOFM0SW5uSUVEMTYwVmRLSy1OaXVsc2I3U0NPbzg3TE1wUlpjMU9hclpXZXEwMGJYU1NpTFJQTDd2dmRRdGxMNTg2YmlENmJQNWx2Y0ZQRURGTXBKejVEOUNWUUhCRThOcUVoV1k1dDJPNXl0S0hTMEJaM3ctamdhLXRyNGNDU3BjUjlRX3I2Q2w0MkFsMExiaGZNNVphQ3JI?oc=5</link>
       <guid isPermaLink="false">3b5985d24f7ac031</guid>
@@ -180,6 +198,33 @@ Torrential rain causes widespread damage; while north-west South Africa hit by t
       <category>江西</category>
     </item>
     <item>
+      <title>[廣東｜東網｜水災・暴雨] 「沙德爾」復活吹向南海 廣東等多地迎暴雨</title>
+      <link>https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdWlrRDFwaG56QXA3WVQ3dWVGX2FRU1BhT295cVI4TGRtNEx6SDNGS1NST2hEY3VwMVlvUGQwZE5xdXdDVTZTMjU0ZHN3MEh2cWQyRGtfTG0wYlVRNkNrcF9lRzItT3RLS2JEWWdUOWJldmIybmk2dHd3Y0tQbGhrb08xRURWenQ3ZXY0?oc=5</link>
+      <guid isPermaLink="false">9a2be72700aefc8a</guid>
+      <pubDate>Wed, 02 Sep 2026 07:00:00 +0000</pubDate>
+      <description>來源：東網 on.cc ｜ 災種：水災・暴雨 ｜ 重點地區：廣東</description>
+      <category>水災・暴雨</category>
+      <category>廣東</category>
+    </item>
+    <item>
+      <title>[廣東｜HK01｜水災・暴雨] 颱風沙德爾｢復活｣威脅廣東 粵東局部大暴雨 深圳本周陣雨密集</title>
+      <link>https://news.google.com/rss/articles/CBMiswNBVV95cUxQalp2bV8yTDV1Mk0yeWhDeDN2U0R1LUJEYUIxWmlnZ3RyVEo0OENELWZUeW83TXNMVmdGT09QTEVmbmZZbFk2SXNCRnA3bi05MFV0Z0h1Vk10ZHgyQTJ6bnprdzh1eTVIUVBnT2xEN1FYdzNRVEVpYnR3Y1d1X2ZaU1dZQ3dZNmZaRlJjdlQ3dG5rUEQ0djNVR2FxeWw2SGpfZWExVmRmVXJfNU00c0lRQk5tV2h4TWxkTkN2Rnh0UWpDY3BGVUlJdjViOVh6U01zWmk2d1lCV2thbE9pWnB2XzhHYzRVVjV0N1RNYXlMck9EQjNTM19aZzNIOWZIbEZhLVVjdWExNlVoNi1PN0RfcURXaU1yUm1XWGRvaDVWaUctdmhyVll0NWJ6NVNaeHlYTWpKTV94ZWxYamk5LXdKZWxfWDVWS1k1QW81WW1HUlQxblJOTE9sbFJuX1A3WU54bDNrVUtEdGlXZDFSd3RDWnZGeHh5RERZZ3FYOEhRLUtCLVpERkx3SzE1YnNwQkdpZ3U4dkc0eUNvQkYzeXdfSFZEcFRtMG5ENm5lQjNnMjRnNG8?oc=5</link>
+      <guid isPermaLink="false">932b3c0b094ac187</guid>
+      <pubDate>Wed, 02 Sep 2026 07:00:00 +0000</pubDate>
+      <description>來源：香港01 HK01 ｜ 災種：水災・暴雨 ｜ 重點地區：廣東</description>
+      <category>水災・暴雨</category>
+      <category>廣東</category>
+    </item>
+    <item>
+      <title>[廣東｜HK01｜颱風・風暴] 颱風沙德爾｢復活｣ 最早周四汕頭至惠州一帶登陸 深圳有列車停運</title>
+      <link>https://news.google.com/rss/articles/CBMivgNBVV95cUxQeW4zN0Y2bEVWWVgyZHptaVRfVUhiZXRwaVg5UmtCVkRoU0M5UFA4b3FpMGl2b3R5bDlBRGdnNzFGNlZZTFhxdmtkdFgxd3lEVkVrdUI4UV9zM2VlcUNBeHlab3gzcmdXd25CeGx1aDlaVnk3em8tcHRiYzNfSFBxRFBGM2VpWUFuRlJRN0FucTNkRHdTdWpRYVpNWUV1alNnRXNMQUVTRXJianNyd0ZmVU1qVmFqU19nVUFZWXB3Xzh4b2JuM0gxbzZ6T3FpLTMzQkotRnBERlRNV05KOE85TkdaZ1lTcXB0R09weGhnSnY3YW01QUgxVzdMN29TNHZwR1BnS3l3dDg0RXA3cjRGYWs1S3VXWjhQLXZ5UTcyTTlnWWFGODNvckZZbmo3c1h6ZTJoWktsbUp5ZjhsWmtKZGp6c2VIdWszSHZ1VzhTYWtRbGZzNi12OEYtSVdsVkRDTTRvelRwTkJEeGNSTVpjZjJ6bHViWE1UUng0QXR3Y3hpaENXeW9qNlZyUnhNbThxTUU5cWFneUlPbU5rNlZoYkNxS3NlT3B5ZkRoMEYwVS1KZlVVYmt5bTdHc0pUUQ?oc=5</link>
+      <guid isPermaLink="false">df643cdc55a09217</guid>
+      <pubDate>Wed, 02 Sep 2026 07:00:00 +0000</pubDate>
+      <description>來源：香港01 HK01 ｜ 災種：颱風・風暴 ｜ 重點地區：廣東</description>
+      <category>颱風・風暴</category>
+      <category>廣東</category>
+    </item>
+    <item>
       <title>[雲南｜Now｜水災・暴雨] 雲南磨憨暴雨成災 逾兩千名居民須緊急撤離</title>
       <link>https://news.google.com/rss/articles/CBMibEFVX3lxTE1XNzRJLXRHWGJ1RjFpc0Q5ZUhyS29ZemVLMWw5U3hSUUdCWWxPUEdkdW1kZThSY2tNWkI1cXhPNm1ZcDJQbDNmV3p2ckZhbkhoS0JFQzB1NUlUMlZKS296aUFOY0JWNnU0V1d2cA?oc=5</link>
       <guid isPermaLink="false">dd81493909b6d799</guid>
@@ -198,6 +243,150 @@ Torrential rain causes widespread damage; while north-west South Africa hit by t
       <category>雲南</category>
     </item>
     <item>
+      <title>[廣東｜HK01｜颱風・風暴] 北上注意｜受颱風沙德爾降雨影響 深圳鐵路今日12趟列車停運</title>
+      <link>https://news.google.com/rss/articles/CBMipwNBVV95cUxPbHZwZTdKZnZ4R1dOd3p5VXI3RVBMcVV0bWpDd0lQU2d2Vi1tRkJrWkVYYzgyNG9SMzNRdHBzbDVxNlVSUFE3MnhfdTEyNWtHMGNGcHlqMEFYUHY4RUd5eVJhMVhUczdTQmpyLUxpV05Sd3ZUR1M2bHRoajEwLWlNazFTOWlTeDZoU0lvaVlrLW9ndDZKdXF5eFpQd2tlUS1xVmxnZzY1clY4ZFdOUG9Kb2JQREtISEhmTWVXYzV6b3YtczdSTGhLaDh1UVVhMXpwOGhCWk52ZzUyUXhXU1diT2JqQTR3VmptM0F4Y2ZYcGRBTnFzRGIzRVJJSmhKeEhvRm0wUlE3NE01Ri01WnA5LXVfSGpUbEhPMS1sT21TckVOS0xieHU3blpGUGNIZlZ6ZUx4b0tybmZOdXpkZ1QxS0FBUlIwemJERVBNcHVHbFNkVDFjVExHalllZXptUU4xZXdSa3l2VlVvV3JXaWh5NExrTFVXdVlnYkllZWZrRkozTHI4ay0tamJ3VVd2U3FLR3d4bDQ5WnJWR2EwM193cGh0UF94RW8?oc=5</link>
+      <guid isPermaLink="false">3c9dc3ca2b565d38</guid>
+      <pubDate>Sat, 29 Aug 2026 07:00:00 +0000</pubDate>
+      <description>來源：香港01 HK01 ｜ 災種：颱風・風暴 ｜ 重點地區：廣東</description>
+      <category>颱風・風暴</category>
+      <category>廣東</category>
+    </item>
+    <item>
+      <title>[廣東｜HK01｜水災・暴雨] 颱風沙德爾今早二次登陸浙江 廣東受影響周末將迎大暴雨</title>
+      <link>https://news.google.com/rss/articles/CBMiowNBVV95cUxNWDByN1V5ZVRFV1ZlYzdTbHhhMXN6YnFta3pqeFNHVTlTSndYZmgwWEVjZ1o0dmNCX2xwaWNpLW56dmZZTXNMeXQySUcwMnpzbXB1MlM1RTJGSG02WG9yZ0hVeGtOVGd1UWVQcEIwR1hJMGlFbG1mREgtNlhoMmxfWHlkdzMxVExRQ0EzN2poRkRMYzEzbTBVLTJtVG9hYkVSdXBHUGlVakpmbDhBcUViQUI2d2dLZjBvVFl5YzhRME9lS1d3Y1Q3MUxlRDBRQXItZGJ4ajF5NGY0b2lzNHh2MXp0bzlJWXZuUU1La3ZmTTNaSU9ZOUlfRUl0ekhBX0ZfQ2czVm1HYkNSZzJoQkhBaTNtM2gzNUtKVTNaNlJUdUQ5emtEaTNKc3RtaXhIM0N3ZnpSQTNGOTJ5dEw3NlBpSkg5ZWpVUjVnZjc3ektjZ3hHZTgwVW5DaWM4M1BZR1d2RVJ3LV9EZWY0RER2RmNuaTZNY1NXX3FqV3c4cXFuLUJfY3VMcFdOQlpZOC1FTkNfanNidTFxRENsOXJ4emo4cWRubw?oc=5</link>
+      <guid isPermaLink="false">ca9a53e1bb4a05d2</guid>
+      <pubDate>Fri, 28 Aug 2026 07:00:00 +0000</pubDate>
+      <description>來源：香港01 HK01 ｜ 災種：水災・暴雨 ｜ 重點地區：廣東</description>
+      <category>水災・暴雨</category>
+      <category>廣東</category>
+    </item>
+    <item>
+      <title>[廣東｜HK01｜颱風・風暴] 颱風沙德爾料周五在浙閩沿海登陸 深圳部分列車停運</title>
+      <link>https://news.google.com/rss/articles/CBMiiwNBVV95cUxQU2Q4UlUzMjc5N1V2aXZIcEpjSDRyOXZsTWUxUlJHVjRiY1NVVGNLZlZtUlJfUjFIbUZJcDRtWHhzWnBqVEhnVUdxbjJCU21jQ2pPQzNIVi0temdFOVRoZ0FOUjRYODB3NEdsTHlHQnVvNnppS0hxc3ZjS0doUEh6MGd3MjBXRHB4ekNZdjg4eThCODZDNDhOSDZyQ2swYkpXQV9KZFVhV09OeklXLXZvSVRmaGpZMGNVRG84UTRBN3JIbEFtTFgwUndMbEFsUk02RXVKazR6VmNfRWhodHQ3UXNsZjVIdzhzM0x6WXJGQ3d6ZDRPemYzT21jV2RzY0ViZUhldmJ0OGxORlM3Z0hqVG9JVWhNQkRxS0hYVHBNRDQzbi1MUmxvSDlmNS15eUNlU2ZLZEw3MTFnb2dmRGIxNUlOT0psVGF5NnowemwwdUgzdTE4SnJRN2F6VDc1QjRuaFVVTV9hNGRsLVVuZEVmcDZHMm5wd2JwZG9mYnY1Mkx4Zi1yUkVLcFVQUQ?oc=5</link>
+      <guid isPermaLink="false">f5cabe3e6025d069</guid>
+      <pubDate>Thu, 27 Aug 2026 07:00:00 +0000</pubDate>
+      <description>來源：香港01 HK01 ｜ 災種：颱風・風暴 ｜ 重點地區：廣東</description>
+      <category>颱風・風暴</category>
+      <category>廣東</category>
+    </item>
+    <item>
+      <title>[廣東｜HK01｜颱風・風暴] 颱風紫檀今明登陸粵桂沿海 沙德爾逼近浙閩 深圳周末降雨頻密</title>
+      <link>https://news.google.com/rss/articles/CBMivANBVV95cUxPX2gtZU0xR2FPc3VFNGhLaE15OGs5eVBlNF9zOXlYOHh6UDhyUHBIOFRXeldmelY5Y2ZVY21CbzR6MFBlaS11dlRlSUs1Z1p5eFB3b2x6Q0tNeTF4bzREdG9xaXFWYVBrQnA0MC04SmZOci0zNlBLc0Zrc3JlR3Uwc0R6YU42cjZRVXA4eDVoQXlqTmh1Z3dVbC1WUUZUekZQYkFNYUFJU2ZhMEktZ3F2a3Z5VVBjT3Q2UEk4V0VpYndkTkpvaUN2WWFsT3BZWlZKZjF5VUVqWXJoM1A3QjdSQ015OVlyem1FOTE5d194eFdFY1dELW9mT3B2YXg2Z1QwWEREY242NTh3emhDTUhkTXgzYVpUeWthVzVYX0FuWlFxelpTM25uNzNvU3VxWEYxOWdqckJMb1pqdW5jRmpQcmc4TmE0QWFsLWhNalM1MFRPUlVvbUVZbGhCNzdXZXJXT0RlMW5kZ1pNM1BBR1BEeThmSk1ibVY5aWhTNy15T1pkUVl1aDB6QmRQYTMtQWp1d1FKbFVoM0dRdk43TEpfSkwzdEpSUndjbmhmaV9SUjJiSFJzUDlyS3dlR1U?oc=5</link>
+      <guid isPermaLink="false">bc009e653a4b751e</guid>
+      <pubDate>Tue, 25 Aug 2026 07:00:00 +0000</pubDate>
+      <description>來源：香港01 HK01 ｜ 災種：颱風・風暴 ｜ 重點地區：廣東</description>
+      <category>颱風・風暴</category>
+      <category>廣東</category>
+    </item>
+    <item>
+      <title>[廣東｜HK01｜水災・暴雨] 雙颱風來襲！19號颱風｢紫檀｣生成 深圳雷雨頻密下周有大暴雨風險</title>
+      <link>https://news.google.com/rss/articles/CBMitgNBVV95cUxQdFJOdkp1YnBueG5xOU1ab0NoU3hnOE83a0xsLXFxaHNPME1VT25rOGM1UUxEWnZiS3A1OWlySGFQSEYtVXJETTk0WG1iN3VsdWtUYjRSbEVHRDcxcUtvT0xrLWxISnBiOFRhVXRsSGt2cVAzdno0bDBpT3NkSzZaczBOdkVOa3JDUW8zYUU4YWExcVQxaC03T1p2ZUhyOWMyTTU0bWJFSDdTcFR0bXhEa3M0a3VzVi1zdXVoTVdPMGczRFNWTGswLWJlOUY5dUVLTzRXeXJpQWYydTZvbEs2TzdSWERpY1RZbkZLN2pFU3FDaFdKM2k2UHlHR0NpZ3BzRUNSbzZadFBNQmV4cXM0ZkZ2UlBRTXlSN0VNV1d6ZjhGZk5MVG9iaEhGNFVUeEh0cldiemxVSm1rUkhLdU1LVHdyNW5Sc05PYXgyYVdtekJlay0taWgwaW1lT1FVYVEyVGp1dFRjeUgxUWdvLUgwUF85U0x5STBUb0V6RGU3em5ibVVyNm1Da2RydXFxRWNIZHRwZEFuUWs1T3NLZUdDVW56bTJjaDNBTTZJS0pLYU1mT3FHSkE?oc=5</link>
+      <guid isPermaLink="false">43a04dd256e9ca0f</guid>
+      <pubDate>Sun, 23 Aug 2026 07:00:00 +0000</pubDate>
+      <description>來源：香港01 HK01 ｜ 災種：水災・暴雨 ｜ 重點地區：廣東</description>
+      <category>水災・暴雨</category>
+      <category>廣東</category>
+    </item>
+    <item>
+      <title>[廣東｜RTHK｜水災・暴雨] 中央氣象台升級發布暴雨黃色預警 料廣西海南島廣東等地有暴雨</title>
+      <link>https://news.google.com/rss/articles/CBMib0FVX3lxTE1kQUN3Y013RExrLXZMdkVGSFZ4d09laEVweUNzOExlTElQX2dsTEYxNzJuVFJOc1RTU21JVnVjTW1CSFFyOXVobU5DUWNYSUlNNTRRUTNhLV91Vm9FdVpMZF9WcEtoOUp6a0V4SEVLTQ?oc=5</link>
+      <guid isPermaLink="false">70a04e5f4395460b</guid>
+      <pubDate>Sun, 23 Aug 2026 07:00:00 +0000</pubDate>
+      <description>來源：RTHK 大中華 ｜ 災種：水災・暴雨 ｜ 重點地區：廣東</description>
+      <category>水災・暴雨</category>
+      <category>廣東</category>
+    </item>
+    <item>
+      <title>[廣東｜RTHK｜水災・暴雨] 水利部發洪水黃色預警 預計廣西南部及廣東東部和沿海將有暴雨</title>
+      <link>https://news.google.com/rss/articles/CBMib0FVX3lxTE9GVzkyOXdFT0FQc3MzVkI2NUZ4dTVTWXludHBsbEpKOVU1ZG80ZzNzQWVlTDU5QUttbUlRMmxFZGQza0ZJemU5bWJFalVUVkEwQ3ZOejV6MVVJUW1feW5VVWZUYmVNZ3M2cjdsWXloNA?oc=5</link>
+      <guid isPermaLink="false">8fac2bc16a4fc6bd</guid>
+      <pubDate>Thu, 20 Aug 2026 07:00:00 +0000</pubDate>
+      <description>來源：RTHK 大中華 ｜ 災種：水災・暴雨 ｜ 重點地區：廣東</description>
+      <category>水災・暴雨</category>
+      <category>廣東</category>
+    </item>
+    <item>
+      <title>[廣東｜RTHK｜水災・暴雨] 中國氣象局：上月全國雨量偏多 南方暴雨致廣東廣西等地反覆受災</title>
+      <link>https://news.google.com/rss/articles/CBMib0FVX3lxTFAwNzRPeFg0MFFrTDFMTFNNVFNSMEdESHhpSkhMbWRPcG9TM1RfNzZBZ2QyMUdTREVTZWJtUFc4dW9fX3Q3RWp1RDQzbFhjN0JRUkV1ay1LZURzcE84NGxaMjNxTXJCN3llU2dFUDVkWQ?oc=5</link>
+      <guid isPermaLink="false">c2e44c262079cde6</guid>
+      <pubDate>Tue, 04 Aug 2026 07:00:00 +0000</pubDate>
+      <description>來源：RTHK 大中華 ｜ 災種：水災・暴雨 ｜ 重點地區：廣東</description>
+      <category>水災・暴雨</category>
+      <category>廣東</category>
+    </item>
+    <item>
+      <title>[廣東｜RTHK｜颱風・風暴] 廣東新豐江水庫開閘洩洪 應對後續颱風白海豚或帶來的強降雨影響</title>
+      <link>https://news.google.com/rss/articles/CBMib0FVX3lxTE5iWXdpOEpGTDA4NEJuZTJMcGdCUHdUUXVEdzJDdlI5QTlZNEFZZ0tLNzhmb2VBUGl3ZGJhazhZeE9lcXRPN1dNREgyM2JycXAzTkRQZF8xWVA0THVaOFJFSUQweTZnTDlDaFZEd0w0bw?oc=5</link>
+      <guid isPermaLink="false">90b1b9eb7ef9da53</guid>
+      <pubDate>Mon, 03 Aug 2026 07:00:00 +0000</pubDate>
+      <description>來源：RTHK 大中華 ｜ 災種：颱風・風暴 ｜ 重點地區：廣東</description>
+      <category>颱風・風暴</category>
+      <category>廣東</category>
+    </item>
+    <item>
+      <title>[廣東｜星島｜颱風・風暴] 颱風「紅霞」︱深圳蜂群無人機 捕捉登陸全過程︱有片</title>
+      <link>https://news.google.com/rss/articles/CBMi0AJBVV95cUxNOFM5WDB6MTVoMXhuNFA1dWZNaXBWLW1FdHBWU1FSeVc5SXNUeC1maUxMQlNPLVNrb0ZSYVZocm9Jb1A2SzJPVVZUcGFNT2VlRlBSSnVDa0I2R2FVYmVPb0w2WS1ZZUhremlKUVZlcjhTV1lZREg4LUFtNjJUaVdhQjFYMmVKS2JubEdWc0FiTTY4bWNHWXc2ajVSc3RxQ1QwOFRDZWc3eW4zbG5EWW9XUHFxT0VRQVNoOFpkcFN4eG5BTndPNlB5bmdTcFllczJHLVZ1d1NhNE1HMzlZRmQ3QkRDX3RuOWhBa0dMQmNHaUczNnBycHlGSk1oeEdwN2ZFUTF2bmRXTEkzSWlXaEJKamlsX1RUdEJRaWJUOXI3VHVVVTE0WlFOMVBSeDJEamc0YVlHbE93NW8tR0lka1U0ZVh4cFdWb0xHRkdCWlgwaTk?oc=5</link>
+      <guid isPermaLink="false">877cc0a2c3a020a1</guid>
+      <pubDate>Tue, 28 Jul 2026 07:00:00 +0000</pubDate>
+      <description>來源：星島頭條 ｜ 災種：颱風・風暴 ｜ 重點地區：廣東</description>
+      <category>颱風・風暴</category>
+      <category>廣東</category>
+    </item>
+    <item>
+      <title>[廣東｜星島｜颱風・風暴] 颱風紅霞｜廣東累計轉移近90萬人 省應急廳緊急下達5000萬元救災</title>
+      <link>https://news.google.com/rss/articles/CBMilANBVV95cUxNenVLR1lZa1Z3RVpTODl3c2ZfcGFxVEdQWS1aZS1FZ2l1Z0NJM2dXM0d4RXlLYTc2TEYwd1NXOUhLVFhNNUotTVhKSkZyS28xY1dpQ0UzaFFlU3E2WG41RXRmZ2RpOHhRMEw1aGhqQTZkRUNjUjB5YVVSVVZiNjN0ODgzazlrQmZjbXdTNnZsWDNSa3dORnh2ck56VmhOYks5R0lSQWdMNThfZ1g1LXF5cUZmNExzbWF6RkV3UkFWLXA5VDVhbzNaeXFYMkNJSDFnNTcwb1JvaTJzZzFLZFJJVlVFX0ZsT1BqcmN2NFNHWktYUGM5V1Qza3c1MEpRVjFXRHhTVE1pLVREV2FVLWoxNjdVWjhCU3htYlVOTklHdnI2TnV5enZDRXhvdURkN0VsanBmQkg4TEZjLTJ5UW5wclZXWG1rZEdEc2E1X2l6eUVldkVVSG11bWlFRmxVcFE5UGZYdTd0VUl5MURVRHVTVnpxZ1lqVUQ2QnhOZVdHdnJJblBoTmk1MFJaV29ZTDRRMXk1dQ?oc=5</link>
+      <guid isPermaLink="false">a60585a3656b1b0f</guid>
+      <pubDate>Mon, 27 Jul 2026 07:00:00 +0000</pubDate>
+      <description>來源：星島頭條 ｜ 災種：颱風・風暴 ｜ 重點地區：廣東</description>
+      <category>颱風・風暴</category>
+      <category>廣東</category>
+    </item>
+    <item>
+      <title>[廣東｜HK01｜颱風・風暴] 颱風紅霞│廣東全省累計轉移逾71萬人：惠州20.5萬人 深圳4.6萬人</title>
+      <link>https://news.google.com/rss/articles/CBMimgNBVV95cUxQOHZGTE43bWJ1eWUzX0g0X0EzczdfbjFQVXo3elBpWi1ORE16YnZhd3hKSGNGeFpaRWxST01SeV9nWkRyalRHWlhQb25PbU9XYmtKei1nci1KTERBSzFpSXE0TUlYZnpNVHhlR0gyYXRNd3FzY1FjN3Bfeng4dExqeUpkV2ZBVGk0ejBXUXZCUWwtMkFYMzJvdGxOYk9mRm5WMDZORDl0U3dUU3RTUlpYQmQ4ay1JLVFVczIydldjVjNaQmlBWXBPZjQxZGtkWWdCald1XzRPaFRxdW5EQnJrUjNEcDJxbzhLUXQyTFR6WlNzQVQ0XzF0WlF5eHJCaFZNWExUY09oNzlFVGdDOUd2WXVIYlc1YmpTbTVXX3c2T0hCVm9YSk9VREVuQXNucGdwb2Y2RVE4UURFekl0ckQ2T3VnUE1yZmRXSWQtSzVRU2UyeEhiSVQ0dzdLM29Mb3BrYi14S2dONkRlYXBxdC05LWNGaFp2T1dfM090UmJYZXA1T3VpZl9HWURVdURCNkozM1kxLVNwcWdhUQ?oc=5</link>
+      <guid isPermaLink="false">74a34c784ff843df</guid>
+      <pubDate>Sun, 26 Jul 2026 07:00:00 +0000</pubDate>
+      <description>來源：香港01 HK01 ｜ 災種：颱風・風暴 ｜ 重點地區：廣東</description>
+      <category>颱風・風暴</category>
+      <category>廣東</category>
+    </item>
+    <item>
+      <title>[廣東｜HK01｜颱風・風暴] 颱風紅霞已生成 料周六晚珠海至漳浦一帶登陸 廣東升級颱風預警</title>
+      <link>https://news.google.com/rss/articles/CBMiyANBVV95cUxPMVRmWlhEQXdZOW8taU1LclZUVUZVWGJabTFrNExjX1F2RmNialpGOXI5cHI1SmZUanV3V0NBamZBcEN4bkstVnZCUW1DdWt2WlJyUTN2UFV3YmFCNDg1WkFxcDVybzRhOC1fOEtvakdWWlloOXFxNEJQc1QzNlF1ejJqNzgwODBVZVMtQnlGTU92a29qRWtldW4wb1dXdy1GSnp4SF9aMDVnVWJzbUFfNEI3N2tZcDhhelFPQ2c1MXAtOWFVS0xmV2NEV3JBUTVNVTJ1LUdQN1hJY2tXV0c4d2dpeEVXTVkwdGhZU1JEWjFxRkNBQVU3TXV0OE9UNmlIV3hOQ3VwMEhqdnduUDFCQTRZa25nN2xEMW1CNEZ4eGN5S0VoeXN4VE5TQkNjWmFTTi0wVzVZTnNYR20tREpxazZ2ajItNC1HVDd3N1lPUU9pYm9PcW1GQTl2X25sWUNfdnJjem1vRzJrbmhobUtTN2FxWFZNX1AxbXdoY25nNTg5SGRycWJKZlJZNWVnN25UZ3czNmlkanBlWVk2MmtGOVJCRE5kRnR3cFNCLVdWSndKQ3RWbDFGSzN5dVNhYXB0RDhwOHRXZmg?oc=5</link>
+      <guid isPermaLink="false">40871aab98eb87cc</guid>
+      <pubDate>Sat, 25 Jul 2026 07:00:00 +0000</pubDate>
+      <description>來源：香港01 HK01 ｜ 災種：颱風・風暴 ｜ 重點地區：廣東</description>
+      <category>颱風・風暴</category>
+      <category>廣東</category>
+    </item>
+    <item>
+      <title>[廣東｜HK01｜颱風・風暴] 颱風「紅霞」將生成 預計本周末在廣東珠海至福建漳浦沿海登陸</title>
+      <link>https://news.google.com/rss/articles/CBMisgNBVV95cUxPbHNEQ293TnI2T2x3QXhoUm5UQTJEQXIwY0VJYW12ZFRaTHNiNTYyYlBGRU13eGJCVjJma2Y1blhYSUdYd2dCemhEWXU3WXhrdlF0MzNqckgyOTNHbFdHYXhWZjlyRlVaZW0zM3BMcm51dFNoVzdSMDJHRWtlaU5wM1l1UDFSZFNpZkVZcWU3M2k0UTFrWnpIenhoV0pOcVNtTzNZMXk2b3pLNGFLeUg4a2I1TWJLZVlIV1NzWVdUSTRiQzJ5cGd5Sy1KaW04Rlp0ajF0bF9VcVduWjk1Vk1Sdzd5N3B1SUEyVTYxQ3hFRXZCQ3o4amxFbWtQNnNEVlFXanhTeU13UTNSVXdEdXpaZ2dIOGl3X1hFeWhPdGYwcGZfeWg1dk1pdEtKRTBFaDdaaVpXMHJ4TWZxdlVFWndESlRSUE9rTG5CdG9LQzVBR0V5bURXVHloVUFPb09NSW9qX0NqWFhYMG9GMFdEM3o4cGtkVUhUUnlDcjBRTFdFNlFpVUhFUUhnbjExSVBESi00TTZIVW9OVmpjZE10U3BoOUVBVUlIWU5pTjV4U3BoODZPdw?oc=5</link>
+      <guid isPermaLink="false">2c6bd32cb3157423</guid>
+      <pubDate>Sat, 25 Jul 2026 07:00:00 +0000</pubDate>
+      <description>來源：香港01 HK01 ｜ 災種：颱風・風暴 ｜ 重點地區：廣東</description>
+      <category>颱風・風暴</category>
+      <category>廣東</category>
+    </item>
+    <item>
+      <title>[廣東｜RTHK｜水災・暴雨] 國家防總針對廣東和福建啟動防汛防颱風四級應急響應</title>
+      <link>https://news.google.com/rss/articles/CBMib0FVX3lxTE9XMWY0cGs2bnRSY3Bid0Y0dnZRY1IyRDh2STI4dUx2VnViOHhncGdUX1FQMWdrU2Vyd1RMSGtWbEZrY1lVZ1NzaElqU3VzSXJ4VXVDdlBQdWIzRklSUzhmSE9hUzRSMDZ5RTVPc2luSQ?oc=5</link>
+      <guid isPermaLink="false">d7a59ab6dcffcdd7</guid>
+      <pubDate>Fri, 24 Jul 2026 07:00:00 +0000</pubDate>
+      <description>來源：RTHK 大中華 ｜ 災種：水災・暴雨 ｜ 重點地區：廣東</description>
+      <category>水災・暴雨</category>
+      <category>廣東</category>
+    </item>
+    <item>
+      <title>[廣東｜RTHK｜颱風・風暴] 中央氣象台發布颱風橙色預警 料紅霞在廣東珠海至福建漳浦登陸</title>
+      <link>https://news.google.com/rss/articles/CBMib0FVX3lxTE9WS3hzSDUtenZ6bUJrbUt0cnU3dkdJaXpaOXQ5TUtPOU1NNTY4YjZ0aHpXOHpqZzJWWm5rNVE1Umg5cFRCSFNEbVNKQmJRUHUyV0JDX2VpUTRKU0NJRTdoeW84bFFCSXN0Z2p2UzBERQ?oc=5</link>
+      <guid isPermaLink="false">cf7ca75c295f7572</guid>
+      <pubDate>Fri, 24 Jul 2026 07:00:00 +0000</pubDate>
+      <description>來源：RTHK 大中華 ｜ 災種：颱風・風暴 ｜ 重點地區：廣東</description>
+      <category>颱風・風暴</category>
+      <category>廣東</category>
+    </item>
+    <item>
       <title>[雲南｜明報｜地震] 雲南普洱市墨江縣5級地震 居民：明顯震感窗戶晃動 (20:17) - 20260721 - 兩岸</title>
       <link>https://news.google.com/rss/articles/CBMijwNBVV95cUxPNTVuTXlQejBTcktyWjJKeHBrVnhzSW9EQi1tYWlUQUxoZzJQWEtOWnJnd0FDblE1SXR0blhKUWZfcGZDVDhjSmt1MjhzQ0FZTE1aSlZwTDBmeEVRVmNCUTF0ZmtLdktQVjZ1MGJZOVdhLVBDaS1fTExKYndtVjJZNGREb1daUWVNTl9HazlKVEI2Y2dOOFV3QklZUEtyQXRhUU9NV19rWjgxUTJQVk9QNlF1X25jeFRIX0xxRHVsb3JwM2tLdm9zc1NYcXVzS21HV1Z6X3poSjloeXFIWjZURHdGUzFKS21yOXN0aXZjM3dYSVBzMlZMcHdCTDlmdHJWS1BkMnBaajlQczlqYllROVdsMmdGZWg3MHJTb2hVaDMzazVCMVUwUzhnOHVUY2RuRVBSYUlfUDVZWTA2TDNQelNlUXFKcEQzRmNBR3VrVUF2dWtNdzJ1NlZZSkdtUzVnSkhPbk1uYkFPY05Uek9EcldEd21xUEp1MmNzV0RiVVI0NkhFYjlicW01UUx4NFU?oc=5</link>
       <guid isPermaLink="false">8a06a69c2c782fd3</guid>
@@ -207,12 +396,13 @@ Torrential rain causes widespread damage; while north-west South Africa hit by t
       <category>雲南</category>
     </item>
     <item>
-      <title>[雲南｜RTHK｜水災・暴雨] 廣西暴雨引發洪水4人死亡 雲南廣東等水庫搶險人員跨省馳援</title>
+      <title>[廣東/雲南｜RTHK｜水災・暴雨] 廣西暴雨引發洪水4人死亡 雲南廣東等水庫搶險人員跨省馳援</title>
       <link>https://news.google.com/rss/articles/CBMib0FVX3lxTE0tTG5wMjdoRHRPVG9jWng1TDZIaENTbHZIaXloclE4TzduTGRBUXZ1WmlveHpXeFdPd1JFcE9XTmxvSk5fNWozYjRhMERiVk1XbnkwYU43OThXeUNyczMzbTFNaUNDUlJCMWpia0lRMA?oc=5</link>
       <guid isPermaLink="false">793e5f2265e8742d</guid>
       <pubDate>Tue, 07 Jul 2026 07:00:00 +0000</pubDate>
-      <description>來源：RTHK 大中華 ｜ 災種：水災・暴雨 ｜ 重點地區：雲南</description>
+      <description>來源：RTHK 大中華 ｜ 災種：水災・暴雨 ｜ 重點地區：廣東、雲南</description>
       <category>水災・暴雨</category>
+      <category>廣東</category>
       <category>雲南</category>
     </item>
   </channel>

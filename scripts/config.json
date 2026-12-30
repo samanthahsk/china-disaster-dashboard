@@ -10,10 +10,17 @@
       "keywords": ["jiangxi", "nanchang", "ganzhou", "jiujiang", "shangrao", "poyang", "jingdezhen", "江西", "南昌", "贛州", "赣州", "九江", "上饒", "上饶", "鄱陽", "鄱阳", "景德鎮", "景德镇"]
     },
     {
-      "id": "guangzhou",
-      "label": "廣州",
-      "label_en": "Guangzhou",
-      "keywords": ["guangzhou", "canton", "nansha", "panyu", "baiyun", "zengcheng", "conghua", "廣州", "广州", "南沙", "番禺", "白雲", "增城", "從化", "从化"]
+      "id": "guangdong",
+      "label": "廣東",
+      "label_en": "Guangdong",
+      "keywords": [
+        "guangdong", "guangzhou", "canton", "shenzhen", "zhuhai", "shantou", "foshan", "shaoguan",
+        "heyuan", "meizhou", "huizhou", "shanwei", "dongguan", "zhongshan", "jiangmen", "yangjiang",
+        "zhanjiang", "maoming", "zhaoqing", "qingyuan", "chaozhou", "jieyang", "yunfu",
+        "廣東", "广东", "廣州", "广州", "深圳", "珠海", "汕頭", "汕头", "佛山", "韶關", "韶关",
+        "河源", "梅州", "惠州", "汕尾", "東莞", "东莞", "中山", "江門", "江门", "陽江", "阳江",
+        "湛江", "茂名", "肇慶", "肇庆", "清遠", "清远", "潮州", "揭陽", "揭阳", "雲浮", "云浮"
+      ]
     },
     {
       "id": "yunnan",
@@ -373,7 +380,7 @@
     "貴州 Guizhou": ["guizhou", "guiyang", "貴州", "贵州", "貴陽"],
     "陝西 Shaanxi": ["shaanxi", "xi'an", "xian", "陝西", "陕西", "西安"],
     "山西 Shanxi": ["shanxi", "taiyuan", "山西省", "山西運城", "山西太原", "山西大同", "太原"],
-    "廣東 Guangdong": ["guangdong", "guangzhou", "shenzhen", "zhuhai", "meizhou", "zhanjiang", "廣東", "广东", "廣州", "广州", "深圳", "珠海", "梅州", "湛江"],
+    "廣東 Guangdong": ["guangdong", "guangzhou", "shenzhen", "zhuhai", "shantou", "foshan", "shaoguan", "meizhou", "huizhou", "dongguan", "zhongshan", "jiangmen", "yangjiang", "zhanjiang", "maoming", "zhaoqing", "qingyuan", "廣東", "广东", "廣州", "广州", "深圳", "珠海", "汕頭", "汕头", "佛山", "韶關", "韶关", "梅州", "惠州", "東莞", "东莞", "中山", "江門", "江门", "陽江", "阳江", "湛江", "茂名", "肇慶", "肇庆", "清遠", "清远", "潮州", "揭陽", "揭阳"],
     "廣西 Guangxi": ["guangxi", "nanning", "guilin", "廣西", "广西", "南寧", "桂林"],
     "湖南 Hunan": ["hunan", "changsha", "yueyang", "湖南", "長沙", "岳陽"],
     "湖北 Hubei": ["hubei", "wuhan", "湖北", "武漢"],

@@ -8,7 +8,7 @@
 - **官方災害警報（交叉核對）**：聯合國／歐盟 **GDACS**、美國地質調查所 **USGS M4.5+ Earthquakes**
 
 ## 主要功能
-- **重點關注地區置頂追蹤**：預設重點標記 **江西、廣州、雲南、貴州、陝西、天津**（含主要下轄城市中英繁簡詞彙），可一鍵篩選個別或全部重點地區；每日 Email 日報亦會自動將重點報導排到最頂
+- **重點關注地區置頂追蹤**：預設重點標記 **江西、廣東、雲南、貴州、陝西、天津**（含主要下轄城市中英繁簡詞彙），可一鍵篩選個別或全部重點地區；每日 Email 日報亦會自動將重點報導排到最頂
 - **自動每小時更新**（`.github/workflows/monitor.yml` 於每小時 `:15` UTC 執行）
 - **自動解碼原文直連網址**：透過純 Python 標準庫自動將 Google News RSS 轉址連結還原為 CNN／AP／Reuters／Now／東網／AM730 等媒體原文 URL（每篇文章只解碼一次，失敗時自動保留原連結不中斷）
 - **自動讀取內文識別省份**：若外國傳媒標題只寫「China／中國內地」，會自動讀 URL slug 及內文（`<meta description>` 與正文前段）識別具體省份（如甘肅、寧夏）並補回重點地區標記（每篇只讀一次）
@@ -17,7 +17,7 @@
 - **一鍵匯出 CSV**：UTF-8 with BOM，Excel / Microsoft Lists 直接打開唔會亂碼
 - **一鍵產生日報摘要**：選擇目前篩選 / 過去 24 小時 / 過去 7 日 / 已標記 ★，直接貼入 Outlook / Teams
 - **來源健康狀態面板**：一目了然邊個傳媒 RSS 正常、抓回同命中幾多則
-- **零密碼即時通知（GitHub Issue Email）**：每次每小時掃描一偵測到 **江西／廣州／雲南／貴州／陝西／天津** 有新報導（72 小時內），會自動用內建 `GITHUB_TOKEN` 開一張 **GitHub Issue** 並 `@mention` Repo 擁有者，GitHub 會自動即時寄 Email 通知（以 `scripts/alert_state.json` 去重，唔會重複寄）
+- **零密碼即時通知（GitHub Issue Email）**：每次每小時掃描一偵測到 **江西／廣東／雲南／貴州／陝西／天津** 有新報導（72 小時內），會自動用內建 `GITHUB_TOKEN` 開一張 **GitHub Issue** 並 `@mention` Repo 擁有者，GitHub 會自動即時寄 Email 通知（以 `scripts/alert_state.json` 去重，唔會重複寄）
 - **重點省份專屬 RSS 訂閱（`docs/data/priority.xml`）**：零密碼，直接貼入 Outlook「RSS 訂閱」或任何 RSS 閱讀器：`https://samanthahsk.github.io/china-disaster-dashboard/data/priority.xml`
 - **可選：每日 09:00 HKT 自動寄 Email 日報**（如需改用 SMTP 寄信才需設定 Secrets）
 

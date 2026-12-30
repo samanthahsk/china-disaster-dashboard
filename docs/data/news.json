@@ -4,7 +4,7 @@
     "updated_hkt": "2026-12-30 16:59 HKT",
     "lookback_window": "7d",
     "total_articles": 662,
-    "priority_articles": 23,
+    "priority_articles": 44,
     "new_in_run": 23,
     "sources_total": 19,
     "sources_ok": 19
@@ -16,9 +16,9 @@
       "label_en": "Jiangxi"
     },
     {
-      "id": "guangzhou",
-      "label": "廣州",
-      "label_en": "Guangzhou"
+      "id": "guangdong",
+      "label": "廣東",
+      "label_en": "Guangdong"
     },
     {
       "id": "yunnan",
@@ -4175,9 +4175,13 @@
         "深圳"
       ],
       "severity": "normal",
-      "is_priority": false,
-      "priority_ids": [],
-      "priority_labels": [],
+      "is_priority": true,
+      "priority_ids": [
+        "guangdong"
+      ],
+      "priority_labels": [
+        "廣東"
+      ],
       "published_at": "2026-10-23T07:00:00+00:00"
     },
     {
@@ -5207,9 +5211,13 @@
         "廣東"
       ],
       "severity": "normal",
-      "is_priority": false,
-      "priority_ids": [],
-      "priority_labels": [],
+      "is_priority": true,
+      "priority_ids": [
+        "guangdong"
+      ],
+      "priority_labels": [
+        "廣東"
+      ],
       "published_at": "2026-10-18T07:00:00+00:00",
       "region_checked": true
     },
@@ -6190,13 +6198,9 @@
         "zhejiang"
       ],
       "severity": "normal",
-      "is_priority": true,
-      "priority_ids": [
-        "jiangxi"
-      ],
-      "priority_labels": [
-        "江西"
-      ],
+      "is_priority": false,
+      "priority_ids": [],
+      "priority_labels": [],
       "published_at": "2026-09-07T07:00:00+00:00",
       "region_checked": true
     },
@@ -7149,9 +7153,13 @@
         "廣東"
       ],
       "severity": "normal",
-      "is_priority": false,
-      "priority_ids": [],
-      "priority_labels": [],
+      "is_priority": true,
+      "priority_ids": [
+        "guangdong"
+      ],
+      "priority_labels": [
+        "廣東"
+      ],
       "published_at": "2026-09-05T07:00:00+00:00"
     },
     {
@@ -8282,9 +8290,13 @@
         "廣東"
       ],
       "severity": "normal",
-      "is_priority": false,
-      "priority_ids": [],
-      "priority_labels": [],
+      "is_priority": true,
+      "priority_ids": [
+        "guangdong"
+      ],
+      "priority_labels": [
+        "廣東"
+      ],
       "published_at": "2026-09-02T07:00:00+00:00"
     },
     {
@@ -8334,9 +8346,13 @@
         "深圳"
       ],
       "severity": "normal",
-      "is_priority": false,
-      "priority_ids": [],
-      "priority_labels": [],
+      "is_priority": true,
+      "priority_ids": [
+        "guangdong"
+      ],
+      "priority_labels": [
+        "廣東"
+      ],
       "published_at": "2026-09-02T07:00:00+00:00"
     },
     {
@@ -8359,9 +8375,13 @@
         "深圳"
       ],
       "severity": "normal",
-      "is_priority": false,
-      "priority_ids": [],
-      "priority_labels": [],
+      "is_priority": true,
+      "priority_ids": [
+        "guangdong"
+      ],
+      "priority_labels": [
+        "廣東"
+      ],
       "published_at": "2026-09-02T07:00:00+00:00"
     },
     {
@@ -9624,9 +9644,13 @@
         "深圳"
       ],
       "severity": "normal",
-      "is_priority": false,
-      "priority_ids": [],
-      "priority_labels": [],
+      "is_priority": true,
+      "priority_ids": [
+        "guangdong"
+      ],
+      "priority_labels": [
+        "廣東"
+      ],
       "published_at": "2026-08-29T07:00:00+00:00"
     },
     {
@@ -10309,9 +10333,13 @@
         "浙江"
       ],
       "severity": "normal",
-      "is_priority": false,
-      "priority_ids": [],
-      "priority_labels": [],
+      "is_priority": true,
+      "priority_ids": [
+        "guangdong"
+      ],
+      "priority_labels": [
+        "廣東"
+      ],
       "published_at": "2026-08-28T07:00:00+00:00"
     },
     {
@@ -11069,9 +11097,13 @@
         "深圳"
       ],
       "severity": "normal",
-      "is_priority": false,
-      "priority_ids": [],
-      "priority_labels": [],
+      "is_priority": true,
+      "priority_ids": [
+        "guangdong"
+      ],
+      "priority_labels": [
+        "廣東"
+      ],
       "published_at": "2026-08-27T07:00:00+00:00"
     },
     {
@@ -12349,9 +12381,13 @@
         "深圳"
       ],
       "severity": "normal",
-      "is_priority": false,
-      "priority_ids": [],
-      "priority_labels": [],
+      "is_priority": true,
+      "priority_ids": [
+        "guangdong"
+      ],
+      "priority_labels": [
+        "廣東"
+      ],
       "published_at": "2026-08-25T07:00:00+00:00"
     },
     {
@@ -12654,9 +12690,13 @@
         "深圳"
       ],
       "severity": "normal",
-      "is_priority": false,
-      "priority_ids": [],
-      "priority_labels": [],
+      "is_priority": true,
+      "priority_ids": [
+        "guangdong"
+      ],
+      "priority_labels": [
+        "廣東"
+      ],
       "published_at": "2026-08-23T07:00:00+00:00"
     },
     {
@@ -12708,9 +12748,13 @@
         "海南"
       ],
       "severity": "normal",
-      "is_priority": false,
-      "priority_ids": [],
-      "priority_labels": [],
+      "is_priority": true,
+      "priority_ids": [
+        "guangdong"
+      ],
+      "priority_labels": [
+        "廣東"
+      ],
       "published_at": "2026-08-23T07:00:00+00:00"
     },
     {
@@ -12837,9 +12881,13 @@
         "廣西"
       ],
       "severity": "normal",
-      "is_priority": false,
-      "priority_ids": [],
-      "priority_labels": [],
+      "is_priority": true,
+      "priority_ids": [
+        "guangdong"
+      ],
+      "priority_labels": [
+        "廣東"
+      ],
       "published_at": "2026-08-20T07:00:00+00:00"
     },
     {
@@ -14255,9 +14303,13 @@
         "廣西"
       ],
       "severity": "normal",
-      "is_priority": false,
-      "priority_ids": [],
-      "priority_labels": [],
+      "is_priority": true,
+      "priority_ids": [
+        "guangdong"
+      ],
+      "priority_labels": [
+        "廣東"
+      ],
       "published_at": "2026-08-04T07:00:00+00:00"
     },
     {
@@ -14305,9 +14357,13 @@
         "廣東"
       ],
       "severity": "normal",
-      "is_priority": false,
-      "priority_ids": [],
-      "priority_labels": [],
+      "is_priority": true,
+      "priority_ids": [
+        "guangdong"
+      ],
+      "priority_labels": [
+        "廣東"
+      ],
       "published_at": "2026-08-03T07:00:00+00:00"
     },
     {
@@ -14660,9 +14716,13 @@
         "深圳"
       ],
       "severity": "normal",
-      "is_priority": false,
-      "priority_ids": [],
-      "priority_labels": [],
+      "is_priority": true,
+      "priority_ids": [
+        "guangdong"
+      ],
+      "priority_labels": [
+        "廣東"
+      ],
       "published_at": "2026-07-28T07:00:00+00:00"
     },
     {
@@ -14789,9 +14849,13 @@
         "廣東"
       ],
       "severity": "normal",
-      "is_priority": false,
-      "priority_ids": [],
-      "priority_labels": [],
+      "is_priority": true,
+      "priority_ids": [
+        "guangdong"
+      ],
+      "priority_labels": [
+        "廣東"
+      ],
       "published_at": "2026-07-27T07:00:00+00:00"
     },
     {
@@ -14944,9 +15008,13 @@
         "深圳"
       ],
       "severity": "normal",
-      "is_priority": false,
-      "priority_ids": [],
-      "priority_labels": [],
+      "is_priority": true,
+      "priority_ids": [
+        "guangdong"
+      ],
+      "priority_labels": [
+        "廣東"
+      ],
       "published_at": "2026-07-26T07:00:00+00:00"
     },
     {
@@ -15073,9 +15141,13 @@
         "珠海"
       ],
       "severity": "normal",
-      "is_priority": false,
-      "priority_ids": [],
-      "priority_labels": [],
+      "is_priority": true,
+      "priority_ids": [
+        "guangdong"
+      ],
+      "priority_labels": [
+        "廣東"
+      ],
       "published_at": "2026-07-25T07:00:00+00:00"
     },
     {
@@ -15101,9 +15173,13 @@
         "福建"
       ],
       "severity": "normal",
-      "is_priority": false,
-      "priority_ids": [],
-      "priority_labels": [],
+      "is_priority": true,
+      "priority_ids": [
+        "guangdong"
+      ],
+      "priority_labels": [
+        "廣東"
+      ],
       "published_at": "2026-07-25T07:00:00+00:00"
     },
     {
@@ -15129,9 +15205,13 @@
         "福建"
       ],
       "severity": "normal",
-      "is_priority": false,
-      "priority_ids": [],
-      "priority_labels": [],
+      "is_priority": true,
+      "priority_ids": [
+        "guangdong"
+      ],
+      "priority_labels": [
+        "廣東"
+      ],
       "published_at": "2026-07-24T07:00:00+00:00"
     },
     {
@@ -15157,9 +15237,13 @@
         "福建"
       ],
       "severity": "normal",
-      "is_priority": false,
-      "priority_ids": [],
-      "priority_labels": [],
+      "is_priority": true,
+      "priority_ids": [
+        "guangdong"
+      ],
+      "priority_labels": [
+        "廣東"
+      ],
       "published_at": "2026-07-24T07:00:00+00:00"
     },
     {
@@ -16982,9 +17066,11 @@
       "severity": "normal",
       "is_priority": true,
       "priority_ids": [
+        "guangdong",
         "yunnan"
       ],
       "priority_labels": [
+        "廣東",
         "雲南"
       ],
       "published_at": "2026-07-07T07:00:00+00:00"
