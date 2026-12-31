@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updated_at": "2026-12-31T19:52:55.299765+00:00",
-    "updated_hkt": "2027-01-01 03:52 HKT",
+    "updated_at": "2026-12-31T20:51:20.189264+00:00",
+    "updated_hkt": "2027-01-01 04:51 HKT",
     "lookback_window": "7d",
     "total_articles": 666,
     "priority_articles": 42,
@@ -83,7 +83,7 @@
       "fetched": 17,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-31T19:52:55.299765+00:00"
+      "checked_at": "2026-12-31T20:51:20.189264+00:00"
     },
     {
       "id": "bbc_zh",
@@ -96,7 +96,7 @@
       "fetched": 38,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-31T19:52:55.299765+00:00"
+      "checked_at": "2026-12-31T20:51:20.189264+00:00"
     },
     {
       "id": "guardian_china",
@@ -109,7 +109,7 @@
       "fetched": 20,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-31T19:52:55.299765+00:00"
+      "checked_at": "2026-12-31T20:51:20.189264+00:00"
     },
     {
       "id": "cnn",
@@ -122,7 +122,7 @@
       "fetched": 100,
       "matched": 14,
       "error": "",
-      "checked_at": "2026-12-31T19:52:55.299765+00:00"
+      "checked_at": "2026-12-31T20:51:20.189264+00:00"
     },
     {
       "id": "ap",
@@ -135,7 +135,7 @@
       "fetched": 100,
       "matched": 24,
       "error": "",
-      "checked_at": "2026-12-31T19:52:55.299765+00:00"
+      "checked_at": "2026-12-31T20:51:20.189264+00:00"
     },
     {
       "id": "reuters",
@@ -148,7 +148,7 @@
       "fetched": 100,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-31T19:52:55.299765+00:00"
+      "checked_at": "2026-12-31T20:51:20.189264+00:00"
     },
     {
       "id": "aljazeera",
@@ -161,7 +161,7 @@
       "fetched": 100,
       "matched": 29,
       "error": "",
-      "checked_at": "2026-12-31T19:52:55.299765+00:00"
+      "checked_at": "2026-12-31T20:51:20.189264+00:00"
     },
     {
       "id": "bbc_search",
@@ -174,7 +174,7 @@
       "fetched": 100,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-31T19:52:55.299765+00:00"
+      "checked_at": "2026-12-31T20:51:20.189264+00:00"
     },
     {
       "id": "scmp_china",
@@ -187,7 +187,7 @@
       "fetched": 50,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-31T19:52:55.299765+00:00"
+      "checked_at": "2026-12-31T20:51:20.189264+00:00"
     },
     {
       "id": "rthk_zh",
@@ -200,7 +200,7 @@
       "fetched": 20,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-31T19:52:55.299765+00:00"
+      "checked_at": "2026-12-31T20:51:20.189264+00:00"
     },
     {
       "id": "rthk_en",
@@ -213,7 +213,7 @@
       "fetched": 20,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-31T19:52:55.299765+00:00"
+      "checked_at": "2026-12-31T20:51:20.189264+00:00"
     },
     {
       "id": "mingpao",
@@ -226,7 +226,7 @@
       "fetched": 100,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-31T19:52:55.299765+00:00"
+      "checked_at": "2026-12-31T20:51:20.189264+00:00"
     },
     {
       "id": "hk01",
@@ -239,7 +239,7 @@
       "fetched": 100,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-31T19:52:55.299765+00:00"
+      "checked_at": "2026-12-31T20:51:20.189264+00:00"
     },
     {
       "id": "now_news",
@@ -249,10 +249,10 @@
       "language": "ZH",
       "note": "Google News RSS",
       "status": "ok",
-      "fetched": 30,
+      "fetched": 31,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-31T19:52:55.299765+00:00"
+      "checked_at": "2026-12-31T20:51:20.189264+00:00"
     },
     {
       "id": "stheadline",
@@ -265,7 +265,7 @@
       "fetched": 100,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-31T19:52:55.299765+00:00"
+      "checked_at": "2026-12-31T20:51:20.189264+00:00"
     },
     {
       "id": "oncc",
@@ -278,7 +278,7 @@
       "fetched": 100,
       "matched": 1,
       "error": "",
-      "checked_at": "2026-12-31T19:52:55.299765+00:00"
+      "checked_at": "2026-12-31T20:51:20.189264+00:00"
     },
     {
       "id": "am730",
@@ -291,7 +291,7 @@
       "fetched": 70,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-31T19:52:55.299765+00:00"
+      "checked_at": "2026-12-31T20:51:20.189264+00:00"
     },
     {
       "id": "gdacs",
@@ -301,10 +301,10 @@
       "language": "EN",
       "note": "UN / EU Official Alert Feed",
       "status": "ok",
-      "fetched": 126,
+      "fetched": 131,
       "matched": 2,
       "error": "",
-      "checked_at": "2026-12-31T19:52:55.299765+00:00"
+      "checked_at": "2026-12-31T20:51:20.189264+00:00"
     },
     {
       "id": "usgs_eq",
@@ -317,7 +317,7 @@
       "fetched": 450,
       "matched": 6,
       "error": "",
-      "checked_at": "2026-12-31T19:52:55.299765+00:00"
+      "checked_at": "2026-12-31T20:51:20.189264+00:00"
     }
   ],
   "articles": [
