@@ -1,13 +1,13 @@
 {
   "meta": {
-    "updated_at": "2026-12-31T06:01:42.291636+00:00",
-    "updated_hkt": "2026-12-31 14:01 HKT",
+    "updated_at": "2026-12-31T07:25:42.239970+00:00",
+    "updated_hkt": "2026-12-31 15:25 HKT",
     "lookback_window": "7d",
-    "total_articles": 665,
+    "total_articles": 664,
     "priority_articles": 44,
     "new_in_run": 0,
     "sources_total": 19,
-    "sources_ok": 16
+    "sources_ok": 19
   },
   "priority_regions": [
     {
@@ -83,7 +83,7 @@
       "fetched": 17,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-31T06:01:42.291636+00:00"
+      "checked_at": "2026-12-31T07:25:42.239970+00:00"
     },
     {
       "id": "bbc_zh",
@@ -96,7 +96,7 @@
       "fetched": 38,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-31T06:01:42.291636+00:00"
+      "checked_at": "2026-12-31T07:25:42.239970+00:00"
     },
     {
       "id": "guardian_china",
@@ -109,7 +109,7 @@
       "fetched": 20,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-31T06:01:42.291636+00:00"
+      "checked_at": "2026-12-31T07:25:42.239970+00:00"
     },
     {
       "id": "cnn",
@@ -118,11 +118,11 @@
       "group": "international",
       "language": "EN",
       "note": "Google News RSS",
-      "status": "error",
-      "fetched": 0,
-      "matched": 0,
-      "error": "HTTP Error 429: Too Many Requests",
-      "checked_at": "2026-12-31T06:01:42.291636+00:00"
+      "status": "ok",
+      "fetched": 100,
+      "matched": 11,
+      "error": "",
+      "checked_at": "2026-12-31T07:25:42.239970+00:00"
     },
     {
       "id": "ap",
@@ -131,11 +131,11 @@
       "group": "international",
       "language": "EN",
       "note": "Google News RSS",
-      "status": "error",
-      "fetched": 0,
-      "matched": 0,
-      "error": "HTTP Error 429: Too Many Requests",
-      "checked_at": "2026-12-31T06:01:42.291636+00:00"
+      "status": "ok",
+      "fetched": 100,
+      "matched": 23,
+      "error": "",
+      "checked_at": "2026-12-31T07:25:42.239970+00:00"
     },
     {
       "id": "reuters",
@@ -148,7 +148,7 @@
       "fetched": 100,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-31T06:01:42.291636+00:00"
+      "checked_at": "2026-12-31T07:25:42.239970+00:00"
     },
     {
       "id": "aljazeera",
@@ -157,11 +157,11 @@
       "group": "international",
       "language": "EN",
       "note": "Google News RSS",
-      "status": "error",
-      "fetched": 0,
-      "matched": 0,
-      "error": "HTTP Error 429: Too Many Requests",
-      "checked_at": "2026-12-31T06:01:42.291636+00:00"
+      "status": "ok",
+      "fetched": 100,
+      "matched": 29,
+      "error": "",
+      "checked_at": "2026-12-31T07:25:42.239970+00:00"
     },
     {
       "id": "bbc_search",
@@ -174,7 +174,7 @@
       "fetched": 100,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-31T06:01:42.291636+00:00"
+      "checked_at": "2026-12-31T07:25:42.239970+00:00"
     },
     {
       "id": "scmp_china",
@@ -187,7 +187,7 @@
       "fetched": 50,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-31T06:01:42.291636+00:00"
+      "checked_at": "2026-12-31T07:25:42.239970+00:00"
     },
     {
       "id": "rthk_zh",
@@ -200,7 +200,7 @@
       "fetched": 20,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-31T06:01:42.291636+00:00"
+      "checked_at": "2026-12-31T07:25:42.239970+00:00"
     },
     {
       "id": "rthk_en",
@@ -213,7 +213,7 @@
       "fetched": 20,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-31T06:01:42.291636+00:00"
+      "checked_at": "2026-12-31T07:25:42.239970+00:00"
     },
     {
       "id": "mingpao",
@@ -226,7 +226,7 @@
       "fetched": 100,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-31T06:01:42.291636+00:00"
+      "checked_at": "2026-12-31T07:25:42.239970+00:00"
     },
     {
       "id": "hk01",
@@ -239,7 +239,7 @@
       "fetched": 100,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-31T06:01:42.291636+00:00"
+      "checked_at": "2026-12-31T07:25:42.239970+00:00"
     },
     {
       "id": "now_news",
@@ -252,7 +252,7 @@
       "fetched": 29,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-31T06:01:42.291636+00:00"
+      "checked_at": "2026-12-31T07:25:42.239970+00:00"
     },
     {
       "id": "stheadline",
@@ -262,10 +262,10 @@
       "language": "ZH",
       "note": "Google News RSS",
       "status": "ok",
-      "fetched": 94,
+      "fetched": 100,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-31T06:01:42.291636+00:00"
+      "checked_at": "2026-12-31T07:25:42.239970+00:00"
     },
     {
       "id": "oncc",
@@ -278,7 +278,7 @@
       "fetched": 100,
       "matched": 3,
       "error": "",
-      "checked_at": "2026-12-31T06:01:42.291636+00:00"
+      "checked_at": "2026-12-31T07:25:42.239970+00:00"
     },
     {
       "id": "am730",
@@ -288,10 +288,10 @@
       "language": "ZH",
       "note": "Google News RSS",
       "status": "ok",
-      "fetched": 73,
+      "fetched": 74,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-31T06:01:42.291636+00:00"
+      "checked_at": "2026-12-31T07:25:42.239970+00:00"
     },
     {
       "id": "gdacs",
@@ -304,7 +304,7 @@
       "fetched": 117,
       "matched": 2,
       "error": "",
-      "checked_at": "2026-12-31T06:01:42.291636+00:00"
+      "checked_at": "2026-12-31T07:25:42.239970+00:00"
     },
     {
       "id": "usgs_eq",
@@ -314,10 +314,10 @@
       "language": "EN",
       "note": "Official USGS M4.5+ Feed",
       "status": "ok",
-      "fetched": 461,
+      "fetched": 462,
       "matched": 6,
       "error": "",
-      "checked_at": "2026-12-31T06:01:42.291636+00:00"
+      "checked_at": "2026-12-31T07:25:42.239970+00:00"
     }
   ],
   "articles": [
@@ -17680,33 +17680,6 @@
       "priority_ids": [],
       "priority_labels": [],
       "published_at": "2026-07-03T07:00:00+00:00",
-      "region_checked": true
-    },
-    {
-      "id": "574e6a8cfd47e8f1",
-      "title": "Earthquake jolts southwest China",
-      "summary": "",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/6/29/earthquake-jolts-southwest-china",
-      "source_id": "aljazeera",
-      "source_name": "Al Jazeera",
-      "source_short": "AJ",
-      "group": "international",
-      "language": "EN",
-      "category": "earthquake",
-      "region": "中國內地 Mainland China",
-      "regions": [
-        "中國內地 Mainland China"
-      ],
-      "keywords": [
-        "earthquake",
-        "china",
-        "southwest china"
-      ],
-      "severity": "normal",
-      "is_priority": false,
-      "priority_ids": [],
-      "priority_labels": [],
-      "published_at": "2026-06-29T07:00:00+00:00",
       "region_checked": true
     }
   ]
