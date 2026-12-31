@@ -1,13 +1,13 @@
 {
   "meta": {
-    "updated_at": "2026-12-31T01:12:27.002673+00:00",
-    "updated_hkt": "2026-12-31 09:12 HKT",
+    "updated_at": "2026-12-31T02:11:51.354016+00:00",
+    "updated_hkt": "2026-12-31 10:11 HKT",
     "lookback_window": "7d",
     "total_articles": 665,
     "priority_articles": 44,
-    "new_in_run": 1,
+    "new_in_run": 0,
     "sources_total": 19,
-    "sources_ok": 19
+    "sources_ok": 17
   },
   "priority_regions": [
     {
@@ -83,7 +83,7 @@
       "fetched": 17,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-31T01:12:27.002673+00:00"
+      "checked_at": "2026-12-31T02:11:51.354016+00:00"
     },
     {
       "id": "bbc_zh",
@@ -96,7 +96,7 @@
       "fetched": 38,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-31T01:12:27.002673+00:00"
+      "checked_at": "2026-12-31T02:11:51.354016+00:00"
     },
     {
       "id": "guardian_china",
@@ -109,7 +109,7 @@
       "fetched": 20,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-31T01:12:27.002673+00:00"
+      "checked_at": "2026-12-31T02:11:51.354016+00:00"
     },
     {
       "id": "cnn",
@@ -122,7 +122,7 @@
       "fetched": 100,
       "matched": 13,
       "error": "",
-      "checked_at": "2026-12-31T01:12:27.002673+00:00"
+      "checked_at": "2026-12-31T02:11:51.354016+00:00"
     },
     {
       "id": "ap",
@@ -133,9 +133,9 @@
       "note": "Google News RSS",
       "status": "ok",
       "fetched": 100,
-      "matched": 24,
+      "matched": 25,
       "error": "",
-      "checked_at": "2026-12-31T01:12:27.002673+00:00"
+      "checked_at": "2026-12-31T02:11:51.354016+00:00"
     },
     {
       "id": "reuters",
@@ -148,7 +148,7 @@
       "fetched": 100,
       "matched": 9,
       "error": "",
-      "checked_at": "2026-12-31T01:12:27.002673+00:00"
+      "checked_at": "2026-12-31T02:11:51.354016+00:00"
     },
     {
       "id": "aljazeera",
@@ -161,7 +161,7 @@
       "fetched": 100,
       "matched": 29,
       "error": "",
-      "checked_at": "2026-12-31T01:12:27.002673+00:00"
+      "checked_at": "2026-12-31T02:11:51.354016+00:00"
     },
     {
       "id": "bbc_search",
@@ -174,7 +174,7 @@
       "fetched": 100,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-31T01:12:27.002673+00:00"
+      "checked_at": "2026-12-31T02:11:51.354016+00:00"
     },
     {
       "id": "scmp_china",
@@ -187,7 +187,7 @@
       "fetched": 50,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-31T01:12:27.002673+00:00"
+      "checked_at": "2026-12-31T02:11:51.354016+00:00"
     },
     {
       "id": "rthk_zh",
@@ -200,7 +200,7 @@
       "fetched": 20,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-31T01:12:27.002673+00:00"
+      "checked_at": "2026-12-31T02:11:51.354016+00:00"
     },
     {
       "id": "rthk_en",
@@ -213,7 +213,7 @@
       "fetched": 20,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-31T01:12:27.002673+00:00"
+      "checked_at": "2026-12-31T02:11:51.354016+00:00"
     },
     {
       "id": "mingpao",
@@ -226,7 +226,7 @@
       "fetched": 100,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-31T01:12:27.002673+00:00"
+      "checked_at": "2026-12-31T02:11:51.354016+00:00"
     },
     {
       "id": "hk01",
@@ -235,11 +235,11 @@
       "group": "hk",
       "language": "ZH",
       "note": "Google News RSS",
-      "status": "ok",
-      "fetched": 100,
+      "status": "error",
+      "fetched": 0,
       "matched": 0,
-      "error": "",
-      "checked_at": "2026-12-31T01:12:27.002673+00:00"
+      "error": "HTTP Error 429: Too Many Requests",
+      "checked_at": "2026-12-31T02:11:51.354016+00:00"
     },
     {
       "id": "now_news",
@@ -248,11 +248,11 @@
       "group": "hk",
       "language": "ZH",
       "note": "Google News RSS",
-      "status": "ok",
-      "fetched": 31,
+      "status": "error",
+      "fetched": 0,
       "matched": 0,
-      "error": "",
-      "checked_at": "2026-12-31T01:12:27.002673+00:00"
+      "error": "HTTP Error 429: Too Many Requests",
+      "checked_at": "2026-12-31T02:11:51.354016+00:00"
     },
     {
       "id": "stheadline",
@@ -265,7 +265,7 @@
       "fetched": 93,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-31T01:12:27.002673+00:00"
+      "checked_at": "2026-12-31T02:11:51.354016+00:00"
     },
     {
       "id": "oncc",
@@ -278,7 +278,7 @@
       "fetched": 100,
       "matched": 3,
       "error": "",
-      "checked_at": "2026-12-31T01:12:27.002673+00:00"
+      "checked_at": "2026-12-31T02:11:51.354016+00:00"
     },
     {
       "id": "am730",
@@ -288,10 +288,10 @@
       "language": "ZH",
       "note": "Google News RSS",
       "status": "ok",
-      "fetched": 76,
+      "fetched": 77,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-31T01:12:27.002673+00:00"
+      "checked_at": "2026-12-31T02:11:51.354016+00:00"
     },
     {
       "id": "gdacs",
@@ -304,7 +304,7 @@
       "fetched": 115,
       "matched": 2,
       "error": "",
-      "checked_at": "2026-12-31T01:12:27.002673+00:00"
+      "checked_at": "2026-12-31T02:11:51.354016+00:00"
     },
     {
       "id": "usgs_eq",
@@ -314,10 +314,10 @@
       "language": "EN",
       "note": "Official USGS M4.5+ Feed",
       "status": "ok",
-      "fetched": 459,
+      "fetched": 458,
       "matched": 6,
       "error": "",
-      "checked_at": "2026-12-31T01:12:27.002673+00:00"
+      "checked_at": "2026-12-31T02:11:51.354016+00:00"
     }
   ],
   "articles": [
