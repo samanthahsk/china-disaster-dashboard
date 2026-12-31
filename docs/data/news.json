@@ -1,11 +1,11 @@
 {
   "meta": {
-    "updated_at": "2026-12-31T07:25:42.239970+00:00",
-    "updated_hkt": "2026-12-31 15:25 HKT",
+    "updated_at": "2026-12-31T08:59:07.187072+00:00",
+    "updated_hkt": "2026-12-31 16:59 HKT",
     "lookback_window": "7d",
-    "total_articles": 664,
-    "priority_articles": 44,
-    "new_in_run": 0,
+    "total_articles": 665,
+    "priority_articles": 45,
+    "new_in_run": 1,
     "sources_total": 19,
     "sources_ok": 19
   },
@@ -83,7 +83,7 @@
       "fetched": 17,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-31T07:25:42.239970+00:00"
+      "checked_at": "2026-12-31T08:59:07.187072+00:00"
     },
     {
       "id": "bbc_zh",
@@ -96,7 +96,7 @@
       "fetched": 38,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-31T07:25:42.239970+00:00"
+      "checked_at": "2026-12-31T08:59:07.187072+00:00"
     },
     {
       "id": "guardian_china",
@@ -109,7 +109,7 @@
       "fetched": 20,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-31T07:25:42.239970+00:00"
+      "checked_at": "2026-12-31T08:59:07.187072+00:00"
     },
     {
       "id": "cnn",
@@ -120,9 +120,9 @@
       "note": "Google News RSS",
       "status": "ok",
       "fetched": 100,
-      "matched": 11,
+      "matched": 14,
       "error": "",
-      "checked_at": "2026-12-31T07:25:42.239970+00:00"
+      "checked_at": "2026-12-31T08:59:07.187072+00:00"
     },
     {
       "id": "ap",
@@ -135,7 +135,7 @@
       "fetched": 100,
       "matched": 23,
       "error": "",
-      "checked_at": "2026-12-31T07:25:42.239970+00:00"
+      "checked_at": "2026-12-31T08:59:07.187072+00:00"
     },
     {
       "id": "reuters",
@@ -148,7 +148,7 @@
       "fetched": 100,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-31T07:25:42.239970+00:00"
+      "checked_at": "2026-12-31T08:59:07.187072+00:00"
     },
     {
       "id": "aljazeera",
@@ -161,7 +161,7 @@
       "fetched": 100,
       "matched": 29,
       "error": "",
-      "checked_at": "2026-12-31T07:25:42.239970+00:00"
+      "checked_at": "2026-12-31T08:59:07.187072+00:00"
     },
     {
       "id": "bbc_search",
@@ -174,7 +174,7 @@
       "fetched": 100,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-31T07:25:42.239970+00:00"
+      "checked_at": "2026-12-31T08:59:07.187072+00:00"
     },
     {
       "id": "scmp_china",
@@ -187,7 +187,7 @@
       "fetched": 50,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-31T07:25:42.239970+00:00"
+      "checked_at": "2026-12-31T08:59:07.187072+00:00"
     },
     {
       "id": "rthk_zh",
@@ -200,7 +200,7 @@
       "fetched": 20,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-31T07:25:42.239970+00:00"
+      "checked_at": "2026-12-31T08:59:07.187072+00:00"
     },
     {
       "id": "rthk_en",
@@ -213,7 +213,7 @@
       "fetched": 20,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-31T07:25:42.239970+00:00"
+      "checked_at": "2026-12-31T08:59:07.187072+00:00"
     },
     {
       "id": "mingpao",
@@ -226,7 +226,7 @@
       "fetched": 100,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-31T07:25:42.239970+00:00"
+      "checked_at": "2026-12-31T08:59:07.187072+00:00"
     },
     {
       "id": "hk01",
@@ -239,7 +239,7 @@
       "fetched": 100,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-31T07:25:42.239970+00:00"
+      "checked_at": "2026-12-31T08:59:07.187072+00:00"
     },
     {
       "id": "now_news",
@@ -249,10 +249,10 @@
       "language": "ZH",
       "note": "Google News RSS",
       "status": "ok",
-      "fetched": 29,
+      "fetched": 30,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-31T07:25:42.239970+00:00"
+      "checked_at": "2026-12-31T08:59:07.187072+00:00"
     },
     {
       "id": "stheadline",
@@ -263,9 +263,9 @@
       "note": "Google News RSS",
       "status": "ok",
       "fetched": 100,
-      "matched": 0,
+      "matched": 1,
       "error": "",
-      "checked_at": "2026-12-31T07:25:42.239970+00:00"
+      "checked_at": "2026-12-31T08:59:07.187072+00:00"
     },
     {
       "id": "oncc",
@@ -278,7 +278,7 @@
       "fetched": 100,
       "matched": 3,
       "error": "",
-      "checked_at": "2026-12-31T07:25:42.239970+00:00"
+      "checked_at": "2026-12-31T08:59:07.187072+00:00"
     },
     {
       "id": "am730",
@@ -288,10 +288,10 @@
       "language": "ZH",
       "note": "Google News RSS",
       "status": "ok",
-      "fetched": 74,
+      "fetched": 72,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-31T07:25:42.239970+00:00"
+      "checked_at": "2026-12-31T08:59:07.187072+00:00"
     },
     {
       "id": "gdacs",
@@ -301,10 +301,10 @@
       "language": "EN",
       "note": "UN / EU Official Alert Feed",
       "status": "ok",
-      "fetched": 117,
+      "fetched": 120,
       "matched": 2,
       "error": "",
-      "checked_at": "2026-12-31T07:25:42.239970+00:00"
+      "checked_at": "2026-12-31T08:59:07.187072+00:00"
     },
     {
       "id": "usgs_eq",
@@ -314,10 +314,10 @@
       "language": "EN",
       "note": "Official USGS M4.5+ Feed",
       "status": "ok",
-      "fetched": 462,
+      "fetched": 461,
       "matched": 6,
       "error": "",
-      "checked_at": "2026-12-31T07:25:42.239970+00:00"
+      "checked_at": "2026-12-31T08:59:07.187072+00:00"
     }
   ],
   "articles": [
@@ -422,6 +422,36 @@
       "priority_ids": [],
       "priority_labels": [],
       "published_at": "2026-12-26T09:18:16+00:00"
+    },
+    {
+      "id": "677b798ce89c67a7",
+      "title": "深圳體感7.8℃｜寒潮今抵粵明晨最凍 廣東山區低見-6℃",
+      "summary": "",
+      "url": "https://www.stheadline.com/realtime-china/3652024/%E6%B7%B1%E5%9C%B3%E9%AB%94%E6%84%9F78%E5%AF%92%E6%BD%AE%E4%BB%8A%E6%8A%B5%E7%B2%B5%E6%98%8E%E6%99%A8%E6%9C%80%E5%87%8D-%E5%BB%A3%E6%9D%B1%E5%B1%B1%E5%8D%80%E4%BD%8E%E8%A6%8B-6",
+      "source_id": "stheadline",
+      "source_name": "星島頭條",
+      "source_short": "星島",
+      "group": "hk",
+      "language": "ZH",
+      "category": "extreme_weather",
+      "region": "廣東 Guangdong",
+      "regions": [
+        "廣東 Guangdong"
+      ],
+      "keywords": [
+        "寒潮",
+        "廣東",
+        "深圳"
+      ],
+      "severity": "normal",
+      "is_priority": true,
+      "priority_ids": [
+        "guangdong"
+      ],
+      "priority_labels": [
+        "廣東"
+      ],
+      "published_at": "2026-12-26T02:30:00+00:00"
     },
     {
       "id": "163bad98724a676f",
