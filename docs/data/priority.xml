@@ -5,7 +5,7 @@
     <link>https://samanthahsk.github.io/china-disaster-dashboard/</link>
     <description>每小時自動追蹤香港與國際主要傳媒及官方災害警報中涉及 江西、廣東、雲南、貴州、陝西、天津 的天然災害報導。</description>
     <language>zh-HK</language>
-    <lastBuildDate>Thu, 31 Dec 2026 13:07:49 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 14:09:10 +0000</lastBuildDate>
     <atom:link href="https://samanthahsk.github.io/china-disaster-dashboard/data/priority.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>[廣東｜星島｜極端天氣・旱雪] 深圳體感7.8℃｜寒潮今抵粵明晨最凍 廣東山區低見-6℃</title>
@@ -313,6 +313,16 @@
       <description>來源：RTHK 大中華 ｜ 災種：水災・暴雨 ｜ 重點地區：廣東</description>
       <category>水災・暴雨</category>
       <category>廣東</category>
+    </item>
+    <item>
+      <title>[江西｜AJ｜颱風・風暴] One million evacuated as Typhoon Dolphin pummels east China: What we know | Weather News</title>
+      <link>https://www.aljazeera.com/news/2026/8/10/one-million-evacuated-as-typhoon-dolphin-pummels-east-china-what-we-know</link>
+      <guid isPermaLink="false">517172ee34a90890</guid>
+      <pubDate>Mon, 10 Aug 2026 07:00:00 +0000</pubDate>
+      <description>來源：Al Jazeera ｜ 災種：颱風・風暴 ｜ 重點地區：江西
+Hundreds of flights have been grounded in China due to weather conditions caused by Dolphin.</description>
+      <category>颱風・風暴</category>
+      <category>江西</category>
     </item>
     <item>
       <title>[廣東｜RTHK｜水災・暴雨] 中國氣象局：上月全國雨量偏多 南方暴雨致廣東廣西等地反覆受災</title>
