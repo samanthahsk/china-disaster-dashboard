@@ -1,11 +1,11 @@
 {
   "meta": {
-    "updated_at": "2026-12-31T15:57:43.869334+00:00",
-    "updated_hkt": "2026-12-31 23:57 HKT",
+    "updated_at": "2026-12-31T16:58:59.545374+00:00",
+    "updated_hkt": "2027-01-01 00:58 HKT",
     "lookback_window": "7d",
-    "total_articles": 665,
+    "total_articles": 666,
     "priority_articles": 42,
-    "new_in_run": 0,
+    "new_in_run": 1,
     "sources_total": 19,
     "sources_ok": 19
   },
@@ -83,7 +83,7 @@
       "fetched": 17,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-31T15:57:43.869334+00:00"
+      "checked_at": "2026-12-31T16:58:59.545374+00:00"
     },
     {
       "id": "bbc_zh",
@@ -96,7 +96,7 @@
       "fetched": 38,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-31T15:57:43.869334+00:00"
+      "checked_at": "2026-12-31T16:58:59.545374+00:00"
     },
     {
       "id": "guardian_china",
@@ -109,7 +109,7 @@
       "fetched": 20,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-31T15:57:43.869334+00:00"
+      "checked_at": "2026-12-31T16:58:59.545374+00:00"
     },
     {
       "id": "cnn",
@@ -122,7 +122,7 @@
       "fetched": 100,
       "matched": 13,
       "error": "",
-      "checked_at": "2026-12-31T15:57:43.869334+00:00"
+      "checked_at": "2026-12-31T16:58:59.545374+00:00"
     },
     {
       "id": "ap",
@@ -133,9 +133,9 @@
       "note": "Google News RSS",
       "status": "ok",
       "fetched": 100,
-      "matched": 24,
+      "matched": 25,
       "error": "",
-      "checked_at": "2026-12-31T15:57:43.869334+00:00"
+      "checked_at": "2026-12-31T16:58:59.545374+00:00"
     },
     {
       "id": "reuters",
@@ -148,7 +148,7 @@
       "fetched": 100,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-31T15:57:43.869334+00:00"
+      "checked_at": "2026-12-31T16:58:59.545374+00:00"
     },
     {
       "id": "aljazeera",
@@ -159,9 +159,9 @@
       "note": "Google News RSS",
       "status": "ok",
       "fetched": 100,
-      "matched": 29,
+      "matched": 30,
       "error": "",
-      "checked_at": "2026-12-31T15:57:43.869334+00:00"
+      "checked_at": "2026-12-31T16:58:59.545374+00:00"
     },
     {
       "id": "bbc_search",
@@ -174,7 +174,7 @@
       "fetched": 100,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-31T15:57:43.869334+00:00"
+      "checked_at": "2026-12-31T16:58:59.545374+00:00"
     },
     {
       "id": "scmp_china",
@@ -187,7 +187,7 @@
       "fetched": 50,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-31T15:57:43.869334+00:00"
+      "checked_at": "2026-12-31T16:58:59.545374+00:00"
     },
     {
       "id": "rthk_zh",
@@ -200,7 +200,7 @@
       "fetched": 20,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-31T15:57:43.869334+00:00"
+      "checked_at": "2026-12-31T16:58:59.545374+00:00"
     },
     {
       "id": "rthk_en",
@@ -213,7 +213,7 @@
       "fetched": 20,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-31T15:57:43.869334+00:00"
+      "checked_at": "2026-12-31T16:58:59.545374+00:00"
     },
     {
       "id": "mingpao",
@@ -226,7 +226,7 @@
       "fetched": 100,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-31T15:57:43.869334+00:00"
+      "checked_at": "2026-12-31T16:58:59.545374+00:00"
     },
     {
       "id": "hk01",
@@ -239,7 +239,7 @@
       "fetched": 100,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-31T15:57:43.869334+00:00"
+      "checked_at": "2026-12-31T16:58:59.545374+00:00"
     },
     {
       "id": "now_news",
@@ -252,7 +252,7 @@
       "fetched": 30,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-31T15:57:43.869334+00:00"
+      "checked_at": "2026-12-31T16:58:59.545374+00:00"
     },
     {
       "id": "stheadline",
@@ -265,7 +265,7 @@
       "fetched": 100,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-31T15:57:43.869334+00:00"
+      "checked_at": "2026-12-31T16:58:59.545374+00:00"
     },
     {
       "id": "oncc",
@@ -276,9 +276,9 @@
       "note": "Google News RSS",
       "status": "ok",
       "fetched": 100,
-      "matched": 2,
+      "matched": 1,
       "error": "",
-      "checked_at": "2026-12-31T15:57:43.869334+00:00"
+      "checked_at": "2026-12-31T16:58:59.545374+00:00"
     },
     {
       "id": "am730",
@@ -288,10 +288,10 @@
       "language": "ZH",
       "note": "Google News RSS",
       "status": "ok",
-      "fetched": 71,
+      "fetched": 70,
       "matched": 0,
       "error": "",
-      "checked_at": "2026-12-31T15:57:43.869334+00:00"
+      "checked_at": "2026-12-31T16:58:59.545374+00:00"
     },
     {
       "id": "gdacs",
@@ -304,7 +304,7 @@
       "fetched": 122,
       "matched": 2,
       "error": "",
-      "checked_at": "2026-12-31T15:57:43.869334+00:00"
+      "checked_at": "2026-12-31T16:58:59.545374+00:00"
     },
     {
       "id": "usgs_eq",
@@ -314,10 +314,10 @@
       "language": "EN",
       "note": "Official USGS M4.5+ Feed",
       "status": "ok",
-      "fetched": 454,
+      "fetched": 452,
       "matched": 6,
       "error": "",
-      "checked_at": "2026-12-31T15:57:43.869334+00:00"
+      "checked_at": "2026-12-31T16:58:59.545374+00:00"
     }
   ],
   "articles": [
@@ -16135,6 +16135,33 @@
       "priority_ids": [],
       "priority_labels": [],
       "published_at": "2026-07-13T07:00:00+00:00"
+    },
+    {
+      "id": "2303544bf3b9d336",
+      "title": "Typhoon Bavi pummels China’s eastern coast",
+      "summary": "Dramatic video captured the moment waves caused by Typhoon Bavi slammed into a house in China’s Zhejiang province.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/7/13/typhoon-bavi-pummels-chinas-eastern-coast",
+      "source_id": "aljazeera",
+      "source_name": "Al Jazeera",
+      "source_short": "AJ",
+      "group": "international",
+      "language": "EN",
+      "category": "typhoon",
+      "region": "浙江 Zhejiang",
+      "regions": [
+        "浙江 Zhejiang"
+      ],
+      "keywords": [
+        "typhoon",
+        "china",
+        "zhejiang"
+      ],
+      "severity": "normal",
+      "is_priority": false,
+      "priority_ids": [],
+      "priority_labels": [],
+      "published_at": "2026-07-13T07:00:00+00:00",
+      "region_checked": true
     },
     {
       "id": "c83f7cadb90d3c0b",
