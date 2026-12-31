@@ -5,7 +5,7 @@
     <link>https://samanthahsk.github.io/china-disaster-dashboard/</link>
     <description>每小時自動追蹤香港與國際主要傳媒及官方災害警報中涉及 江西、廣東、雲南、貴州、陝西、天津 的天然災害報導。</description>
     <language>zh-HK</language>
-    <lastBuildDate>Thu, 31 Dec 2026 15:00:52 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 15:03:46 +0000</lastBuildDate>
     <atom:link href="https://samanthahsk.github.io/china-disaster-dashboard/data/priority.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>[廣東｜星島｜極端天氣・旱雪] 深圳體感7.8℃｜寒潮今抵粵明晨最凍 廣東山區低見-6℃</title>
@@ -14,15 +14,6 @@
       <pubDate>Sat, 26 Dec 2026 02:30:00 +0000</pubDate>
       <description>來源：星島頭條 ｜ 災種：極端天氣・旱雪 ｜ 重點地區：廣東</description>
       <category>極端天氣・旱雪</category>
-      <category>廣東</category>
-    </item>
-    <item>
-      <title>[廣東｜HK01｜地震] 西藏7級地震｜深圳機場開綠色通道 首批保暖及食品物資陸續運抵</title>
-      <link>https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60403056/%E8%A5%BF%E8%97%8F7%E7%B4%9A%E5%9C%B0%E9%9C%87-%E6%B7%B1%E5%9C%B3%E6%A9%9F%E5%A0%B4%E9%96%8B%E7%B6%A0%E8%89%B2%E9%80%9A%E9%81%93-%E9%A6%96%E6%89%B9%E4%BF%9D%E6%9A%96%E5%8F%8A%E9%A3%9F%E5%93%81%E7%89%A9%E8%B3%87%E9%99%B8%E7%BA%8C%E9%81%8B%E6%8A%B5</link>
-      <guid isPermaLink="false">36ccf13fef058e08</guid>
-      <pubDate>Fri, 23 Oct 2026 07:00:00 +0000</pubDate>
-      <description>來源：香港01 HK01 ｜ 災種：地震 ｜ 重點地區：廣東</description>
-      <category>地震</category>
       <category>廣東</category>
     </item>
     <item>
@@ -52,15 +43,6 @@
       <description>來源：星島頭條 ｜ 災種：地震 ｜ 重點地區：雲南</description>
       <category>地震</category>
       <category>雲南</category>
-    </item>
-    <item>
-      <title>[陝西｜星島｜山泥傾瀉・泥石流] 豬堅強2.0｜陝西泥石流埋36天 瘦40KG戰勝死神求生記︱有片</title>
-      <link>https://www.stheadline.com/realtime-china/3613815/%E8%B1%AC%E5%A0%85%E5%BC%B720%E9%99%9D%E8%A5%BF%E6%B3%A5%E7%9F%B3%E6%B5%81%E5%9F%8B36%E5%A4%A9-%E7%98%A640KG%E6%88%B0%E5%8B%9D%E6%AD%BB%E7%A5%9E%E6%B1%82%E7%94%9F%E8%A8%98%E6%9C%89%E7%89%87</link>
-      <guid isPermaLink="false">9101356abbeb0127</guid>
-      <pubDate>Fri, 11 Sep 2026 07:00:00 +0000</pubDate>
-      <description>來源：星島頭條 ｜ 災種：山泥傾瀉・泥石流 ｜ 重點地區：陝西</description>
-      <category>山泥傾瀉・泥石流</category>
-      <category>陝西</category>
     </item>
     <item>
       <title>[江西｜HK01｜山泥傾瀉・泥石流] 江西遂川縣泥石流災害13人遇難 官方轉移逾18000人</title>
@@ -315,16 +297,6 @@
       <category>廣東</category>
     </item>
     <item>
-      <title>[江西｜AJ｜颱風・風暴] One million evacuated as Typhoon Dolphin pummels east China: What we know | Weather News</title>
-      <link>https://www.aljazeera.com/news/2026/8/10/one-million-evacuated-as-typhoon-dolphin-pummels-east-china-what-we-know</link>
-      <guid isPermaLink="false">517172ee34a90890</guid>
-      <pubDate>Mon, 10 Aug 2026 07:00:00 +0000</pubDate>
-      <description>來源：Al Jazeera ｜ 災種：颱風・風暴 ｜ 重點地區：江西
-Hundreds of flights have been grounded in China due to weather conditions caused by Dolphin.</description>
-      <category>颱風・風暴</category>
-      <category>江西</category>
-    </item>
-    <item>
       <title>[廣東｜RTHK｜水災・暴雨] 中國氣象局：上月全國雨量偏多 南方暴雨致廣東廣西等地反覆受災</title>
       <link>https://news.rthk.hk/rthk/ch/component/k2/1864927-20260804.htm</link>
       <guid isPermaLink="false">c2e44c262079cde6</guid>
@@ -412,16 +384,6 @@ Hundreds of flights have been grounded in China due to weather conditions caused
       <pubDate>Tue, 21 Jul 2026 07:00:00 +0000</pubDate>
       <description>來源：明報 Ming Pao ｜ 災種：地震 ｜ 重點地區：雲南</description>
       <category>地震</category>
-      <category>雲南</category>
-    </item>
-    <item>
-      <title>[廣東/雲南｜RTHK｜水災・暴雨] 廣西暴雨引發洪水4人死亡 雲南廣東等水庫搶險人員跨省馳援</title>
-      <link>https://news.rthk.hk/rthk/ch/component/k2/1861372-20260707.htm</link>
-      <guid isPermaLink="false">793e5f2265e8742d</guid>
-      <pubDate>Tue, 07 Jul 2026 07:00:00 +0000</pubDate>
-      <description>來源：RTHK 大中華 ｜ 災種：水災・暴雨 ｜ 重點地區：廣東、雲南</description>
-      <category>水災・暴雨</category>
-      <category>廣東</category>
       <category>雲南</category>
     </item>
   </channel>

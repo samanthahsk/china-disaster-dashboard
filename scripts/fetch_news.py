@@ -310,8 +310,8 @@ def enrich_region_from_article(art: dict[str, Any], cfg: dict[str, Any], timeout
             except Exception:
                 pass
 
-    meta_low = meta_desc.lower().replace("喜馬拉雅山西", "").replace("喜马拉雅山西", "")
-    body_safe = body_text.lower().replace("喜馬拉雅山西", "").replace("喜马拉雅山西", "")
+    meta_low = sanitize_region_text(meta_desc)
+    body_safe = sanitize_region_text(body_text)
     lead_low = body_safe[:1800]
     rest_low = body_safe[1800:]
 
@@ -361,23 +361,19 @@ def enrich_region_from_article(art: dict[str, Any], cfg: dict[str, Any], timeout
             kws.append(kw)
     art["keywords"] = kws[:6]
 
-    # Re-evaluate priority focus regions using slug + meta + lead text (high confidence only)
-    priority_text = " ".join([
-        art.get("title", "").lower(),
-        slug_low,
-        meta_low,
-        lead_low,
-    ])
+    # Re-evaluate priority focus regions only among the chosen disaster regions
+    chosen_region_labels = {c[1] for c in chosen}
     priority_ids: list[str] = []
     priority_labels: list[str] = []
     for pr in cfg.get("priority_regions", []):
-        if any(kw_matches(kw, priority_text) for kw in pr["keywords"]):
+        pr_label = pr["label"]
+        pr_en = pr.get("label_en", "")
+        if any(pr_label in rl or (pr_en and pr_en.lower() in rl.lower()) for rl in chosen_region_labels):
             priority_ids.append(pr["id"])
-            priority_labels.append(pr["label"])
-    if priority_ids:
-        art["is_priority"] = True
-        art["priority_ids"] = priority_ids
-        art["priority_labels"] = priority_labels
+            priority_labels.append(pr_label)
+    art["is_priority"] = len(priority_ids) > 0
+    art["priority_ids"] = priority_ids
+    art["priority_labels"] = priority_labels
     return True
 
 
@@ -447,12 +443,81 @@ def parse_feed_items(xml_bytes: bytes, source_type: str) -> list[dict[str, str]]
 
 CJK_RE = re.compile(r"[\u4e00-\u9fff]")
 
+NON_PLACE_PHRASES = (
+    "喜馬拉雅山西",
+    "喜马拉雅山西",
+    "考上海關",
+    "考上海关",
+)
+
+CLAUSE_PUNCT_RE = re.compile(r"[｜︱│|；;。！？!?]+")
+AID_ORIGIN_ZH_RE = re.compile(
+    r"(馳援|驰援|跨省支援|跨省馳援|跨省|搶險人員|抢险人员|"
+    r"救援隊|救援队|醫療隊|医疗队|消防隊|消防队|突擊隊|突击队|志願隊|志愿队|"
+    r"綠色通道|绿色通道|愛心物資|爱心物资|物資.*運抵|物资.*运抵|運抵|运抵|"
+    r"捐款|捐贈|捐赠|籌款|筹款|募捐|募資|支援災區|支援灾区|"
+    r"發往|发往|送往|飛往|飞往|奔赴|趕赴|赶赴|派出|派員|派员|增援)"
+)
+AID_ORIGIN_EN_RE = re.compile(
+    r"\b(?:sends?|sent|sending|dispatches?|dispatched|airlifts?|donates?|donated)\s+"
+    r"(?:aid|relief|supplies|rescuers|teams?|money|funds?)\b|"
+    r"\b(?:relief supplies|rescue team|rescuers)\s+from\b",
+    re.I,
+)
+
+
+def sanitize_region_text(text: str) -> str:
+    cleaned = text.lower()
+    for phrase in NON_PLACE_PHRASES:
+        cleaned = cleaned.replace(phrase.lower(), "")
+    return cleaned
+
 
 def kw_matches(kw: str, text: str) -> bool:
     kw_low = kw.lower()
     if CJK_RE.search(kw_low):
         return kw_low in text
     return re.search(rf"(?<![a-z0-9]){re.escape(kw_low)}(?![a-z0-9])", text) is not None
+
+
+def kw_first_pos(kw: str, text: str) -> int:
+    kw_low = kw.lower()
+    if CJK_RE.search(kw_low):
+        return text.find(kw_low)
+    m = re.search(rf"(?<![a-z0-9]){re.escape(kw_low)}(?![a-z0-9])", text)
+    return m.start() if m else -1
+
+
+def filter_aid_origin_clauses(text: str, cfg: dict[str, Any]) -> str:
+    """Drop cross-province relief/aid/logistics clauses when non-aid clauses already name a province."""
+    raw_clauses: list[str] = []
+    for part in CLAUSE_PUNCT_RE.split(text):
+        part = part.strip()
+        if not part:
+            continue
+        if CJK_RE.search(part):
+            raw_clauses.extend(seg.strip() for seg in re.split(r"\s+", part) if seg.strip())
+        else:
+            raw_clauses.append(part)
+    if len(raw_clauses) <= 1:
+        return text
+
+    kept: list[str] = []
+    for clause in raw_clauses:
+        if AID_ORIGIN_ZH_RE.search(clause) or AID_ORIGIN_EN_RE.search(clause):
+            continue
+        kept.append(clause)
+
+    if not kept or len(kept) == len(raw_clauses):
+        return text
+
+    kept_text = " ".join(kept)
+    has_specific = any(
+        region_label != "中國內地 Mainland China"
+        and any(kw_matches(kw, kept_text) for kw in kws)
+        for region_label, kws in cfg["regions"].items()
+    )
+    return kept_text if has_specific else text
 
 
 def classify_article(
@@ -479,18 +544,26 @@ def classify_article(
 
     # Region matching (check title first for general media; fallback to full text only if China-scoped feed)
     region_text = title_low if source.get("need_china_filter", True) else full_text
-    # Prevent "喜馬拉雅山西" false match on Shanxi
-    region_text_safe = region_text.replace("喜馬拉雅山西", "").replace("喜马拉雅山西", "")
+    # Prevent cross-boundary CJK false matches & ignore cross-province aid/relief clauses
+    region_text_safe = filter_aid_origin_clauses(sanitize_region_text(region_text), cfg)
 
-    matched_regions: list[str] = []
-    matched_region_kws: list[str] = []
+    region_hits: list[tuple[int, str, list[str]]] = []
     for region_label, kws in cfg["regions"].items():
         hits = [kw for kw in kws if kw_matches(kw, region_text_safe)]
         if hits:
-            if region_label == "中國內地 Mainland China" and matched_regions:
-                continue
-            matched_regions.append(region_label)
-            matched_region_kws.extend(hits[:2])
+            first_pos = min(kw_first_pos(kw, region_text_safe) for kw in hits)
+            region_hits.append((first_pos, region_label, hits[:2]))
+
+    # Drop generic "Mainland China" whenever at least one specific province matched
+    specific_hits = [h for h in region_hits if h[1] != "中國內地 Mainland China"]
+    if specific_hits:
+        region_hits = specific_hits
+    region_hits.sort(key=lambda x: x[0])
+
+    matched_regions: list[str] = [h[1] for h in region_hits]
+    matched_region_kws: list[str] = []
+    for _, _, hkws in region_hits:
+        matched_region_kws.extend(hkws)
 
     if source.get("need_china_filter", True) and not matched_regions:
         return None
@@ -548,13 +621,21 @@ def classify_article(
 
     dedup_kws = list(dict.fromkeys(matched_disaster_kws + matched_region_kws))[:6]
 
-    # Priority focus regions check (title + summary so city mentions like 廣州/西安/南昌 are never missed)
+    # Priority focus regions check strictly on sanitized, aid-clause-filtered region_text_safe
     priority_ids: list[str] = []
     priority_labels: list[str] = []
     for pr in cfg.get("priority_regions", []):
-        if any(kw_matches(kw, full_text) for kw in pr["keywords"]):
+        if any(kw_matches(kw, region_text_safe) for kw in pr["keywords"]):
             priority_ids.append(pr["id"])
             priority_labels.append(pr["label"])
+            parent_label = f"{pr['label']} {pr.get('label_en', '')}".strip()
+            if parent_label in cfg["regions"] and parent_label not in matched_regions:
+                if matched_regions == ["中國內地 Mainland China"]:
+                    matched_regions = [parent_label]
+                    primary_region = parent_label
+                else:
+                    matched_regions.append(parent_label)
+
 
     return {
         "title": clean_title,
@@ -711,10 +792,16 @@ def main() -> int:
     if decode_attempts:
         print(f"Decoded {decoded_count}/{decode_attempts} Google News URL(s) to direct publisher links.")
 
-    # Drop non-article topic/tag/section hub pages (e.g. theguardian.com/world/nepal-tibet-flood-disaster)
+    # Drop non-article topic/tag/section hub pages or newly excluded fluff titles
+    exclude_low = [p.lower() for p in cfg.get("exclude_phrases", [])]
     hub_dropped = 0
     filtered_final: list[dict[str, Any]] = []
     for art in final_list:
+        title_low = (art.get("title") or "").lower()
+        if any(phrase in title_low for phrase in exclude_low):
+            hub_dropped += 1
+            print(f"  [DROP EXC] {art['source_short']:8s} | {art['title'][:55]}")
+            continue
         if art.get("group") != "official" and is_non_article_url(art.get("url", "")):
             hub_dropped += 1
             print(f"  [DROP HUB] {art['source_short']:8s} | {art['title'][:55]} -> {art['url']}")
@@ -722,7 +809,7 @@ def main() -> int:
         filtered_final.append(art)
     final_list = filtered_final
     if hub_dropped:
-        print(f"Dropped {hub_dropped} non-article topic/hub page(s).")
+        print(f"Dropped {hub_dropped} excluded/non-article item(s).")
 
     # Enrich generic 'Mainland China' news articles by checking URL slug + article body (once per article)
     max_enrich = int(os.environ.get("MAX_ENRICH_PER_RUN", "25"))

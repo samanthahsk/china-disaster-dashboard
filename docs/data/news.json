@@ -1,10 +1,10 @@
 {
   "meta": {
-    "updated_at": "2026-12-31T15:00:52.792682+00:00",
-    "updated_hkt": "2026-12-31 23:00 HKT",
+    "updated_at": "2026-12-31T15:03:46.768149+00:00",
+    "updated_hkt": "2026-12-31 23:03 HKT",
     "lookback_window": "7d",
-    "total_articles": 666,
-    "priority_articles": 46,
+    "total_articles": 665,
+    "priority_articles": 42,
     "new_in_run": 0,
     "sources_total": 19,
     "sources_ok": 18
@@ -2675,7 +2675,6 @@
       ],
       "keywords": [
         "earthquake",
-        "china",
         "gansu"
       ],
       "severity": "normal",
@@ -2881,7 +2880,6 @@
       ],
       "keywords": [
         "earthquake",
-        "china",
         "beijing"
       ],
       "severity": "normal",
@@ -3317,15 +3315,11 @@
       "category": "typhoon",
       "region": "上海 Shanghai",
       "regions": [
-        "上海 Shanghai",
-        "福建 Fujian"
+        "上海 Shanghai"
       ],
       "keywords": [
         "typhoon",
-        "china",
-        "eastern china",
-        "shanghai",
-        "fujian"
+        "shanghai"
       ],
       "severity": "normal",
       "is_priority": false,
@@ -3894,7 +3888,6 @@
       "keywords": [
         "typhoon",
         "super typhoon",
-        "china",
         "chinese"
       ],
       "severity": "normal",
@@ -4223,22 +4216,16 @@
       "category": "earthquake",
       "region": "西藏 Tibet",
       "regions": [
-        "西藏 Tibet",
-        "廣東 Guangdong"
+        "西藏 Tibet"
       ],
       "keywords": [
         "地震",
-        "西藏",
-        "深圳"
+        "西藏"
       ],
       "severity": "normal",
-      "is_priority": true,
-      "priority_ids": [
-        "guangdong"
-      ],
-      "priority_labels": [
-        "廣東"
-      ],
+      "is_priority": false,
+      "priority_ids": [],
+      "priority_labels": [],
       "published_at": "2026-10-23T07:00:00+00:00"
     },
     {
@@ -6063,35 +6050,6 @@
       "region_checked": true
     },
     {
-      "id": "9101356abbeb0127",
-      "title": "豬堅強2.0｜陝西泥石流埋36天 瘦40KG戰勝死神求生記︱有片",
-      "summary": "",
-      "url": "https://www.stheadline.com/realtime-china/3613815/%E8%B1%AC%E5%A0%85%E5%BC%B720%E9%99%9D%E8%A5%BF%E6%B3%A5%E7%9F%B3%E6%B5%81%E5%9F%8B36%E5%A4%A9-%E7%98%A640KG%E6%88%B0%E5%8B%9D%E6%AD%BB%E7%A5%9E%E6%B1%82%E7%94%9F%E8%A8%98%E6%9C%89%E7%89%87",
-      "source_id": "stheadline",
-      "source_name": "星島頭條",
-      "source_short": "星島",
-      "group": "hk",
-      "language": "ZH",
-      "category": "landslide",
-      "region": "陝西 Shaanxi",
-      "regions": [
-        "陝西 Shaanxi"
-      ],
-      "keywords": [
-        "泥石流",
-        "陝西"
-      ],
-      "severity": "normal",
-      "is_priority": true,
-      "priority_ids": [
-        "shaanxi"
-      ],
-      "priority_labels": [
-        "陝西"
-      ],
-      "published_at": "2026-09-11T07:00:00+00:00"
-    },
-    {
       "id": "6be02607507dd051",
       "title": "江西遂川縣泥石流災害13人遇難 官方轉移逾18000人",
       "summary": "",
@@ -6908,8 +6866,6 @@
       ],
       "keywords": [
         "mudslide",
-        "china",
-        "chinese",
         "beijing"
       ],
       "severity": "normal",
@@ -7044,7 +7000,6 @@
       ],
       "keywords": [
         "flood",
-        "china",
         "chinese"
       ],
       "severity": "normal",
@@ -7281,14 +7236,12 @@
       "group": "hk",
       "language": "ZH",
       "category": "landslide",
-      "region": "寧夏 Ningxia",
+      "region": "江西 Jiangxi",
       "regions": [
-        "寧夏 Ningxia",
         "江西 Jiangxi"
       ],
       "keywords": [
         "山泥傾瀉",
-        "西吉",
         "江西"
       ],
       "severity": "normal",
@@ -8112,13 +8065,11 @@
       "category": "landslide",
       "region": "西藏 Tibet",
       "regions": [
-        "西藏 Tibet",
-        "上海 Shanghai"
+        "西藏 Tibet"
       ],
       "keywords": [
         "泥石流",
-        "西藏",
-        "上海"
+        "西藏"
       ],
       "severity": "normal",
       "is_priority": false,
@@ -8455,7 +8406,8 @@
       ],
       "keywords": [
         "颱風",
-        "深圳"
+        "深圳",
+        "汕頭"
       ],
       "severity": "normal",
       "is_priority": true,
@@ -10427,16 +10379,16 @@
       "group": "hk",
       "language": "ZH",
       "category": "flood",
-      "region": "廣東 Guangdong",
+      "region": "浙江 Zhejiang",
       "regions": [
-        "廣東 Guangdong",
-        "浙江 Zhejiang"
+        "浙江 Zhejiang",
+        "廣東 Guangdong"
       ],
       "keywords": [
         "暴雨",
         "颱風",
-        "廣東",
-        "浙江"
+        "浙江",
+        "廣東"
       ],
       "severity": "normal",
       "is_priority": true,
@@ -11202,15 +11154,15 @@
       "group": "hk",
       "language": "ZH",
       "category": "typhoon",
-      "region": "福建 Fujian",
+      "region": "浙江 Zhejiang",
       "regions": [
-        "福建 Fujian",
-        "浙江 Zhejiang"
+        "浙江 Zhejiang",
+        "福建 Fujian"
       ],
       "keywords": [
         "颱風",
-        "福建",
-        "浙江"
+        "浙江",
+        "福建"
       ],
       "severity": "normal",
       "is_priority": false,
@@ -12891,17 +12843,17 @@
       "group": "hk",
       "language": "ZH",
       "category": "flood",
-      "region": "廣東 Guangdong",
+      "region": "廣西 Guangxi",
       "regions": [
-        "廣東 Guangdong",
         "廣西 Guangxi",
-        "海南 Hainan"
+        "海南 Hainan",
+        "廣東 Guangdong"
       ],
       "keywords": [
         "暴雨",
-        "廣東",
         "廣西",
-        "海南"
+        "海南",
+        "廣東"
       ],
       "severity": "normal",
       "is_priority": true,
@@ -13029,16 +12981,16 @@
       "group": "hk",
       "language": "ZH",
       "category": "flood",
-      "region": "廣東 Guangdong",
+      "region": "廣西 Guangxi",
       "regions": [
-        "廣東 Guangdong",
-        "廣西 Guangxi"
+        "廣西 Guangxi",
+        "廣東 Guangdong"
       ],
       "keywords": [
         "洪水",
         "暴雨",
-        "廣東",
-        "廣西"
+        "廣西",
+        "廣東"
       ],
       "severity": "normal",
       "is_priority": true,
@@ -13476,18 +13428,18 @@
       "group": "hk",
       "language": "ZH",
       "category": "flood",
-      "region": "河南 Henan",
+      "region": "浙江 Zhejiang",
       "regions": [
-        "河南 Henan",
+        "浙江 Zhejiang",
         "河北 Hebei",
-        "浙江 Zhejiang"
+        "河南 Henan"
       ],
       "keywords": [
         "暴雨",
         "颱風",
-        "河南",
+        "浙江",
         "河北",
-        "浙江"
+        "河南"
       ],
       "severity": "normal",
       "is_priority": false,
@@ -13662,19 +13614,19 @@
       "group": "international",
       "language": "EN",
       "category": "flood",
-      "region": "湖北 Hubei",
+      "region": "山東 Shandong",
       "regions": [
-        "湖北 Hubei",
+        "山東 Shandong",
         "河南 Henan",
-        "山東 Shandong"
+        "湖北 Hubei"
       ],
       "keywords": [
         "heavy rain",
         "typhoon",
-        "hubei",
-        "henan",
         "shandong",
-        "zhejiang"
+        "henan",
+        "hubei",
+        "anhui"
       ],
       "severity": "normal",
       "is_priority": false,
@@ -13867,13 +13819,9 @@
         "shanghai"
       ],
       "severity": "normal",
-      "is_priority": true,
-      "priority_ids": [
-        "jiangxi"
-      ],
-      "priority_labels": [
-        "江西"
-      ],
+      "is_priority": false,
+      "priority_ids": [],
+      "priority_labels": [],
       "published_at": "2026-08-10T07:00:00+00:00",
       "region_checked": true
     },
@@ -13998,7 +13946,6 @@
       ],
       "keywords": [
         "typhoon",
-        "china",
         "chinese"
       ],
       "severity": "normal",
@@ -14044,17 +13991,17 @@
       "group": "hk",
       "language": "ZH",
       "category": "typhoon",
-      "region": "福建 Fujian",
+      "region": "上海 Shanghai",
       "regions": [
-        "福建 Fujian",
+        "上海 Shanghai",
         "浙江 Zhejiang",
-        "上海 Shanghai"
+        "福建 Fujian"
       ],
       "keywords": [
         "颱風",
-        "福建",
+        "上海",
         "浙江",
-        "上海"
+        "福建"
       ],
       "severity": "normal",
       "is_priority": false,
@@ -14184,7 +14131,6 @@
       ],
       "keywords": [
         "flood",
-        "china",
         "chinese"
       ],
       "severity": "normal",
@@ -15659,17 +15605,17 @@
       "group": "hk",
       "language": "ZH",
       "category": "flood",
-      "region": "廣西 Guangxi",
+      "region": "上海 Shanghai",
       "regions": [
-        "廣西 Guangxi",
-        "上海 Shanghai"
+        "上海 Shanghai",
+        "廣西 Guangxi"
       ],
       "keywords": [
         "洪災",
         "山洪",
         "暴雨",
-        "廣西",
-        "上海"
+        "上海",
+        "廣西"
       ],
       "severity": "normal",
       "is_priority": false,
@@ -15972,7 +15918,6 @@
       ],
       "keywords": [
         "flood",
-        "china",
         "chinese"
       ],
       "severity": "normal",
@@ -16175,15 +16120,15 @@
       "group": "hk",
       "language": "ZH",
       "category": "flood",
-      "region": "河北 Hebei",
+      "region": "遼寧 Liaoning",
       "regions": [
-        "河北 Hebei",
-        "遼寧 Liaoning"
+        "遼寧 Liaoning",
+        "河北 Hebei"
       ],
       "keywords": [
         "暴雨",
-        "河北",
-        "遼寧"
+        "遼寧",
+        "河北"
       ],
       "severity": "normal",
       "is_priority": false,
@@ -17335,29 +17280,19 @@
       "group": "hk",
       "language": "ZH",
       "category": "flood",
-      "region": "雲南 Yunnan",
+      "region": "廣西 Guangxi",
       "regions": [
-        "雲南 Yunnan",
-        "廣東 Guangdong",
         "廣西 Guangxi"
       ],
       "keywords": [
         "洪水",
         "暴雨",
-        "雲南",
-        "廣東",
         "廣西"
       ],
       "severity": "normal",
-      "is_priority": true,
-      "priority_ids": [
-        "guangdong",
-        "yunnan"
-      ],
-      "priority_labels": [
-        "廣東",
-        "雲南"
-      ],
+      "is_priority": false,
+      "priority_ids": [],
+      "priority_labels": [],
       "published_at": "2026-07-07T07:00:00+00:00"
     },
     {

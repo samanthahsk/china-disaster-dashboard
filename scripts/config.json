@@ -367,7 +367,11 @@
     "爆炸如地震",
     "相當於",
     "weekend reads you missed",
-    "morning brief"
+    "morning brief",
+    "豬堅強",
+    "猪坚强",
+    "求生記",
+    "求生记"
   ],
   "regions": {
     "甘肅 Gansu": ["gansu", "lanzhou", "huining", "dingxi", "jishishan", "tebo", "diebu", "甘肅", "甘肃", "蘭州", "兰州", "會寧", "会宁", "定西", "積石山", "积石山", "迭部"],
@@ -376,7 +380,7 @@
     "雲南 Yunnan": ["yunnan", "kunming", "dali", "lijiang", "zhaotong", "雲南", "云南", "昆明", "大理", "麗江", "昭通"],
     "青海 Qinghai": ["qinghai", "xining", "yushu", "青海", "西寧", "玉樹"],
     "新疆 Xinjiang": ["xinjiang", "urumqi", "kashgar", "aksu", "turpan", "aqqan", "新疆", "烏魯木齊", "喀什", "阿克蘇", "吐魯番"],
-    "寧夏 Ningxia": ["ningxia", "yinchuan", "xiji", "寧夏", "宁夏", "銀川", "西吉"],
+    "寧夏 Ningxia": ["ningxia", "yinchuan", "xiji", "寧夏", "宁夏", "銀川", "银川", "西吉縣", "西吉县"],
     "貴州 Guizhou": ["guizhou", "guiyang", "貴州", "贵州", "貴陽"],
     "陝西 Shaanxi": ["shaanxi", "xi'an", "xian", "陝西", "陕西", "西安"],
     "山西 Shanxi": ["shanxi", "taiyuan", "山西省", "山西運城", "山西太原", "山西大同", "太原"],
