@@ -1,13 +1,13 @@
 {
   "meta": {
-    "updated_at": "2027-01-01T04:05:23.481960+00:00",
-    "updated_hkt": "2027-01-01 12:05 HKT",
+    "updated_at": "2027-01-01T05:10:42.420088+00:00",
+    "updated_hkt": "2027-01-01 13:10 HKT",
     "lookback_window": "7d",
-    "total_articles": 666,
+    "total_articles": 669,
     "priority_articles": 42,
-    "new_in_run": 0,
+    "new_in_run": 3,
     "sources_total": 19,
-    "sources_ok": 19
+    "sources_ok": 17
   },
   "priority_regions": [
     {
@@ -83,7 +83,7 @@
       "fetched": 17,
       "matched": 0,
       "error": "",
-      "checked_at": "2027-01-01T04:05:23.481960+00:00"
+      "checked_at": "2027-01-01T05:10:42.420088+00:00"
     },
     {
       "id": "bbc_zh",
@@ -96,7 +96,7 @@
       "fetched": 38,
       "matched": 0,
       "error": "",
-      "checked_at": "2027-01-01T04:05:23.481960+00:00"
+      "checked_at": "2027-01-01T05:10:42.420088+00:00"
     },
     {
       "id": "guardian_china",
@@ -109,7 +109,7 @@
       "fetched": 20,
       "matched": 0,
       "error": "",
-      "checked_at": "2027-01-01T04:05:23.481960+00:00"
+      "checked_at": "2027-01-01T05:10:42.420088+00:00"
     },
     {
       "id": "cnn",
@@ -120,9 +120,9 @@
       "note": "Google News RSS",
       "status": "ok",
       "fetched": 100,
-      "matched": 14,
+      "matched": 17,
       "error": "",
-      "checked_at": "2027-01-01T04:05:23.481960+00:00"
+      "checked_at": "2027-01-01T05:10:42.420088+00:00"
     },
     {
       "id": "ap",
@@ -135,7 +135,7 @@
       "fetched": 100,
       "matched": 25,
       "error": "",
-      "checked_at": "2027-01-01T04:05:23.481960+00:00"
+      "checked_at": "2027-01-01T05:10:42.420088+00:00"
     },
     {
       "id": "reuters",
@@ -148,7 +148,7 @@
       "fetched": 100,
       "matched": 0,
       "error": "",
-      "checked_at": "2027-01-01T04:05:23.481960+00:00"
+      "checked_at": "2027-01-01T05:10:42.420088+00:00"
     },
     {
       "id": "aljazeera",
@@ -161,7 +161,7 @@
       "fetched": 100,
       "matched": 29,
       "error": "",
-      "checked_at": "2027-01-01T04:05:23.481960+00:00"
+      "checked_at": "2027-01-01T05:10:42.420088+00:00"
     },
     {
       "id": "bbc_search",
@@ -174,7 +174,7 @@
       "fetched": 100,
       "matched": 0,
       "error": "",
-      "checked_at": "2027-01-01T04:05:23.481960+00:00"
+      "checked_at": "2027-01-01T05:10:42.420088+00:00"
     },
     {
       "id": "scmp_china",
@@ -187,7 +187,7 @@
       "fetched": 50,
       "matched": 0,
       "error": "",
-      "checked_at": "2027-01-01T04:05:23.481960+00:00"
+      "checked_at": "2027-01-01T05:10:42.420088+00:00"
     },
     {
       "id": "rthk_zh",
@@ -200,7 +200,7 @@
       "fetched": 20,
       "matched": 0,
       "error": "",
-      "checked_at": "2027-01-01T04:05:23.481960+00:00"
+      "checked_at": "2027-01-01T05:10:42.420088+00:00"
     },
     {
       "id": "rthk_en",
@@ -213,7 +213,7 @@
       "fetched": 20,
       "matched": 0,
       "error": "",
-      "checked_at": "2027-01-01T04:05:23.481960+00:00"
+      "checked_at": "2027-01-01T05:10:42.420088+00:00"
     },
     {
       "id": "mingpao",
@@ -222,11 +222,11 @@
       "group": "hk",
       "language": "ZH",
       "note": "Google News RSS",
-      "status": "ok",
-      "fetched": 100,
+      "status": "error",
+      "fetched": 0,
       "matched": 0,
-      "error": "",
-      "checked_at": "2027-01-01T04:05:23.481960+00:00"
+      "error": "HTTP Error 429: Too Many Requests",
+      "checked_at": "2027-01-01T05:10:42.420088+00:00"
     },
     {
       "id": "hk01",
@@ -239,7 +239,7 @@
       "fetched": 100,
       "matched": 0,
       "error": "",
-      "checked_at": "2027-01-01T04:05:23.481960+00:00"
+      "checked_at": "2027-01-01T05:10:42.420088+00:00"
     },
     {
       "id": "now_news",
@@ -252,7 +252,7 @@
       "fetched": 26,
       "matched": 0,
       "error": "",
-      "checked_at": "2027-01-01T04:05:23.481960+00:00"
+      "checked_at": "2027-01-01T05:10:42.420088+00:00"
     },
     {
       "id": "stheadline",
@@ -265,7 +265,7 @@
       "fetched": 100,
       "matched": 0,
       "error": "",
-      "checked_at": "2027-01-01T04:05:23.481960+00:00"
+      "checked_at": "2027-01-01T05:10:42.420088+00:00"
     },
     {
       "id": "oncc",
@@ -274,11 +274,11 @@
       "group": "hk",
       "language": "ZH",
       "note": "Google News RSS",
-      "status": "ok",
-      "fetched": 100,
-      "matched": 1,
-      "error": "",
-      "checked_at": "2027-01-01T04:05:23.481960+00:00"
+      "status": "error",
+      "fetched": 0,
+      "matched": 0,
+      "error": "HTTP Error 429: Too Many Requests",
+      "checked_at": "2027-01-01T05:10:42.420088+00:00"
     },
     {
       "id": "am730",
@@ -291,7 +291,7 @@
       "fetched": 66,
       "matched": 0,
       "error": "",
-      "checked_at": "2027-01-01T04:05:23.481960+00:00"
+      "checked_at": "2027-01-01T05:10:42.420088+00:00"
     },
     {
       "id": "gdacs",
@@ -304,7 +304,7 @@
       "fetched": 110,
       "matched": 2,
       "error": "",
-      "checked_at": "2027-01-01T04:05:23.481960+00:00"
+      "checked_at": "2027-01-01T05:10:42.420088+00:00"
     },
     {
       "id": "usgs_eq",
@@ -314,10 +314,10 @@
       "language": "EN",
       "note": "Official USGS M4.5+ Feed",
       "status": "ok",
-      "fetched": 443,
+      "fetched": 441,
       "matched": 6,
       "error": "",
-      "checked_at": "2027-01-01T04:05:23.481960+00:00"
+      "checked_at": "2027-01-01T05:10:42.420088+00:00"
     }
   ],
   "articles": [
@@ -5156,6 +5156,32 @@
       "published_at": "2026-10-22T07:00:00+00:00"
     },
     {
+      "id": "c483cf4ef3f67c42",
+      "title": "7-magnitude earthquake hits Tibet, killing 16 and injuring dozens, Chinese state media reports",
+      "summary": "",
+      "url": "https://www.cnn.com/2026/10/22/asia/earthquake-chinas-tibet-latam-intl",
+      "source_id": "cnn",
+      "source_name": "CNN",
+      "source_short": "CNN",
+      "group": "international",
+      "language": "EN",
+      "category": "earthquake",
+      "region": "西藏 Tibet",
+      "regions": [
+        "西藏 Tibet"
+      ],
+      "keywords": [
+        "earthquake",
+        "magnitude",
+        "tibet"
+      ],
+      "severity": "normal",
+      "is_priority": false,
+      "priority_ids": [],
+      "priority_labels": [],
+      "published_at": "2026-10-22T07:00:00+00:00"
+    },
+    {
       "id": "a10d9e69250df723",
       "title": "薔琵超強颱風進入48小時警戒線 趨向浙閩海域 福建防颱響應啟動",
       "summary": "",
@@ -8277,6 +8303,32 @@
       "priority_ids": [],
       "priority_labels": [],
       "published_at": "2026-09-03T07:00:00+00:00"
+    },
+    {
+      "id": "3bb2cca55478735f",
+      "title": "Buildings collapse, cars swept away as tropical storm hits China",
+      "summary": "",
+      "url": "https://www.cnn.com/2026/09/03/weather/video/tropical-storm-china-saudel-floods-vrtc-ldn-digvid",
+      "source_id": "cnn",
+      "source_name": "CNN",
+      "source_short": "CNN",
+      "group": "international",
+      "language": "EN",
+      "category": "typhoon",
+      "region": "中國內地 Mainland China",
+      "regions": [
+        "中國內地 Mainland China"
+      ],
+      "keywords": [
+        "tropical storm",
+        "china"
+      ],
+      "severity": "normal",
+      "is_priority": false,
+      "priority_ids": [],
+      "priority_labels": [],
+      "published_at": "2026-09-03T07:00:00+00:00",
+      "region_checked": true
     },
     {
       "id": "680da978f96bfb6b",
@@ -11872,6 +11924,32 @@
       "priority_ids": [],
       "priority_labels": [],
       "published_at": "2026-08-27T07:00:00+00:00"
+    },
+    {
+      "id": "0cf93b5de27c7435",
+      "title": "In pictures: Deadly flooding wipes out villages on the China-Nepal border",
+      "summary": "",
+      "url": "https://www.cnn.com/2026/08/27/world/gallery/nepal-flash-flooding",
+      "source_id": "cnn",
+      "source_name": "CNN",
+      "source_short": "CNN",
+      "group": "international",
+      "language": "EN",
+      "category": "flood",
+      "region": "中國內地 Mainland China",
+      "regions": [
+        "中國內地 Mainland China"
+      ],
+      "keywords": [
+        "flooding",
+        "china"
+      ],
+      "severity": "normal",
+      "is_priority": false,
+      "priority_ids": [],
+      "priority_labels": [],
+      "published_at": "2026-08-27T07:00:00+00:00",
+      "region_checked": true
     },
     {
       "id": "767a790ce286a0a1",
