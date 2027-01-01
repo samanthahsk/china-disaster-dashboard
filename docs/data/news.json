@@ -1,11 +1,11 @@
 {
   "meta": {
-    "updated_at": "2027-01-01T13:06:50.609221+00:00",
-    "updated_hkt": "2027-01-01 21:06 HKT",
+    "updated_at": "2027-01-01T14:05:05.019550+00:00",
+    "updated_hkt": "2027-01-01 22:05 HKT",
     "lookback_window": "7d",
-    "total_articles": 669,
+    "total_articles": 670,
     "priority_articles": 42,
-    "new_in_run": 0,
+    "new_in_run": 1,
     "sources_total": 19,
     "sources_ok": 19
   },
@@ -83,7 +83,7 @@
       "fetched": 17,
       "matched": 0,
       "error": "",
-      "checked_at": "2027-01-01T13:06:50.609221+00:00"
+      "checked_at": "2027-01-01T14:05:05.019550+00:00"
     },
     {
       "id": "bbc_zh",
@@ -96,7 +96,7 @@
       "fetched": 38,
       "matched": 0,
       "error": "",
-      "checked_at": "2027-01-01T13:06:50.609221+00:00"
+      "checked_at": "2027-01-01T14:05:05.019550+00:00"
     },
     {
       "id": "guardian_china",
@@ -109,7 +109,7 @@
       "fetched": 20,
       "matched": 0,
       "error": "",
-      "checked_at": "2027-01-01T13:06:50.609221+00:00"
+      "checked_at": "2027-01-01T14:05:05.019550+00:00"
     },
     {
       "id": "cnn",
@@ -122,7 +122,7 @@
       "fetched": 100,
       "matched": 14,
       "error": "",
-      "checked_at": "2027-01-01T13:06:50.609221+00:00"
+      "checked_at": "2027-01-01T14:05:05.019550+00:00"
     },
     {
       "id": "ap",
@@ -133,9 +133,9 @@
       "note": "Google News RSS",
       "status": "ok",
       "fetched": 100,
-      "matched": 25,
+      "matched": 12,
       "error": "",
-      "checked_at": "2027-01-01T13:06:50.609221+00:00"
+      "checked_at": "2027-01-01T14:05:05.019550+00:00"
     },
     {
       "id": "reuters",
@@ -148,7 +148,7 @@
       "fetched": 100,
       "matched": 0,
       "error": "",
-      "checked_at": "2027-01-01T13:06:50.609221+00:00"
+      "checked_at": "2027-01-01T14:05:05.019550+00:00"
     },
     {
       "id": "aljazeera",
@@ -159,9 +159,9 @@
       "note": "Google News RSS",
       "status": "ok",
       "fetched": 100,
-      "matched": 28,
+      "matched": 29,
       "error": "",
-      "checked_at": "2027-01-01T13:06:50.609221+00:00"
+      "checked_at": "2027-01-01T14:05:05.019550+00:00"
     },
     {
       "id": "bbc_search",
@@ -172,9 +172,9 @@
       "note": "Google News RSS",
       "status": "ok",
       "fetched": 100,
-      "matched": 0,
+      "matched": 3,
       "error": "",
-      "checked_at": "2027-01-01T13:06:50.609221+00:00"
+      "checked_at": "2027-01-01T14:05:05.019550+00:00"
     },
     {
       "id": "scmp_china",
@@ -187,7 +187,7 @@
       "fetched": 50,
       "matched": 0,
       "error": "",
-      "checked_at": "2027-01-01T13:06:50.609221+00:00"
+      "checked_at": "2027-01-01T14:05:05.019550+00:00"
     },
     {
       "id": "rthk_zh",
@@ -200,7 +200,7 @@
       "fetched": 20,
       "matched": 0,
       "error": "",
-      "checked_at": "2027-01-01T13:06:50.609221+00:00"
+      "checked_at": "2027-01-01T14:05:05.019550+00:00"
     },
     {
       "id": "rthk_en",
@@ -213,7 +213,7 @@
       "fetched": 20,
       "matched": 0,
       "error": "",
-      "checked_at": "2027-01-01T13:06:50.609221+00:00"
+      "checked_at": "2027-01-01T14:05:05.019550+00:00"
     },
     {
       "id": "mingpao",
@@ -226,7 +226,7 @@
       "fetched": 100,
       "matched": 0,
       "error": "",
-      "checked_at": "2027-01-01T13:06:50.609221+00:00"
+      "checked_at": "2027-01-01T14:05:05.019550+00:00"
     },
     {
       "id": "hk01",
@@ -236,10 +236,10 @@
       "language": "ZH",
       "note": "Google News RSS",
       "status": "ok",
-      "fetched": 100,
+      "fetched": 0,
       "matched": 0,
       "error": "",
-      "checked_at": "2027-01-01T13:06:50.609221+00:00"
+      "checked_at": "2027-01-01T14:05:05.019550+00:00"
     },
     {
       "id": "now_news",
@@ -249,10 +249,10 @@
       "language": "ZH",
       "note": "Google News RSS",
       "status": "ok",
-      "fetched": 26,
+      "fetched": 27,
       "matched": 0,
       "error": "",
-      "checked_at": "2027-01-01T13:06:50.609221+00:00"
+      "checked_at": "2027-01-01T14:05:05.019550+00:00"
     },
     {
       "id": "stheadline",
@@ -265,7 +265,7 @@
       "fetched": 100,
       "matched": 0,
       "error": "",
-      "checked_at": "2027-01-01T13:06:50.609221+00:00"
+      "checked_at": "2027-01-01T14:05:05.019550+00:00"
     },
     {
       "id": "oncc",
@@ -278,7 +278,7 @@
       "fetched": 100,
       "matched": 2,
       "error": "",
-      "checked_at": "2027-01-01T13:06:50.609221+00:00"
+      "checked_at": "2027-01-01T14:05:05.019550+00:00"
     },
     {
       "id": "am730",
@@ -291,7 +291,7 @@
       "fetched": 64,
       "matched": 0,
       "error": "",
-      "checked_at": "2027-01-01T13:06:50.609221+00:00"
+      "checked_at": "2027-01-01T14:05:05.019550+00:00"
     },
     {
       "id": "gdacs",
@@ -304,7 +304,7 @@
       "fetched": 111,
       "matched": 2,
       "error": "",
-      "checked_at": "2027-01-01T13:06:50.609221+00:00"
+      "checked_at": "2027-01-01T14:05:05.019550+00:00"
     },
     {
       "id": "usgs_eq",
@@ -314,10 +314,10 @@
       "language": "EN",
       "note": "Official USGS M4.5+ Feed",
       "status": "ok",
-      "fetched": 438,
+      "fetched": 437,
       "matched": 6,
       "error": "",
-      "checked_at": "2027-01-01T13:06:50.609221+00:00"
+      "checked_at": "2027-01-01T14:05:05.019550+00:00"
     }
   ],
   "articles": [
@@ -2579,6 +2579,31 @@
       "priority_labels": [],
       "published_at": "2026-12-14T08:00:00+00:00",
       "region_checked": true
+    },
+    {
+      "id": "67d87decaac1cb81",
+      "title": "Damage to buildings in Gansu, China after quake",
+      "summary": "",
+      "url": "https://www.bbc.com/news/videos/c3j4rjyreyq4o",
+      "source_id": "bbc_search",
+      "source_name": "BBC News (Archive)",
+      "source_short": "BBC",
+      "group": "international",
+      "language": "EN",
+      "category": "earthquake",
+      "region": "甘肅 Gansu",
+      "regions": [
+        "甘肅 Gansu"
+      ],
+      "keywords": [
+        "quake",
+        "gansu"
+      ],
+      "severity": "normal",
+      "is_priority": false,
+      "priority_ids": [],
+      "priority_labels": [],
+      "published_at": "2026-12-14T08:00:00+00:00"
     },
     {
       "id": "6d41e1c2a284b798",
